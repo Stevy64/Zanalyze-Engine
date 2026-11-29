@@ -9880,3 +9880,37 @@ LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,UN_1.5,+
 LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,UN_2.5,+2.5,1,0.441489,0.441489,marche,gagne,4.0.1
 LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,UN_3.5,+3.5,1,0.666557,0.666557,calcul,gagne,4.0.1
 LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,UN_4.5,+4.5,1,0.829549,0.836843,calcul,gagne,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,1X2_1,1,0,0.305713,0.305713,marche,gagne,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,1X2_2,2,0,0.427186,0.427186,marche,perdu,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,1X2_N,N,0,0.267101,0.267101,marche,perdu,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,BTTS_N,BTTS oui,1,0.408263,0.408263,calcul,gagne,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,BTTS_O,BTTS oui,0,0.591737,0.591737,calcul,perdu,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,DC_12,12,0,0.732899,0.732899,marche,gagne,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,DC_1X,1X,0,0.572814,0.572814,marche,gagne,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,DC_X2,X2,0,0.694287,0.694287,marche,perdu,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,DOM_2PLUS,dom +1.5,0,0.381551,0.381551,calcul,perdu,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,DOM_MARQUE,dom marque,0,0.733852,0.733852,calcul,gagne,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,EXT_2PLUS,ext +1.5,0,0.473338,0.479518,calcul,perdu,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,EXT_MARQUE,ext marque,0,0.79702,0.82674,calcul,perdu,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,HCP_A_+1,HC dom +1,0,0.86107,0.875944,calcul,gagne,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,HCP_H_+1,HC dom +1,0,0.77736,0.802542,calcul,gagne,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,HT_1,MT 1,0,0.255592,0.229089,calcul,gagne,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,HT_2,MT 2,0,0.329708,0.361062,calcul,perdu,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,HT_N,MT N,0,0.4147,0.410274,calcul,perdu,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,HT_OV_0.5,MT +0.5,0,0.717893,0.717893,calcul,gagne,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,HT_OV_1.5,MT +1.5,0,0.37641,0.370834,calcul,perdu,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,HT_UN_0.5,MT +0.5,1,0.282107,0.282107,calcul,perdu,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,HT_UN_1.5,MT +1.5,1,0.62359,0.629166,calcul,gagne,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,MRG_A_2,HC dom -1,0,0.22264,0.197458,calcul,perdu,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,MRG_A_3,HC dom -2,0,0.09091,0.081186,calcul,perdu,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,MRG_H_2,HC dom -1,0,0.13893,0.12397,calcul,perdu,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,OV_0.5,+0.5,0,0.939135,0.945065,calcul,gagne,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,OV_1.5,+1.5,0,0.795162,0.795162,calcul,perdu,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,OV_2.5,+2.5,0,0.561358,0.561358,marche,perdu,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,OV_3.5,+3.5,0,0.334482,0.334482,calcul,perdu,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,OV_4.5,+4.5,0,0.171209,0.16387,calcul,perdu,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,UN_0.5,+0.5,1,0.060865,0.054935,calcul,perdu,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,UN_1.5,+1.5,1,0.204838,0.204838,calcul,gagne,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,UN_2.5,+2.5,1,0.438642,0.438642,marche,gagne,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,UN_3.5,+3.5,1,0.665518,0.665518,calcul,gagne,4.0.1
+SA:2026-11-29:udinese:fiorentina,2026-11-29T11:30:00+00:00,SA,UN_4.5,+4.5,1,0.828791,0.83613,calcul,gagne,4.0.1
