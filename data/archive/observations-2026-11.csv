@@ -9813,3 +9813,70 @@ SA:2026-11-28:inter:genoa,2026-11-28T19:45:00+00:00,SA,UN_1.5,+1.5,1,0.176444,0.
 SA:2026-11-28:inter:genoa,2026-11-28T19:45:00+00:00,SA,UN_2.5,+2.5,1,0.397436,0.397436,marche,perdu,4.0.1
 SA:2026-11-28:inter:genoa,2026-11-28T19:45:00+00:00,SA,UN_3.5,+3.5,1,0.61844,0.61844,calcul,perdu,4.0.1
 SA:2026-11-28:inter:genoa,2026-11-28T19:45:00+00:00,SA,UN_4.5,+4.5,1,0.793207,0.802634,calcul,gagne,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,1X2_1,1,0,0.86412,0.86412,marche,perdu,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,1X2_2,2,0,0.045239,0.045239,marche,gagne,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,1X2_N,N,0,0.09064,0.09064,marche,perdu,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,BTTS_N,BTTS oui,1,0.559934,0.559934,calcul,perdu,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,BTTS_O,BTTS oui,0,0.440066,0.440066,calcul,gagne,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,DC_12,12,0,0.90936,0.90936,marche,gagne,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,DC_1X,1X,0,0.954761,0.954761,marche,perdu,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,DC_X2,X2,0,0.13588,0.13588,marche,gagne,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,DOM_2PLUS,dom +1.5,0,0.828026,0.828026,calcul,perdu,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,DOM_MARQUE,dom marque,0,0.958996,0.958996,calcul,gagne,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,EXT_2PLUS,ext +1.5,0,0.124911,0.170283,calcul,gagne,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,EXT_MARQUE,ext marque,0,0.456167,0.497137,calcul,gagne,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,HCP_A_+1,HC dom +1,0,0.29991,0.326372,calcul,gagne,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,HCP_H_+1,HC dom +1,0,0.990889,0.99116,calcul,gagne,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,HT_1,MT 1,0,0.663159,0.661746,calcul,perdu,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,HT_2,MT 2,0,0.064384,0.073389,calcul,gagne,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,HT_N,MT N,0,0.272457,0.288636,calcul,perdu,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,HT_OV_0.5,MT +0.5,0,0.809572,0.809572,calcul,gagne,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,HT_OV_1.5,MT +1.5,0,0.505087,0.511494,calcul,perdu,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,HT_UN_0.5,MT +0.5,1,0.190428,0.190428,calcul,perdu,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,HT_UN_1.5,MT +1.5,1,0.494913,0.488506,calcul,gagne,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,MRG_H_2,HC dom -1,0,0.70009,0.673628,calcul,perdu,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,MRG_H_3,HC dom -2,0,0.492098,0.447699,calcul,perdu,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,OV_0.5,+0.5,0,0.975098,0.9607,calcul,gagne,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,OV_1.5,+1.5,0,0.895495,0.895495,calcul,gagne,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,OV_2.5,+2.5,0,0.731618,0.731489,calcul,gagne,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,OV_3.5,+3.5,0,0.526316,0.526316,marche,perdu,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,OV_4.5,+4.5,0,0.332765,0.363811,calcul,perdu,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,UN_0.5,+0.5,1,0.024902,0.0393,calcul,perdu,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,UN_1.5,+1.5,1,0.104505,0.104505,calcul,perdu,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,UN_2.5,+2.5,1,0.268382,0.268511,calcul,perdu,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,UN_3.5,+3.5,1,0.473684,0.473684,marche,gagne,4.0.1
+LIGA:2026-11-28:real-madrid:alaves,2026-11-28T20:00:00+00:00,LIGA,UN_4.5,+4.5,1,0.667235,0.636189,calcul,gagne,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,1X2_1,1,0,0.555084,0.555084,marche,perdu,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,1X2_2,2,0,0.202546,0.202546,marche,perdu,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,1X2_N,N,0,0.24237,0.24237,marche,gagne,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,BTTS_N,BTTS oui,1,0.44384,0.44384,calcul,perdu,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,BTTS_O,BTTS oui,0,0.55616,0.55616,calcul,gagne,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,DC_12,12,0,0.75763,0.75763,marche,perdu,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,DC_1X,1X,0,0.797454,0.797454,marche,gagne,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,DC_X2,X2,0,0.444916,0.444916,marche,gagne,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,DOM_2PLUS,dom +1.5,0,0.555043,0.555043,calcul,perdu,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,DOM_MARQUE,dom marque,0,0.844471,0.844471,calcul,gagne,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,EXT_2PLUS,ext +1.5,0,0.283651,0.29774,calcul,perdu,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,EXT_MARQUE,ext marque,0,0.651035,0.667338,calcul,gagne,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,HCP_A_+1,HC dom +1,0,0.675371,0.706872,calcul,gagne,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,HCP_H_+1,HC dom +1,0,0.922907,0.931744,calcul,gagne,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,HT_1,MT 1,0,0.407528,0.419856,calcul,perdu,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,HT_2,MT 2,0,0.187812,0.190497,calcul,perdu,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,HT_N,MT N,0,0.40466,0.395312,calcul,gagne,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,HT_OV_0.5,MT +0.5,0,0.717804,0.717804,calcul,gagne,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,HT_OV_1.5,MT +1.5,0,0.375204,0.369516,calcul,gagne,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,HT_UN_0.5,MT +0.5,1,0.282196,0.282196,calcul,perdu,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,HT_UN_1.5,MT +1.5,1,0.624796,0.630484,calcul,perdu,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,MRG_A_2,HC dom -1,0,0.077093,0.067536,calcul,perdu,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,MRG_H_2,HC dom -1,0,0.324629,0.293128,calcul,perdu,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,MRG_H_3,HC dom -2,0,0.152119,0.135411,calcul,perdu,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,OV_0.5,+0.5,0,0.939346,0.945704,calcul,gagne,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,OV_1.5,+1.5,0,0.793966,0.793966,calcul,gagne,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,OV_2.5,+2.5,0,0.558511,0.558511,marche,perdu,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,OV_3.5,+3.5,0,0.333443,0.333443,calcul,perdu,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,OV_4.5,+4.5,0,0.170451,0.163157,calcul,perdu,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,UN_0.5,+0.5,1,0.060654,0.054296,calcul,perdu,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,UN_1.5,+1.5,1,0.206034,0.206034,calcul,perdu,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,UN_2.5,+2.5,1,0.441489,0.441489,marche,gagne,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,UN_3.5,+3.5,1,0.666557,0.666557,calcul,gagne,4.0.1
+LP:2026-11-28:vitoria-de-guimaraes:estrela,2026-11-28T20:30:00+00:00,LP,UN_4.5,+4.5,1,0.829549,0.836843,calcul,gagne,4.0.1
