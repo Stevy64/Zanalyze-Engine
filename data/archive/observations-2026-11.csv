@@ -10549,3 +10549,71 @@ SA:2026-11-29:como:juventus,2026-11-29T19:45:00+00:00,SA,UN_1.5,+1.5,1,0.236757,
 SA:2026-11-29:como:juventus,2026-11-29T19:45:00+00:00,SA,UN_2.5,+2.5,1,0.484127,0.484127,marche,perdu,4.0.1
 SA:2026-11-29:como:juventus,2026-11-29T19:45:00+00:00,SA,UN_3.5,+3.5,1,0.707987,0.707987,calcul,gagne,4.0.1
 SA:2026-11-29:como:juventus,2026-11-29T19:45:00+00:00,SA,UN_4.5,+4.5,1,0.858766,0.864471,calcul,gagne,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,1X2_1,1,0,0.44999,0.44999,marche,perdu,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,1X2_2,2,0,0.28332,0.28332,marche,gagne,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,1X2_N,N,0,0.26669,0.26669,marche,perdu,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,BTTS_N,BTTS oui,1,0.406329,0.406329,calcul,perdu,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,BTTS_O,BTTS oui,0,0.593671,0.593671,calcul,gagne,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,DC_12,12,0,0.73331,0.73331,marche,gagne,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,DC_1X,1X,0,0.71668,0.71668,marche,perdu,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,DC_X2,X2,0,0.55001,0.55001,marche,gagne,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,DOM_2PLUS,dom +1.5,0,0.494861,0.494861,calcul,gagne,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,DOM_MARQUE,dom marque,0,0.810241,0.810241,calcul,gagne,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,EXT_2PLUS,ext +1.5,0,0.369223,0.387502,calcul,gagne,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,EXT_MARQUE,ext marque,0,0.724414,0.757314,calcul,gagne,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,HCP_A_+1,HC dom +1,0,0.75797,0.785597,calcul,gagne,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,HCP_H_+1,HC dom +1,0,0.873041,0.886746,calcul,perdu,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,HT_1,MT 1,0,0.345296,0.346765,calcul,perdu,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,HT_2,MT 2,0,0.243696,0.235813,calcul,gagne,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,HT_N,MT N,0,0.411008,0.404772,calcul,perdu,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,HT_OV_0.5,MT +0.5,0,0.721818,0.721818,calcul,gagne,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,HT_OV_1.5,MT +1.5,0,0.381505,0.376402,calcul,gagne,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,HT_UN_0.5,MT +0.5,1,0.278182,0.278182,calcul,perdu,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,HT_UN_1.5,MT +1.5,1,0.618495,0.623598,calcul,perdu,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,MRG_A_2,HC dom -1,0,0.126959,0.113045,calcul,gagne,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,MRG_H_2,HC dom -1,0,0.24203,0.214403,calcul,perdu,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,MRG_H_3,HC dom -2,0,0.102265,0.090873,calcul,perdu,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,OV_0.5,+0.5,0,0.940984,0.95067,calcul,gagne,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,OV_1.5,+1.5,0,0.800111,0.800111,calcul,gagne,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,OV_2.5,+2.5,0,0.569948,0.569948,marche,gagne,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,OV_3.5,+3.5,0,0.341759,0.341759,calcul,gagne,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,OV_4.5,+4.5,0,0.176547,0.168896,calcul,gagne,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,UN_0.5,+0.5,1,0.059016,0.04933,calcul,perdu,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,UN_1.5,+1.5,1,0.199889,0.199889,calcul,perdu,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,UN_2.5,+2.5,1,0.430052,0.430052,marche,perdu,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,UN_3.5,+3.5,1,0.658241,0.658241,calcul,perdu,4.0.1
+LIGA:2026-11-29:real-sociedad:seville,2026-11-29T20:00:00+00:00,LIGA,UN_4.5,+4.5,1,0.823453,0.831104,calcul,perdu,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,1X2_1,1,0,0.494198,0.494198,marche,gagne,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,1X2_2,2,0,0.226082,0.226082,marche,perdu,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,1X2_N,N,0,0.27972,0.27972,marche,perdu,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,BTTS_N,BTTS oui,1,0.465809,0.465809,calcul,gagne,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,BTTS_O,BTTS oui,0,0.534191,0.534191,calcul,perdu,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,DC_12,12,0,0.72028,0.72028,marche,gagne,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,DC_1X,1X,0,0.773918,0.773918,marche,gagne,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,DC_X2,X2,0,0.505802,0.505802,marche,perdu,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,DOM_2PLUS,dom +1.5,0,0.487518,0.487518,calcul,gagne,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,DOM_MARQUE,dom marque,0,0.805791,0.805791,calcul,gagne,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,EXT_2PLUS,ext +1.5,0,0.287036,0.301727,calcul,perdu,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,EXT_MARQUE,ext marque,0,0.654237,0.671124,calcul,perdu,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,HCP_A_+1,HC dom +1,0,0.729837,0.7589,calcul,perdu,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,HCP_H_+1,HC dom +1,0,0.908232,0.918502,calcul,gagne,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,HT_1,MT 1,0,0.36698,0.372233,calcul,gagne,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,HT_2,MT 2,0,0.205425,0.204779,calcul,perdu,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,HT_N,MT N,0,0.427595,0.429488,calcul,perdu,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,HT_OV_0.5,MT +0.5,0,0.690739,0.690739,calcul,gagne,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,HT_OV_1.5,MT +1.5,0,0.341301,0.33117,calcul,gagne,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,HT_UN_0.5,MT +0.5,1,0.309261,0.309261,calcul,perdu,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,HT_UN_1.5,MT +1.5,1,0.658699,0.66883,calcul,perdu,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,MRG_A_2,HC dom -1,0,0.091768,0.080929,calcul,perdu,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,MRG_H_2,HC dom -1,0,0.270163,0.2411,calcul,gagne,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,MRG_H_3,HC dom -2,0,0.114873,0.101627,calcul,perdu,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,OV_0.5,+0.5,0,0.925838,0.93668,calcul,gagne,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,OV_1.5,+1.5,0,0.758501,0.758501,calcul,gagne,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,OV_2.5,+2.5,0,0.513514,0.513514,marche,perdu,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,OV_3.5,+3.5,0,0.286089,0.286089,calcul,perdu,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,OV_4.5,+4.5,0,0.137215,0.131612,calcul,perdu,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,UN_0.5,+0.5,1,0.074162,0.06332,calcul,perdu,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,UN_1.5,+1.5,1,0.241499,0.241499,calcul,perdu,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,UN_2.5,+2.5,1,0.486486,0.486486,marche,gagne,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,UN_3.5,+3.5,1,0.713911,0.713911,calcul,gagne,4.0.1
+LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,UN_4.5,+4.5,1,0.862785,0.868388,calcul,gagne,4.0.1
