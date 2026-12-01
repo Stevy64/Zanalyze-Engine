@@ -10617,3 +10617,164 @@ LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,UN_1.5,+1.5,1,0.241
 LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,UN_2.5,+2.5,1,0.486486,0.486486,marche,gagne,4.0.1
 LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,UN_3.5,+3.5,1,0.713911,0.713911,calcul,gagne,4.0.1
 LP:2026-11-29:porto:sporting-cp,2026-11-29T20:30:00+00:00,LP,UN_4.5,+4.5,1,0.862785,0.868388,calcul,gagne,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,1X2_1,1,0,0.232143,0.232143,marche,perdu,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,1X2_2,2,0,0.529001,0.529001,marche,gagne,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,1X2_N,N,0,0.238856,0.238856,marche,perdu,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,BTTS_N,BTTS oui,1,0.40672,0.40672,calcul,perdu,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,BTTS_O,BTTS oui,0,0.59328,0.59328,calcul,gagne,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,DC_12,12,0,0.761144,0.761144,marche,gagne,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,DC_1X,1X,0,0.470999,0.470999,marche,perdu,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,DC_X2,X2,0,0.767857,0.767857,marche,gagne,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,DOM_2PLUS,dom +1.5,0,0.330917,0.330917,calcul,perdu,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,DOM_MARQUE,dom marque,0,0.693386,0.693386,calcul,gagne,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,EXT_2PLUS,ext +1.5,0,0.559034,0.594259,calcul,gagne,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,EXT_MARQUE,ext marque,0,0.846608,0.86835,calcul,gagne,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,HCP_A_+1,HC dom +1,0,0.905652,0.916174,calcul,gagne,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,HCP_H_+1,HC dom +1,0,0.69386,0.724534,calcul,gagne,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,HT_1,MT 1,0,0.208619,0.197337,calcul,perdu,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,HT_2,MT 2,0,0.394136,0.41542,calcul,gagne,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,HT_N,MT N,0,0.397245,0.384264,calcul,perdu,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,HT_OV_0.5,MT +0.5,0,0.734333,0.734333,calcul,gagne,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,HT_OV_1.5,MT +1.5,0,0.397918,0.394337,calcul,gagne,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,HT_UN_0.5,MT +0.5,1,0.265667,0.265667,calcul,perdu,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,HT_UN_1.5,MT +1.5,1,0.602082,0.605663,calcul,perdu,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,MRG_A_2,HC dom -1,0,0.30614,0.275466,calcul,perdu,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,MRG_A_3,HC dom -2,0,0.142766,0.125726,calcul,perdu,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,MRG_H_2,HC dom -1,0,0.094348,0.083283,calcul,perdu,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,OV_0.5,+0.5,0,0.946714,0.9675,calcul,gagne,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,OV_1.5,+1.5,0,0.815448,0.815448,calcul,gagne,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,OV_2.5,+2.5,0,0.589744,0.589744,marche,gagne,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,OV_3.5,+3.5,0,0.365519,0.365519,calcul,perdu,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,OV_4.5,+4.5,0,0.19439,0.185691,calcul,perdu,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,UN_0.5,+0.5,1,0.053286,0.0325,calcul,perdu,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,UN_1.5,+1.5,1,0.184552,0.184552,calcul,perdu,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,UN_2.5,+2.5,1,0.410256,0.410256,marche,perdu,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,UN_3.5,+3.5,1,0.634481,0.634481,calcul,gagne,4.0.1
+SA:2026-11-30:lecce:atalanta,2026-11-30T17:30:00+00:00,SA,UN_4.5,+4.5,1,0.80561,0.814309,calcul,gagne,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,1X2_1,1,0,0.201206,0.201206,marche,perdu,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,1X2_2,2,0,0.548785,0.548785,marche,gagne,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,1X2_N,N,0,0.250009,0.250009,marche,perdu,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,BTTS_N,BTTS oui,1,0.484579,0.484579,calcul,gagne,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,BTTS_O,BTTS oui,0,0.515421,0.515421,calcul,perdu,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,DC_12,12,0,0.749991,0.749991,marche,gagne,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,DC_1X,1X,0,0.451215,0.451215,marche,perdu,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,DC_X2,X2,0,0.798794,0.798794,marche,gagne,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,DOM_2PLUS,dom +1.5,0,0.250115,0.250115,calcul,perdu,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,DOM_MARQUE,dom marque,0,0.617716,0.617716,calcul,perdu,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,EXT_2PLUS,ext +1.5,0,0.517315,0.540997,calcul,perdu,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,EXT_MARQUE,ext marque,0,0.823467,0.848739,calcul,gagne,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,HCP_A_+1,HC dom +1,0,0.928433,0.936731,calcul,gagne,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,HCP_H_+1,HC dom +1,0,0.690344,0.721175,calcul,gagne,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,HT_1,MT 1,0,0.180598,0.178397,calcul,perdu,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,HT_2,MT 2,0,0.396462,0.417013,calcul,gagne,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,HT_N,MT N,0,0.42294,0.422552,calcul,perdu,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,HT_OV_0.5,MT +0.5,0,0.690315,0.690315,calcul,gagne,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,HT_OV_1.5,MT +1.5,0,0.340258,0.329859,calcul,perdu,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,HT_UN_0.5,MT +0.5,1,0.309685,0.309685,calcul,perdu,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,HT_UN_1.5,MT +1.5,1,0.659742,0.670141,calcul,gagne,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,MRG_A_2,HC dom -1,0,0.309656,0.278825,calcul,perdu,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,MRG_A_3,HC dom -2,0,0.138594,0.121862,calcul,perdu,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,MRG_H_2,HC dom -1,0,0.071567,0.062682,calcul,perdu,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,OV_0.5,+0.5,0,0.925762,0.936488,calcul,gagne,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,OV_1.5,+1.5,0,0.757336,0.757336,calcul,perdu,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,OV_2.5,+2.5,0,0.505319,0.505319,marche,perdu,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,OV_3.5,+3.5,0,0.28499,0.28499,calcul,perdu,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,OV_4.5,+4.5,0,0.136473,0.130889,calcul,perdu,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,UN_0.5,+0.5,1,0.074238,0.063512,calcul,perdu,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,UN_1.5,+1.5,1,0.242664,0.242664,calcul,gagne,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,UN_2.5,+2.5,1,0.494681,0.494681,marche,gagne,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,UN_3.5,+3.5,1,0.71501,0.71501,calcul,gagne,4.0.1
+SA:2026-11-30:cagliari:milan,2026-11-30T19:45:00+00:00,SA,UN_4.5,+4.5,1,0.863527,0.869111,calcul,gagne,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,1X2_1,1,0,0.459472,0.459472,marche,perdu,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,1X2_2,2,0,0.240139,0.240139,marche,perdu,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,1X2_N,N,0,0.300389,0.300389,marche,gagne,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,BTTS_N,BTTS oui,1,0.543293,0.543293,calcul,gagne,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,BTTS_O,BTTS oui,0,0.456707,0.456707,calcul,perdu,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,DC_12,12,0,0.699611,0.699611,marche,perdu,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,DC_1X,1X,0,0.759861,0.759861,marche,gagne,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,DC_X2,X2,0,0.540528,0.540528,marche,gagne,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,DOM_2PLUS,dom +1.5,0,0.396229,0.396229,calcul,perdu,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,DOM_MARQUE,dom marque,0,0.744769,0.744769,calcul,perdu,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,EXT_2PLUS,ext +1.5,0,0.236172,0.249363,calcul,perdu,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,EXT_MARQUE,ext marque,0,0.602922,0.614823,calcul,perdu,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,HCP_A_+1,HC dom +1,0,0.775463,0.800885,calcul,gagne,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,HCP_H_+1,HC dom +1,0,0.912652,0.92249,calcul,gagne,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,MRG_A_2,HC dom -1,0,0.087348,0.076896,calcul,perdu,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,MRG_H_2,HC dom -1,0,0.224537,0.199115,calcul,perdu,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,MRG_H_3,HC dom -2,0,0.083491,0.074858,calcul,perdu,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,OV_0.5,+0.5,0,0.890984,0.936073,calcul,perdu,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,OV_1.5,+1.5,0,0.67432,0.67432,calcul,perdu,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,OV_2.5,+2.5,0,0.405063,0.405063,marche,perdu,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,OV_3.5,+3.5,0,0.198463,0.198463,calcul,perdu,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,OV_4.5,+4.5,0,0.082494,0.078277,calcul,perdu,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,UN_0.5,+0.5,1,0.109016,0.063927,calcul,gagne,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,UN_1.5,+1.5,1,0.32568,0.32568,calcul,gagne,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,UN_2.5,+2.5,1,0.594937,0.594937,marche,gagne,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,UN_3.5,+3.5,1,0.801537,0.801537,calcul,gagne,4.0.1
+LIGA:2026-11-30:espanyol:getafe,2026-11-30T20:00:00+00:00,LIGA,UN_4.5,+4.5,1,0.917506,0.921723,calcul,gagne,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,1X2_1,1,0,0.843724,0.843724,marche,gagne,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,1X2_2,2,0,0.054813,0.054813,marche,perdu,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,1X2_N,N,0,0.101463,0.101463,marche,perdu,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,BTTS_N,BTTS oui,1,0.581113,0.581113,calcul,gagne,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,BTTS_O,BTTS oui,0,0.418887,0.418887,calcul,perdu,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,DC_12,12,0,0.898537,0.898537,marche,gagne,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,DC_1X,1X,0,0.945187,0.945187,marche,gagne,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,DC_X2,X2,0,0.156276,0.156276,marche,perdu,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,DOM_2PLUS,dom +1.5,0,0.791403,0.791403,calcul,gagne,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,DOM_MARQUE,dom marque,0,0.94703,0.94703,calcul,gagne,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,EXT_2PLUS,ext +1.5,0,0.114791,0.16339,calcul,perdu,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,EXT_MARQUE,ext marque,0,0.439119,0.489355,calcul,perdu,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,HCP_A_+1,HC dom +1,0,0.338448,0.360206,calcul,perdu,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,HCP_H_+1,HC dom +1,0,0.989894,0.990304,calcul,gagne,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,HT_1,MT 1,0,0.636367,0.628503,calcul,gagne,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,HT_2,MT 2,0,0.067666,0.077078,calcul,perdu,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,HT_N,MT N,0,0.295967,0.301065,calcul,perdu,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,HT_OV_0.5,MT +0.5,0,0.784433,0.784433,calcul,gagne,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,HT_OV_1.5,MT +1.5,0,0.464359,0.46696,calcul,perdu,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,HT_UN_0.5,MT +0.5,1,0.215567,0.215567,calcul,perdu,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,HT_UN_1.5,MT +1.5,1,0.535641,0.53304,calcul,gagne,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,MRG_H_2,HC dom -1,0,0.661552,0.639794,calcul,gagne,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,MRG_H_3,HC dom -2,0,0.443408,0.401177,calcul,gagne,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,OV_0.5,+0.5,0,0.967262,0.956833,calcul,gagne,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,OV_1.5,+1.5,0,0.868851,0.868851,calcul,gagne,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,OV_2.5,+2.5,0,0.682153,0.691296,calcul,gagne,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,OV_3.5,+3.5,0,0.465241,0.465241,marche,gagne,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,OV_4.5,+4.5,0,0.277626,0.286528,calcul,perdu,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,UN_0.5,+0.5,1,0.032738,0.043167,calcul,perdu,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,UN_1.5,+1.5,1,0.131149,0.131149,calcul,perdu,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,UN_2.5,+2.5,1,0.317847,0.308704,calcul,perdu,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,UN_3.5,+3.5,1,0.534759,0.534759,marche,perdu,4.0.1
+LP:2026-11-30:benfica:famalicao,2026-11-30T20:15:00+00:00,LP,UN_4.5,+4.5,1,0.722374,0.713472,calcul,gagne,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,1X2_1,1,0,0.126494,0.126494,marche,perdu,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,1X2_2,2,0,0.661216,0.661216,marche,perdu,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,1X2_N,N,0,0.21229,0.21229,marche,gagne,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,BTTS_N,BTTS oui,1,0.570294,0.570294,calcul,perdu,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,BTTS_O,BTTS oui,0,0.429706,0.429706,calcul,gagne,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,DC_12,12,0,0.78771,0.78771,marche,perdu,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,DC_1X,1X,0,0.338784,0.338784,marche,gagne,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,DC_X2,X2,0,0.873506,0.873506,marche,gagne,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,DOM_2PLUS,dom +1.5,0,0.151327,0.151327,calcul,perdu,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,DOM_MARQUE,dom marque,0,0.496959,0.496959,calcul,gagne,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,EXT_2PLUS,ext +1.5,0,0.570976,0.606647,calcul,perdu,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,EXT_MARQUE,ext marque,0,0.852907,0.875333,calcul,gagne,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,HCP_A_+1,HC dom +1,0,0.966964,0.970572,calcul,gagne,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,HCP_H_+1,HC dom +1,0,0.592293,0.610956,calcul,gagne,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,HT_1,MT 1,0,0.121674,0.121433,calcul,gagne,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,HT_2,MT 2,0,0.465416,0.474815,calcul,perdu,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,HT_N,MT N,0,0.41291,0.407606,calcul,perdu,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,HT_OV_0.5,MT +0.5,0,0.678755,0.678755,calcul,gagne,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,HT_OV_1.5,MT +1.5,0,0.324431,0.309964,calcul,perdu,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,HT_UN_0.5,MT +0.5,1,0.321245,0.321245,calcul,perdu,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,HT_UN_1.5,MT +1.5,1,0.675569,0.690036,calcul,gagne,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,MRG_A_2,HC dom -1,0,0.407707,0.389044,calcul,perdu,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,MRG_A_3,HC dom -2,0,0.201395,0.18644,calcul,perdu,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,OV_0.5,+0.5,0,0.92016,0.922324,calcul,gagne,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,OV_1.5,+1.5,0,0.73919,0.73919,calcul,gagne,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,OV_2.5,+2.5,0,0.48,0.48,marche,perdu,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,OV_3.5,+3.5,0,0.26482,0.26482,calcul,perdu,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,OV_4.5,+4.5,0,0.123111,0.117865,calcul,perdu,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,UN_0.5,+0.5,1,0.07984,0.077676,calcul,perdu,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,UN_1.5,+1.5,1,0.26081,0.26081,calcul,perdu,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,UN_2.5,+2.5,1,0.52,0.52,marche,gagne,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,UN_3.5,+3.5,1,0.73518,0.73518,calcul,gagne,4.0.1
+LP:2026-11-30:casa-pia:braga,2026-11-30T20:15:00+00:00,LP,UN_4.5,+4.5,1,0.876889,0.882135,calcul,gagne,4.0.1
