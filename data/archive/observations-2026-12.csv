@@ -1738,3 +1738,1077 @@ LP:2026-12-04:sporting-cp:maritimo,2026-12-04T20:15:00+00:00,LP,UN_1.5,+1.5,1,0.
 LP:2026-12-04:sporting-cp:maritimo,2026-12-04T20:15:00+00:00,LP,UN_2.5,+2.5,1,0.346116,0.331674,calcul,perdu,4.0.1
 LP:2026-12-04:sporting-cp:maritimo,2026-12-04T20:15:00+00:00,LP,UN_3.5,+3.5,1,0.567282,0.567282,marche,perdu,4.0.1
 LP:2026-12-04:sporting-cp:maritimo,2026-12-04T20:15:00+00:00,LP,UN_4.5,+4.5,1,0.750269,0.75517,calcul,perdu,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,1X2_1,1,0,0.282887,0.282887,marche,gagne,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,1X2_2,2,0,0.472483,0.472483,marche,perdu,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,1X2_N,N,0,0.24463,0.24463,marche,perdu,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,BTTS_N,BTTS oui,1,0.356997,0.356997,calcul,gagne,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,BTTS_O,BTTS oui,0,0.643003,0.643003,calcul,perdu,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,DC_12,12,0,0.75537,0.75537,marche,gagne,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,DC_1X,1X,0,0.527517,0.527517,marche,gagne,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,DC_X2,X2,0,0.717113,0.717113,marche,perdu,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,DOM_2PLUS,dom +1.5,0,0.410624,0.410624,calcul,gagne,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,DOM_MARQUE,dom marque,0,0.755153,0.755153,calcul,gagne,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,EXT_2PLUS,ext +1.5,0,0.553317,0.588328,calcul,perdu,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,EXT_MARQUE,ext marque,0,0.843542,0.865437,calcul,perdu,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,HCP_A_+1,HC dom +1,0,0.86956,0.883605,calcul,perdu,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,HCP_H_+1,HC dom +1,0,0.732981,0.761903,calcul,gagne,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,HT_1,MT 1,0,0.247313,0.223493,calcul,gagne,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,HT_2,MT 2,0,0.364856,0.395371,calcul,perdu,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,HT_N,MT N,0,0.387831,0.370235,calcul,perdu,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,HT_OV_0.5,MT +0.5,0,0.756273,0.756273,calcul,gagne,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,HT_OV_1.5,MT +1.5,0,0.429761,0.429133,calcul,perdu,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,HT_UN_0.5,MT +0.5,1,0.243727,0.243727,calcul,perdu,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,HT_UN_1.5,MT +1.5,1,0.570239,0.570867,calcul,gagne,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,MRG_A_2,HC dom -1,0,0.267019,0.238097,calcul,perdu,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,MRG_A_3,HC dom -2,0,0.121422,0.107214,calcul,perdu,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,MRG_H_2,HC dom -1,0,0.13044,0.116222,calcul,gagne,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,OV_0.5,+0.5,0,0.955692,0.951701,calcul,gagne,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,OV_1.5,+1.5,0,0.842726,0.842726,calcul,gagne,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,OV_2.5,+2.5,0,0.632903,0.653935,calcul,gagne,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,OV_3.5,+3.5,0,0.413265,0.413265,marche,perdu,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,OV_4.5,+4.5,0,0.230528,0.219708,calcul,perdu,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,UN_0.5,+0.5,1,0.044308,0.048299,calcul,perdu,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,UN_1.5,+1.5,1,0.157274,0.157274,calcul,perdu,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,UN_2.5,+2.5,1,0.367097,0.346065,calcul,perdu,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,UN_3.5,+3.5,1,0.586735,0.586735,marche,gagne,4.0.1
+PL:2026-12-05:chelsea:liverpool,2026-12-05T12:30:00+00:00,PL,UN_4.5,+4.5,1,0.769472,0.780292,calcul,gagne,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,1X2_1,1,0,0.41921,0.41921,marche,perdu,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,1X2_2,2,0,0.329119,0.329119,marche,gagne,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,1X2_N,N,0,0.25167,0.25167,marche,perdu,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,BTTS_N,BTTS oui,1,0.371891,0.371891,calcul,perdu,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,BTTS_O,BTTS oui,0,0.628109,0.628109,calcul,gagne,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,DC_12,12,0,0.74833,0.74833,marche,gagne,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,DC_1X,1X,0,0.670881,0.670881,marche,perdu,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,DC_X2,X2,0,0.58079,0.58079,marche,gagne,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,DOM_2PLUS,dom +1.5,0,0.495617,0.495617,calcul,perdu,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,DOM_MARQUE,dom marque,0,0.810695,0.810695,calcul,gagne,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,EXT_2PLUS,ext +1.5,0,0.427384,0.428256,calcul,gagne,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,EXT_MARQUE,ext marque,0,0.766862,0.801655,calcul,gagne,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,HCP_A_+1,HC dom +1,0,0.779854,0.804723,calcul,gagne,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,HCP_H_+1,HC dom +1,0,0.843846,0.86065,calcul,gagne,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,HT_1,MT 1,0,0.327753,0.323721,calcul,perdu,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,HT_2,MT 2,0,0.272102,0.276199,calcul,perdu,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,HT_N,MT N,0,0.400145,0.388585,calcul,gagne,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,HT_OV_0.5,MT +0.5,0,0.741086,0.741086,calcul,gagne,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,HT_OV_1.5,MT +1.5,0,0.408142,0.40551,calcul,gagne,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,HT_UN_0.5,MT +0.5,1,0.258914,0.258914,calcul,perdu,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,HT_UN_1.5,MT +1.5,1,0.591858,0.59449,calcul,perdu,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,MRG_A_2,HC dom -1,0,0.156154,0.13935,calcul,perdu,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,MRG_A_3,HC dom -2,0,0.058065,0.052667,calcul,perdu,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,MRG_H_2,HC dom -1,0,0.220146,0.195277,calcul,perdu,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,MRG_H_3,HC dom -2,0,0.09199,0.082108,calcul,perdu,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,OV_0.5,+0.5,0,0.949448,0.962688,calcul,gagne,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,OV_1.5,+1.5,0,0.824562,0.824562,calcul,gagne,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,OV_2.5,+2.5,0,0.604113,0.604113,marche,gagne,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,OV_3.5,+3.5,0,0.379749,0.379749,calcul,perdu,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,OV_4.5,+4.5,0,0.205379,0.196035,calcul,perdu,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,UN_0.5,+0.5,1,0.050552,0.037312,calcul,perdu,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,UN_1.5,+1.5,1,0.175438,0.175438,calcul,perdu,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,UN_2.5,+2.5,1,0.395887,0.395887,marche,perdu,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,UN_3.5,+3.5,1,0.620251,0.620251,calcul,gagne,4.0.1
+LIGA:2026-12-05:racing-santander:deportivo,2026-12-05T13:00:00+00:00,LIGA,UN_4.5,+4.5,1,0.794621,0.803965,calcul,gagne,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,1X2_1,1,0,0.128961,0.128961,marche,gagne,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,1X2_2,2,0,0.678192,0.678192,marche,perdu,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,1X2_N,N,0,0.192847,0.192847,marche,perdu,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,BTTS_N,BTTS oui,1,0.433958,0.433958,calcul,gagne,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,BTTS_O,BTTS oui,0,0.566042,0.566042,calcul,perdu,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,DC_12,12,0,0.807153,0.807153,marche,gagne,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,DC_1X,1X,0,0.321808,0.321808,marche,gagne,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,DC_X2,X2,0,0.871039,0.871039,marche,perdu,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,DOM_2PLUS,dom +1.5,0,0.251847,0.251847,calcul,gagne,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,DOM_MARQUE,dom marque,0,0.619512,0.619512,calcul,gagne,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,EXT_2PLUS,ext +1.5,0,0.683181,0.704447,calcul,perdu,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,EXT_MARQUE,ext marque,0,0.905763,0.933925,calcul,perdu,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,HCP_A_+1,HC dom +1,0,0.954562,0.9599,calcul,perdu,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,HCP_H_+1,HC dom +1,0,0.541913,0.555536,calcul,gagne,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,HT_1,MT 1,0,0.143459,0.146079,calcul,gagne,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,HT_2,MT 2,0,0.500168,0.514527,calcul,perdu,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,HT_N,MT N,0,0.356373,0.332999,calcul,perdu,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,HT_OV_0.5,MT +0.5,0,0.764179,0.764179,calcul,gagne,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,HT_OV_1.5,MT +1.5,0,0.438595,0.438789,calcul,perdu,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,HT_UN_0.5,MT +0.5,1,0.235821,0.235821,calcul,perdu,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,HT_UN_1.5,MT +1.5,1,0.561405,0.561211,calcul,gagne,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,MRG_A_2,HC dom -1,0,0.458087,0.444464,calcul,perdu,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,MRG_A_3,HC dom -2,0,0.256633,0.240495,calcul,perdu,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,OV_0.5,+0.5,0,0.959234,0.951018,calcul,gagne,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,OV_1.5,+1.5,0,0.849717,0.849717,calcul,gagne,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,OV_2.5,+2.5,0,0.646214,0.662093,calcul,perdu,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,OV_3.5,+3.5,0,0.427083,0.427083,marche,perdu,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,OV_4.5,+4.5,0,0.242572,0.234129,calcul,perdu,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,UN_0.5,+0.5,1,0.040766,0.048982,calcul,perdu,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,UN_1.5,+1.5,1,0.150283,0.150283,calcul,perdu,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,UN_2.5,+2.5,1,0.353786,0.337907,calcul,gagne,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,UN_3.5,+3.5,1,0.572917,0.572917,marche,gagne,4.0.1
+SA:2026-12-05:monza:como,2026-12-05T14:00:00+00:00,SA,UN_4.5,+4.5,1,0.757428,0.765871,calcul,gagne,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,1X2_1,1,0,0.496892,0.496892,marche,gagne,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,1X2_2,2,0,0.270444,0.270444,marche,perdu,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,1X2_N,N,0,0.232663,0.232663,marche,perdu,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,BTTS_N,BTTS oui,1,0.323571,0.323571,calcul,gagne,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,BTTS_O,BTTS oui,0,0.676429,0.676429,calcul,perdu,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,DC_12,12,0,0.767337,0.767337,marche,gagne,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,DC_1X,1X,0,0.729556,0.729556,marche,gagne,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,DC_X2,X2,0,0.503108,0.503108,marche,perdu,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,DOM_2PLUS,dom +1.5,0,0.602989,0.602989,calcul,gagne,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,DOM_MARQUE,dom marque,0,0.869125,0.869125,calcul,gagne,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,EXT_2PLUS,ext +1.5,0,0.435064,0.433637,calcul,perdu,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,EXT_MARQUE,ext marque,0,0.772096,0.806008,calcul,perdu,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,HCP_A_+1,HC dom +1,0,0.705699,0.735842,calcul,perdu,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,HCP_H_+1,HC dom +1,0,0.872896,0.886615,calcul,gagne,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,HT_1,MT 1,0,0.38546,0.393937,calcul,perdu,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,HT_2,MT 2,0,0.243988,0.23605,calcul,perdu,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,HT_N,MT N,0,0.370552,0.344487,calcul,gagne,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,HT_OV_0.5,MT +0.5,0,0.780809,0.780809,calcul,perdu,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,HT_OV_1.5,MT +1.5,0,0.467039,0.46989,calcul,perdu,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,HT_UN_0.5,MT +0.5,1,0.219191,0.219191,calcul,gagne,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,HT_UN_1.5,MT +1.5,1,0.532961,0.53011,calcul,gagne,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,MRG_A_2,HC dom -1,0,0.127104,0.113177,calcul,perdu,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,MRG_H_2,HC dom -1,0,0.294301,0.264158,calcul,gagne,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,MRG_H_3,HC dom -2,0,0.14228,0.125222,calcul,perdu,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,OV_0.5,+0.5,0,0.964791,0.955044,calcul,gagne,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,OV_1.5,+1.5,0,0.870792,0.870792,calcul,gagne,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,OV_2.5,+2.5,0,0.68143,0.690708,calcul,perdu,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,OV_3.5,+3.5,0,0.468085,0.468085,marche,perdu,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,OV_4.5,+4.5,0,0.276887,0.285423,calcul,perdu,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,UN_0.5,+0.5,1,0.035209,0.044956,calcul,perdu,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,UN_1.5,+1.5,1,0.129208,0.129208,calcul,perdu,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,UN_2.5,+2.5,1,0.31857,0.309292,calcul,gagne,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,UN_3.5,+3.5,1,0.531915,0.531915,marche,gagne,4.0.1
+BL:2026-12-05:augsburg:cologne,2026-12-05T14:30:00+00:00,BL,UN_4.5,+4.5,1,0.723113,0.714577,calcul,gagne,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,1X2_1,1,0,0.738042,0.738042,marche,gagne,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,1X2_2,2,0,0.113419,0.113419,marche,perdu,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,1X2_N,N,0,0.148539,0.148539,marche,perdu,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,BTTS_N,BTTS oui,1,0.376824,0.376824,calcul,perdu,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,BTTS_O,BTTS oui,0,0.623176,0.623176,calcul,gagne,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,DC_12,12,0,0.851461,0.851461,marche,gagne,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,DC_1X,1X,0,0.886581,0.886581,marche,gagne,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,DC_X2,X2,0,0.261958,0.261958,marche,perdu,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,DOM_2PLUS,dom +1.5,0,0.778069,0.778069,calcul,gagne,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,DOM_MARQUE,dom marque,0,0.942426,0.942426,calcul,gagne,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,EXT_2PLUS,ext +1.5,0,0.290417,0.305709,calcul,perdu,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,EXT_MARQUE,ext marque,0,0.657407,0.675017,calcul,gagne,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,HCP_A_+1,HC dom +1,0,0.458316,0.502487,calcul,perdu,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,HCP_H_+1,HC dom +1,0,0.961067,0.965498,calcul,gagne,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,HT_1,MT 1,0,0.556008,0.552706,calcul,perdu,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,HT_2,MT 2,0,0.132814,0.141938,calcul,gagne,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,HT_N,MT N,0,0.311178,0.309106,calcul,perdu,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,HT_OV_0.5,MT +0.5,0,0.817322,0.817322,calcul,gagne,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,HT_OV_1.5,MT +1.5,0,0.523943,0.532113,calcul,perdu,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,HT_UN_0.5,MT +0.5,1,0.182678,0.182678,calcul,perdu,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,HT_UN_1.5,MT +1.5,1,0.476057,0.467887,calcul,gagne,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,MRG_H_2,HC dom -1,0,0.541684,0.497513,calcul,gagne,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,MRG_H_3,HC dom -2,0,0.340803,0.30468,calcul,perdu,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,OV_0.5,+0.5,0,0.976656,0.9607,calcul,gagne,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,OV_1.5,+1.5,0,0.906458,0.906458,calcul,gagne,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,OV_2.5,+2.5,0,0.750835,0.750578,calcul,gagne,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,OV_3.5,+3.5,0,0.551181,0.551181,marche,gagne,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,OV_4.5,+4.5,0,0.356684,0.386581,calcul,perdu,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,UN_0.5,+0.5,1,0.023344,0.0393,calcul,perdu,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,UN_1.5,+1.5,1,0.093542,0.093542,calcul,perdu,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,UN_2.5,+2.5,1,0.249165,0.249422,calcul,perdu,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,UN_3.5,+3.5,1,0.448819,0.448819,marche,perdu,4.0.1
+BL:2026-12-05:bayer-leverkusen:borussia-monchengladbach,2026-12-05T14:30:00+00:00,BL,UN_4.5,+4.5,1,0.643316,0.613419,calcul,gagne,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,1X2_1,1,0,0.539013,0.539013,marche,perdu,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,1X2_2,2,0,0.228882,0.228882,marche,perdu,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,1X2_N,N,0,0.232104,0.232104,marche,gagne,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,BTTS_N,BTTS oui,1,0.374243,0.374243,calcul,perdu,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,BTTS_O,BTTS oui,0,0.625757,0.625757,calcul,gagne,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,DC_12,12,0,0.767896,0.767896,marche,perdu,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,DC_1X,1X,0,0.771118,0.771118,marche,gagne,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,DC_X2,X2,0,0.460987,0.460987,marche,gagne,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,DOM_2PLUS,dom +1.5,0,0.595188,0.595188,calcul,perdu,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,DOM_MARQUE,dom marque,0,0.865261,0.865261,calcul,gagne,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,EXT_2PLUS,ext +1.5,0,0.359146,0.380441,calcul,perdu,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,EXT_MARQUE,ext marque,0,0.716508,0.747605,calcul,gagne,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,HCP_A_+1,HC dom +1,0,0.677381,0.708793,calcul,gagne,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,HCP_H_+1,HC dom +1,0,0.902924,0.913712,calcul,gagne,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,HT_1,MT 1,0,0.406219,0.418319,calcul,perdu,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,HT_2,MT 2,0,0.21181,0.209956,calcul,perdu,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,HT_N,MT N,0,0.381971,0.361503,calcul,gagne,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,HT_OV_0.5,MT +0.5,0,0.756816,0.756816,calcul,gagne,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,HT_OV_1.5,MT +1.5,0,0.429957,0.429348,calcul,gagne,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,HT_UN_0.5,MT +0.5,1,0.243184,0.243184,calcul,perdu,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,HT_UN_1.5,MT +1.5,1,0.570043,0.570652,calcul,perdu,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,MRG_A_2,HC dom -1,0,0.097076,0.085773,calcul,perdu,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,MRG_H_2,HC dom -1,0,0.322619,0.291207,calcul,perdu,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,MRG_H_3,HC dom -2,0,0.15702,0.140486,calcul,perdu,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,OV_0.5,+0.5,0,0.956012,0.951139,calcul,gagne,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,OV_1.5,+1.5,0,0.842879,0.842879,calcul,gagne,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,OV_2.5,+2.5,0,0.633493,0.654183,calcul,perdu,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,OV_3.5,+3.5,0,0.413265,0.413265,marche,perdu,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,OV_4.5,+4.5,0,0.231052,0.220201,calcul,perdu,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,UN_0.5,+0.5,1,0.043988,0.048861,calcul,perdu,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,UN_1.5,+1.5,1,0.157121,0.157121,calcul,perdu,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,UN_2.5,+2.5,1,0.366507,0.345817,calcul,gagne,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,UN_3.5,+3.5,1,0.586735,0.586735,marche,gagne,4.0.1
+BL:2026-12-05:freiburg:hoffenheim,2026-12-05T14:30:00+00:00,BL,UN_4.5,+4.5,1,0.768948,0.779799,calcul,gagne,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,1X2_1,1,0,0.631496,0.631496,marche,perdu,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,1X2_2,2,0,0.173707,0.173707,marche,gagne,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,1X2_N,N,0,0.194797,0.194797,marche,perdu,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,BTTS_N,BTTS oui,1,0.361778,0.361778,calcul,perdu,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,BTTS_O,BTTS oui,0,0.638222,0.638222,calcul,gagne,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,DC_12,12,0,0.805203,0.805203,marche,gagne,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,DC_1X,1X,0,0.826293,0.826293,marche,perdu,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,DC_X2,X2,0,0.368504,0.368504,marche,gagne,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,DOM_2PLUS,dom +1.5,0,0.687378,0.687378,calcul,perdu,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,DOM_MARQUE,dom marque,0,0.907533,0.907533,calcul,gagne,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,EXT_2PLUS,ext +1.5,0,0.33639,0.359862,calcul,gagne,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,EXT_MARQUE,ext marque,0,0.697986,0.724856,calcul,gagne,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,HCP_A_+1,HC dom +1,0,0.582538,0.599075,calcul,gagne,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,HCP_H_+1,HC dom +1,0,0.931909,0.939867,calcul,perdu,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,HT_1,MT 1,0,0.4727,0.484879,calcul,perdu,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,HT_2,MT 2,0,0.176404,0.181246,calcul,perdu,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,HT_N,MT N,0,0.350896,0.330104,calcul,gagne,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,HT_OV_0.5,MT +0.5,0,0.787474,0.787474,calcul,gagne,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,HT_OV_1.5,MT +1.5,0,0.475963,0.479649,calcul,gagne,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,HT_UN_0.5,MT +0.5,1,0.212526,0.212526,calcul,perdu,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,HT_UN_1.5,MT +1.5,1,0.524037,0.520351,calcul,perdu,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,MRG_A_2,HC dom -1,0,0.068091,0.059687,calcul,gagne,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,MRG_H_2,HC dom -1,0,0.417462,0.400925,calcul,perdu,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,MRG_H_3,HC dom -2,0,0.230547,0.216629,calcul,perdu,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,OV_0.5,+0.5,0,0.967297,0.956859,calcul,gagne,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,OV_1.5,+1.5,0,0.876924,0.876924,calcul,gagne,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,OV_2.5,+2.5,0,0.693372,0.700412,calcul,gagne,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,OV_3.5,+3.5,0,0.48,0.48,marche,gagne,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,OV_4.5,+4.5,0,0.289394,0.304118,calcul,perdu,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,UN_0.5,+0.5,1,0.032703,0.043141,calcul,perdu,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,UN_1.5,+1.5,1,0.123076,0.123076,calcul,perdu,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,UN_2.5,+2.5,1,0.306628,0.299588,calcul,perdu,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,UN_3.5,+3.5,1,0.52,0.52,marche,perdu,4.0.1
+BL:2026-12-05:rb-leipzig:mainz,2026-12-05T14:30:00+00:00,BL,UN_4.5,+4.5,1,0.710606,0.695882,calcul,gagne,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,1X2_1,1,0,0.389362,0.389362,marche,perdu,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,1X2_2,2,0,0.32978,0.32978,marche,gagne,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,1X2_N,N,0,0.280858,0.280858,marche,perdu,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,BTTS_N,BTTS oui,1,0.445093,0.445093,calcul,perdu,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,BTTS_O,BTTS oui,0,0.554907,0.554907,calcul,gagne,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,DC_12,12,0,0.719142,0.719142,marche,gagne,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,DC_1X,1X,0,0.67022,0.67022,marche,perdu,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,DC_X2,X2,0,0.610638,0.610638,marche,gagne,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,DOM_2PLUS,dom +1.5,0,0.412935,0.412935,calcul,perdu,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,DOM_MARQUE,dom marque,0,0.756792,0.756792,calcul,gagne,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,EXT_2PLUS,ext +1.5,0,0.368107,0.38672,calcul,gagne,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,EXT_MARQUE,ext marque,0,0.723546,0.756249,calcul,gagne,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,HCP_A_+1,HC dom +1,0,0.811272,0.832181,calcul,gagne,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,HCP_H_+1,HC dom +1,0,0.851076,0.866968,calcul,gagne,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,HT_1,MT 1,0,0.301107,0.288633,calcul,perdu,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,HT_2,MT 2,0,0.265081,0.265857,calcul,perdu,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,HT_N,MT N,0,0.433812,0.438753,calcul,gagne,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,HT_OV_0.5,MT +0.5,0,0.69029,0.69029,calcul,gagne,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,HT_OV_1.5,MT +1.5,0,0.341376,0.331264,calcul,gagne,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,HT_UN_0.5,MT +0.5,1,0.30971,0.30971,calcul,perdu,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,HT_UN_1.5,MT +1.5,1,0.658624,0.668736,calcul,perdu,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,MRG_A_2,HC dom -1,0,0.148924,0.133032,calcul,perdu,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,MRG_A_3,HC dom -2,0,0.051026,0.046404,calcul,perdu,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,MRG_H_2,HC dom -1,0,0.188728,0.167819,calcul,perdu,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,MRG_H_3,HC dom -2,0,0.070346,0.063595,calcul,perdu,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,OV_0.5,+0.5,0,0.925431,0.935652,calcul,gagne,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,OV_1.5,+1.5,0,0.758591,0.758591,calcul,gagne,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,OV_2.5,+2.5,0,0.509383,0.509383,marche,gagne,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,OV_3.5,+3.5,0,0.285809,0.285809,calcul,perdu,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,OV_4.5,+4.5,0,0.137025,0.131427,calcul,perdu,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,UN_0.5,+0.5,1,0.074569,0.064348,calcul,perdu,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,UN_1.5,+1.5,1,0.241409,0.241409,calcul,perdu,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,UN_2.5,+2.5,1,0.490617,0.490617,marche,perdu,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,UN_3.5,+3.5,1,0.714191,0.714191,calcul,gagne,4.0.1
+BL:2026-12-05:union-berlin:hamburg,2026-12-05T14:30:00+00:00,BL,UN_4.5,+4.5,1,0.862975,0.868573,calcul,gagne,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,1X2_1,1,0,0.691168,0.691168,marche,gagne,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,1X2_2,2,0,0.127173,0.127173,marche,perdu,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,1X2_N,N,0,0.181659,0.181659,marche,perdu,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,BTTS_N,BTTS oui,1,0.478654,0.478654,calcul,perdu,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,BTTS_O,BTTS oui,0,0.521346,0.521346,calcul,gagne,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,DC_12,12,0,0.818341,0.818341,marche,gagne,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,DC_1X,1X,0,0.872827,0.872827,marche,gagne,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,DC_X2,X2,0,0.308832,0.308832,marche,perdu,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,DOM_2PLUS,dom +1.5,0,0.664735,0.664735,calcul,gagne,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,DOM_MARQUE,dom marque,0,0.897815,0.897815,calcul,gagne,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,EXT_2PLUS,ext +1.5,0,0.211357,0.231401,calcul,perdu,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,EXT_MARQUE,ext marque,0,0.575018,0.584367,calcul,gagne,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,HCP_A_+1,HC dom +1,0,0.537903,0.552991,calcul,perdu,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,HCP_H_+1,HC dom +1,0,0.961966,0.966271,calcul,gagne,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,HT_1,MT 1,0,0.502769,0.50857,calcul,gagne,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,HT_2,MT 2,0,0.131023,0.14018,calcul,perdu,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,HT_N,MT N,0,0.366208,0.338199,calcul,perdu,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,HT_OV_0.5,MT +0.5,0,0.744311,0.744311,calcul,gagne,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,HT_OV_1.5,MT +1.5,0,0.409187,0.406652,calcul,gagne,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,HT_UN_0.5,MT +0.5,1,0.255689,0.255689,calcul,perdu,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,HT_UN_1.5,MT +1.5,1,0.590813,0.593348,calcul,perdu,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,MRG_H_2,HC dom -1,0,0.462097,0.447009,calcul,gagne,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,MRG_H_3,HC dom -2,0,0.255158,0.23937,calcul,perdu,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,OV_0.5,+0.5,0,0.951488,0.9591,calcul,gagne,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,OV_1.5,+1.5,0,0.825444,0.825444,calcul,gagne,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,OV_2.5,+2.5,0,0.604534,0.604534,marche,gagne,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,OV_3.5,+3.5,0,0.38336,0.38336,calcul,gagne,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,OV_4.5,+4.5,0,0.208203,0.198693,calcul,perdu,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,UN_0.5,+0.5,1,0.048512,0.0409,calcul,perdu,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,UN_1.5,+1.5,1,0.174556,0.174556,calcul,perdu,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,UN_2.5,+2.5,1,0.395466,0.395466,marche,perdu,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,UN_3.5,+3.5,1,0.61664,0.61664,calcul,perdu,4.0.1
+FAC:2026-12-05:chesterfield:cheltenham-town,2026-12-05T15:00:00+00:00,FAC,UN_4.5,+4.5,1,0.791797,0.801307,calcul,gagne,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,1X2_1,1,0,0.283349,0.283349,marche,perdu,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,1X2_2,2,0,0.461202,0.461202,marche,gagne,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,1X2_N,N,0,0.255449,0.255449,marche,perdu,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,BTTS_N,BTTS oui,1,0.405133,0.405133,calcul,gagne,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,BTTS_O,BTTS oui,0,0.594867,0.594867,calcul,perdu,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,DC_12,12,0,0.744551,0.744551,marche,gagne,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,DC_1X,1X,0,0.538798,0.538798,marche,perdu,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,DC_X2,X2,0,0.716651,0.716651,marche,gagne,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,DOM_2PLUS,dom +1.5,0,0.366375,0.366375,calcul,perdu,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,DOM_MARQUE,dom marque,0,0.722197,0.722197,calcul,perdu,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,EXT_2PLUS,ext +1.5,0,0.501907,0.519457,calcul,perdu,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,EXT_MARQUE,ext marque,0,0.814452,0.84124,calcul,gagne,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,HCP_A_+1,HC dom +1,0,0.876262,0.889653,calcul,gagne,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,HCP_H_+1,HC dom +1,0,0.751895,0.77997,calcul,gagne,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,HT_1,MT 1,0,0.240419,0.218833,calcul,perdu,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,HT_2,MT 2,0,0.350093,0.385262,calcul,gagne,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,HT_N,MT N,0,0.409488,0.402508,calcul,perdu,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,HT_OV_0.5,MT +0.5,0,0.723537,0.723537,calcul,gagne,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,HT_OV_1.5,MT +1.5,0,0.383767,0.378873,calcul,perdu,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,HT_UN_0.5,MT +0.5,1,0.276463,0.276463,calcul,perdu,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,HT_UN_1.5,MT +1.5,1,0.616233,0.621127,calcul,gagne,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,MRG_A_2,HC dom -1,0,0.248105,0.22003,calcul,perdu,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,MRG_A_3,HC dom -2,0,0.10597,0.094033,calcul,perdu,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,MRG_H_2,HC dom -1,0,0.123738,0.110105,calcul,perdu,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,OV_0.5,+0.5,0,0.941782,0.953089,calcul,gagne,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,OV_1.5,+1.5,0,0.802279,0.802279,calcul,perdu,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,OV_2.5,+2.5,0,0.569948,0.569948,marche,perdu,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,OV_3.5,+3.5,0,0.344991,0.344991,calcul,perdu,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,OV_4.5,+4.5,0,0.178937,0.171145,calcul,perdu,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,UN_0.5,+0.5,1,0.058218,0.046911,calcul,perdu,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,UN_1.5,+1.5,1,0.197721,0.197721,calcul,gagne,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,UN_2.5,+2.5,1,0.430052,0.430052,marche,gagne,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,UN_3.5,+3.5,1,0.655009,0.655009,calcul,gagne,4.0.1
+FAC:2026-12-05:colchester-united:mansfield-town,2026-12-05T15:00:00+00:00,FAC,UN_4.5,+4.5,1,0.821063,0.828855,calcul,gagne,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,1X2_1,1,0,0.310424,0.310424,marche,gagne,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,1X2_2,2,0,0.39916,0.39916,marche,perdu,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,1X2_N,N,0,0.290415,0.290415,marche,perdu,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,BTTS_N,BTTS oui,1,0.500258,0.500258,calcul,perdu,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,BTTS_O,BTTS oui,0,0.499742,0.499742,calcul,gagne,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,DC_12,12,0,0.709585,0.709585,marche,gagne,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,DC_1X,1X,0,0.60084,0.60084,marche,gagne,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,DC_X2,X2,0,0.689576,0.689576,marche,perdu,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,DOM_2PLUS,dom +1.5,0,0.309316,0.309316,calcul,gagne,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,DOM_MARQUE,dom marque,0,0.674638,0.674638,calcul,gagne,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,EXT_2PLUS,ext +1.5,0,0.375515,0.391911,calcul,perdu,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,EXT_MARQUE,ext marque,0,0.729262,0.763269,calcul,gagne,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,HCP_A_+1,HC dom +1,0,0.872411,0.886177,calcul,perdu,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,HCP_H_+1,HC dom +1,0,0.815204,0.835617,calcul,gagne,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,HT_1,MT 1,0,0.243934,0.221209,calcul,gagne,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,HT_2,MT 2,0,0.297425,0.313503,calcul,perdu,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,HT_N,MT N,0,0.458642,0.475831,calcul,perdu,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,HT_OV_0.5,MT +0.5,0,0.652418,0.652418,calcul,gagne,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,HT_OV_1.5,MT +1.5,0,0.297245,0.275789,calcul,gagne,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,HT_UN_0.5,MT +0.5,1,0.347582,0.347582,calcul,perdu,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,HT_UN_1.5,MT +1.5,1,0.702755,0.724211,calcul,perdu,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,MRG_A_2,HC dom -1,0,0.184796,0.164383,calcul,perdu,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,MRG_A_3,HC dom -2,0,0.065388,0.059183,calcul,perdu,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,MRG_H_2,HC dom -1,0,0.127589,0.11362,calcul,gagne,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,OV_0.5,+0.5,0,0.904158,0.936785,calcul,gagne,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,OV_1.5,+1.5,0,0.705664,0.705664,calcul,gagne,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,OV_2.5,+2.5,0,0.438642,0.438642,marche,gagne,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,OV_3.5,+3.5,0,0.227449,0.227449,calcul,gagne,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,OV_4.5,+4.5,0,0.099594,0.094944,calcul,perdu,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,UN_0.5,+0.5,1,0.095842,0.063215,calcul,perdu,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,UN_1.5,+1.5,1,0.294336,0.294336,calcul,perdu,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,UN_2.5,+2.5,1,0.561358,0.561358,marche,perdu,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,UN_3.5,+3.5,1,0.772551,0.772551,calcul,perdu,4.0.1
+FAC:2026-12-05:exeter-city:stevenage,2026-12-05T15:00:00+00:00,FAC,UN_4.5,+4.5,1,0.900406,0.905056,calcul,gagne,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,1X2_1,1,0,0.52964,0.52964,marche,gagne,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,1X2_2,2,0,0.236731,0.236731,marche,perdu,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,1X2_N,N,0,0.233629,0.233629,marche,perdu,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,BTTS_N,BTTS oui,1,0.426275,0.426275,calcul,perdu,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,BTTS_O,BTTS oui,0,0.573725,0.573725,calcul,gagne,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,DC_12,12,0,0.766371,0.766371,marche,gagne,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,DC_1X,1X,0,0.763269,0.763269,marche,gagne,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,DC_X2,X2,0,0.47036,0.47036,marche,perdu,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,DOM_2PLUS,dom +1.5,0,0.540952,0.540952,calcul,gagne,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,DOM_MARQUE,dom marque,0,0.836799,0.836799,calcul,gagne,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,EXT_2PLUS,ext +1.5,0,0.31297,0.332276,calcul,gagne,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,EXT_MARQUE,ext marque,0,0.677878,0.70016,calcul,gagne,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,HCP_A_+1,HC dom +1,0,0.70014,0.730533,calcul,gagne,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,HCP_H_+1,HC dom +1,0,0.908828,0.919039,calcul,gagne,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,HT_1,MT 1,0,0.389452,0.398626,calcul,gagne,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,HT_2,MT 2,0,0.204884,0.20434,calcul,perdu,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,HT_N,MT N,0,0.405664,0.396808,calcul,perdu,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,HT_OV_0.5,MT +0.5,0,0.721453,0.721453,calcul,gagne,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,HT_OV_1.5,MT +1.5,0,0.380416,0.375212,calcul,perdu,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,HT_UN_0.5,MT +0.5,1,0.278547,0.278547,calcul,perdu,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,HT_UN_1.5,MT +1.5,1,0.619584,0.624788,calcul,gagne,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,MRG_A_2,HC dom -1,0,0.091172,0.080385,calcul,perdu,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,MRG_H_2,HC dom -1,0,0.29986,0.269467,calcul,perdu,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,MRG_H_3,HC dom -2,0,0.136911,0.120427,calcul,perdu,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,OV_0.5,+0.5,0,0.940952,0.950573,calcul,gagne,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,OV_1.5,+1.5,0,0.799055,0.799055,calcul,gagne,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,OV_2.5,+2.5,0,0.561358,0.561358,marche,gagne,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,OV_3.5,+3.5,0,0.340581,0.340581,calcul,gagne,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,OV_4.5,+4.5,0,0.17568,0.168079,calcul,gagne,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,UN_0.5,+0.5,1,0.059048,0.049427,calcul,perdu,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,UN_1.5,+1.5,1,0.200945,0.200945,calcul,perdu,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,UN_2.5,+2.5,1,0.438642,0.438642,marche,perdu,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,UN_3.5,+3.5,1,0.659419,0.659419,calcul,perdu,4.0.1
+FAC:2026-12-05:grimsby-town:oldham-athletic,2026-12-05T15:00:00+00:00,FAC,UN_4.5,+4.5,1,0.82432,0.831921,calcul,perdu,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,1X2_1,1,0,0.393109,0.393109,marche,perdu,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,1X2_2,2,0,0.3358,0.3358,marche,perdu,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,1X2_N,N,0,0.271091,0.271091,marche,gagne,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,BTTS_N,BTTS oui,1,0.415718,0.415718,calcul,perdu,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,BTTS_O,BTTS oui,0,0.584282,0.584282,calcul,gagne,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,DC_12,12,0,0.728909,0.728909,marche,perdu,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,DC_1X,1X,0,0.6642,0.6642,marche,gagne,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,DC_X2,X2,0,0.606891,0.606891,marche,gagne,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,DOM_2PLUS,dom +1.5,0,0.439523,0.439523,calcul,gagne,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,DOM_MARQUE,dom marque,0,0.775097,0.775097,calcul,gagne,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,EXT_2PLUS,ext +1.5,0,0.396223,0.406421,calcul,gagne,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,EXT_MARQUE,ext marque,0,0.744764,0.782308,calcul,gagne,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,HCP_A_+1,HC dom +1,0,0.804356,0.826136,calcul,gagne,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,HCP_H_+1,HC dom +1,0,0.843538,0.86038,calcul,gagne,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,HT_1,MT 1,0,0.307162,0.296607,calcul,gagne,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,HT_2,MT 2,0,0.272275,0.276454,calcul,perdu,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,HT_N,MT N,0,0.420563,0.419011,calcul,perdu,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,HT_OV_0.5,MT +0.5,0,0.710465,0.710465,calcul,gagne,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,HT_OV_1.5,MT +1.5,0,0.366797,0.36033,calcul,gagne,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,HT_UN_0.5,MT +0.5,1,0.289535,0.289535,calcul,perdu,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,HT_UN_1.5,MT +1.5,1,0.633203,0.63967,calcul,perdu,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,MRG_A_2,HC dom -1,0,0.156462,0.13962,calcul,perdu,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,MRG_A_3,HC dom -2,0,0.055959,0.050794,calcul,perdu,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,MRG_H_2,HC dom -1,0,0.195644,0.173864,calcul,perdu,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,MRG_H_3,HC dom -2,0,0.075655,0.068174,calcul,perdu,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,OV_0.5,+0.5,0,0.935579,0.940042,calcul,gagne,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,OV_1.5,+1.5,0,0.785576,0.785576,calcul,gagne,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,OV_2.5,+2.5,0,0.546875,0.546875,marche,gagne,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,OV_3.5,+3.5,0,0.320914,0.320914,calcul,gagne,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,OV_4.5,+4.5,0,0.161412,0.154649,calcul,perdu,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,UN_0.5,+0.5,1,0.064421,0.059958,calcul,perdu,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,UN_1.5,+1.5,1,0.214424,0.214424,calcul,perdu,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,UN_2.5,+2.5,1,0.453125,0.453125,marche,perdu,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,UN_3.5,+3.5,1,0.679086,0.679086,calcul,perdu,4.0.1
+FAC:2026-12-05:port-vale:leyton-orient,2026-12-05T15:00:00+00:00,FAC,UN_4.5,+4.5,1,0.838588,0.845351,calcul,gagne,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,1X2_1,1,0,0.33426,0.33426,marche,gagne,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,1X2_2,2,0,0.400107,0.400107,marche,perdu,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,1X2_N,N,0,0.265633,0.265633,marche,perdu,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,BTTS_N,BTTS oui,1,0.392256,0.392256,calcul,perdu,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,BTTS_O,BTTS oui,0,0.607744,0.607744,calcul,gagne,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,DC_12,12,0,0.734367,0.734367,marche,gagne,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,DC_1X,1X,0,0.599893,0.599893,marche,gagne,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,DC_X2,X2,0,0.66574,0.66574,marche,perdu,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,DOM_2PLUS,dom +1.5,0,0.415824,0.415824,calcul,gagne,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,DOM_MARQUE,dom marque,0,0.758829,0.758829,calcul,gagne,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,EXT_2PLUS,ext +1.5,0,0.465458,0.468502,calcul,perdu,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,EXT_MARQUE,ext marque,0,0.79204,0.822598,calcul,gagne,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,HCP_A_+1,HC dom +1,0,0.840728,0.857925,calcul,gagne,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,HCP_H_+1,HC dom +1,0,0.79501,0.817968,calcul,gagne,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,HT_1,MT 1,0,0.27495,0.254189,calcul,gagne,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,HT_2,MT 2,0,0.315145,0.339608,calcul,perdu,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,HT_N,MT N,0,0.409905,0.403129,calcul,perdu,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,HT_OV_0.5,MT +0.5,0,0.726625,0.726625,calcul,gagne,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,HT_OV_1.5,MT +1.5,0,0.388192,0.383709,calcul,perdu,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,HT_UN_0.5,MT +0.5,1,0.273375,0.273375,calcul,perdu,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,HT_UN_1.5,MT +1.5,1,0.611808,0.616291,calcul,gagne,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,MRG_A_2,HC dom -1,0,0.20499,0.182032,calcul,perdu,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,MRG_A_3,HC dom -2,0,0.082143,0.073708,calcul,perdu,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,MRG_H_2,HC dom -1,0,0.159272,0.142075,calcul,perdu,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,MRG_H_3,HC dom -2,0,0.058511,0.053064,calcul,perdu,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,OV_0.5,+0.5,0,0.943125,0.957163,calcul,gagne,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,OV_1.5,+1.5,0,0.806474,0.806474,calcul,gagne,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,OV_2.5,+2.5,0,0.578406,0.578406,marche,gagne,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,OV_3.5,+3.5,0,0.351124,0.351124,calcul,perdu,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,OV_4.5,+4.5,0,0.183505,0.175445,calcul,perdu,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,UN_0.5,+0.5,1,0.056875,0.042837,calcul,perdu,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,UN_1.5,+1.5,1,0.193526,0.193526,calcul,perdu,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,UN_2.5,+2.5,1,0.421594,0.421594,marche,perdu,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,UN_3.5,+3.5,1,0.648876,0.648876,calcul,gagne,4.0.1
+FAC:2026-12-05:reading:stockport-county,2026-12-05T15:00:00+00:00,FAC,UN_4.5,+4.5,1,0.816495,0.824555,calcul,gagne,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,1X2_1,1,0,0.384729,0.384729,marche,perdu,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,1X2_2,2,0,0.348341,0.348341,marche,gagne,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,1X2_N,N,0,0.26693,0.26693,marche,perdu,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,BTTS_N,BTTS oui,1,0.414024,0.414024,calcul,perdu,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,BTTS_O,BTTS oui,0,0.585976,0.585976,calcul,gagne,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,DC_12,12,0,0.73307,0.73307,marche,gagne,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,DC_1X,1X,0,0.651659,0.651659,marche,perdu,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,DC_X2,X2,0,0.615271,0.615271,marche,gagne,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,DOM_2PLUS,dom +1.5,0,0.432861,0.432861,calcul,gagne,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,DOM_MARQUE,dom marque,0,0.770603,0.770603,calcul,gagne,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,EXT_2PLUS,ext +1.5,0,0.405249,0.412745,calcul,gagne,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,EXT_MARQUE,ext marque,0,0.751312,0.78872,calcul,gagne,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,HCP_A_+1,HC dom +1,0,0.811516,0.832394,calcul,gagne,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,HCP_H_+1,HC dom +1,0,0.836522,0.854248,calcul,gagne,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,HT_1,MT 1,0,0.301006,0.288501,calcul,perdu,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,HT_2,MT 2,0,0.278756,0.286001,calcul,perdu,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,HT_N,MT N,0,0.420238,0.418526,calcul,gagne,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,HT_OV_0.5,MT +0.5,0,0.711221,0.711221,calcul,gagne,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,HT_OV_1.5,MT +1.5,0,0.367795,0.36142,calcul,gagne,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,HT_UN_0.5,MT +0.5,1,0.288779,0.288779,calcul,perdu,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,HT_UN_1.5,MT +1.5,1,0.632205,0.63858,calcul,perdu,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,MRG_A_2,HC dom -1,0,0.163478,0.145752,calcul,perdu,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,MRG_A_3,HC dom -2,0,0.059422,0.053875,calcul,perdu,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,MRG_H_2,HC dom -1,0,0.188484,0.167606,calcul,perdu,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,MRG_H_3,HC dom -2,0,0.072002,0.065058,calcul,perdu,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,OV_0.5,+0.5,0,0.935939,0.939929,calcul,gagne,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,OV_1.5,+1.5,0,0.786586,0.786586,calcul,gagne,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,OV_2.5,+2.5,0,0.546875,0.546875,marche,gagne,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,OV_3.5,+3.5,0,0.322298,0.322298,calcul,gagne,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,OV_4.5,+4.5,0,0.162403,0.155581,calcul,gagne,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,UN_0.5,+0.5,1,0.064061,0.060071,calcul,perdu,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,UN_1.5,+1.5,1,0.213414,0.213414,calcul,perdu,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,UN_2.5,+2.5,1,0.453125,0.453125,marche,perdu,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,UN_3.5,+3.5,1,0.677702,0.677702,calcul,perdu,4.0.1
+FAC:2026-12-05:rochdale:newport-county,2026-12-05T15:00:00+00:00,FAC,UN_4.5,+4.5,1,0.837597,0.844419,calcul,perdu,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,1X2_1,1,0,0.341282,0.341282,marche,gagne,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,1X2_2,2,0,0.392341,0.392341,marche,perdu,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,1X2_N,N,0,0.266376,0.266376,marche,perdu,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,BTTS_N,BTTS oui,1,0.436422,0.436422,calcul,gagne,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,BTTS_O,BTTS oui,0,0.563578,0.563578,calcul,perdu,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,DC_12,12,0,0.733624,0.733624,marche,gagne,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,DC_1X,1X,0,0.607659,0.607659,marche,gagne,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,DC_X2,X2,0,0.658718,0.658718,marche,perdu,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,DOM_2PLUS,dom +1.5,0,0.378832,0.378832,calcul,gagne,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,DOM_MARQUE,dom marque,0,0.731792,0.731792,calcul,gagne,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,EXT_2PLUS,ext +1.5,0,0.417814,0.42155,calcul,perdu,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,EXT_MARQUE,ext marque,0,0.760225,0.796134,calcul,perdu,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,HCP_A_+1,HC dom +1,0,0.846636,0.863088,calcul,perdu,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,HCP_H_+1,HC dom +1,0,0.811847,0.832683,calcul,gagne,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,HT_1,MT 1,0,0.269306,0.246758,calcul,gagne,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,HT_2,MT 2,0,0.300643,0.318244,calcul,perdu,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,HT_N,MT N,0,0.430051,0.433149,calcul,perdu,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,HT_OV_0.5,MT +0.5,0,0.696107,0.696107,calcul,gagne,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,HT_OV_1.5,MT +1.5,0,0.348569,0.340307,calcul,gagne,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,HT_UN_0.5,MT +0.5,1,0.303893,0.303893,calcul,perdu,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,HT_UN_1.5,MT +1.5,1,0.651431,0.659693,calcul,perdu,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,MRG_A_2,HC dom -1,0,0.188153,0.167317,calcul,perdu,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,MRG_A_3,HC dom -2,0,0.070542,0.063769,calcul,perdu,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,MRG_H_2,HC dom -1,0,0.153364,0.136912,calcul,gagne,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,MRG_H_3,HC dom -2,0,0.053487,0.048593,calcul,gagne,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,OV_0.5,+0.5,0,0.928439,0.942293,calcul,gagne,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,OV_1.5,+1.5,0,0.766473,0.766473,calcul,gagne,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,OV_2.5,+2.5,0,0.515873,0.515873,marche,gagne,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,OV_3.5,+3.5,0,0.295641,0.295641,calcul,perdu,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,OV_4.5,+4.5,0,0.143716,0.137948,calcul,perdu,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,UN_0.5,+0.5,1,0.071561,0.057707,calcul,perdu,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,UN_1.5,+1.5,1,0.233527,0.233527,calcul,perdu,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,UN_2.5,+2.5,1,0.484127,0.484127,marche,perdu,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,UN_3.5,+3.5,1,0.704359,0.704359,calcul,gagne,4.0.1
+FAC:2026-12-05:rotherham-united:bristol-rovers,2026-12-05T15:00:00+00:00,FAC,UN_4.5,+4.5,1,0.856284,0.862052,calcul,gagne,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,1X2_1,1,0,0.402224,0.402224,marche,gagne,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,1X2_2,2,0,0.313462,0.313462,marche,perdu,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,1X2_N,N,0,0.284314,0.284314,marche,perdu,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,BTTS_N,BTTS oui,1,0.481718,0.481718,calcul,perdu,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,BTTS_O,BTTS oui,0,0.518282,0.518282,calcul,gagne,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,DC_12,12,0,0.715686,0.715686,marche,gagne,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,DC_1X,1X,0,0.686538,0.686538,marche,gagne,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,DC_X2,X2,0,0.597776,0.597776,marche,perdu,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,DOM_2PLUS,dom +1.5,0,0.391959,0.391959,calcul,gagne,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,DOM_MARQUE,dom marque,0,0.741628,0.741628,calcul,gagne,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,EXT_2PLUS,ext +1.5,0,0.325258,0.346749,calcul,gagne,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,EXT_MARQUE,ext marque,0,0.688566,0.713287,calcul,gagne,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,HCP_A_+1,HC dom +1,0,0.810095,0.831152,calcul,gagne,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,HCP_H_+1,HC dom +1,0,0.868221,0.882396,calcul,gagne,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,HT_1,MT 1,0,0.301961,0.289757,calcul,perdu,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,HT_2,MT 2,0,0.248238,0.241044,calcul,perdu,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,HT_N,MT N,0,0.449802,0.462626,calcul,gagne,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,HT_OV_0.5,MT +0.5,0,0.665617,0.665617,calcul,gagne,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,HT_OV_1.5,MT +1.5,0,0.312098,0.294461,calcul,gagne,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,HT_UN_0.5,MT +0.5,1,0.334383,0.334383,calcul,perdu,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,HT_UN_1.5,MT +1.5,1,0.687902,0.705539,calcul,perdu,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,MRG_A_2,HC dom -1,0,0.131779,0.117444,calcul,perdu,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,MRG_H_2,HC dom -1,0,0.189905,0.168848,calcul,perdu,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,MRG_H_3,HC dom -2,0,0.068922,0.062328,calcul,perdu,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,OV_0.5,+0.5,0,0.911912,0.926177,calcul,gagne,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,OV_1.5,+1.5,0,0.724389,0.724389,calcul,gagne,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,OV_2.5,+2.5,0,0.461942,0.461942,marche,gagne,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,OV_3.5,+3.5,0,0.246691,0.246691,calcul,gagne,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,OV_4.5,+4.5,0,0.1115,0.106548,calcul,gagne,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,UN_0.5,+0.5,1,0.088088,0.073823,calcul,perdu,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,UN_1.5,+1.5,1,0.275611,0.275611,calcul,perdu,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,UN_2.5,+2.5,1,0.538058,0.538058,marche,perdu,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,UN_3.5,+3.5,1,0.753309,0.753309,calcul,perdu,4.0.1
+FAC:2026-12-05:shrewsbury-town:burton-albion,2026-12-05T15:00:00+00:00,FAC,UN_4.5,+4.5,1,0.8885,0.893452,calcul,perdu,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,1X2_1,1,0,0.425981,0.425981,marche,gagne,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,1X2_2,2,0,0.338412,0.338412,marche,perdu,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,1X2_N,N,0,0.235607,0.235607,marche,perdu,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,BTTS_N,BTTS oui,1,0.36774,0.36774,calcul,perdu,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,BTTS_O,BTTS oui,0,0.63226,0.63226,calcul,gagne,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,DC_12,12,0,0.764393,0.764393,marche,gagne,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,DC_1X,1X,0,0.661588,0.661588,marche,gagne,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,DC_X2,X2,0,0.574019,0.574019,marche,perdu,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,DOM_2PLUS,dom +1.5,0,0.499255,0.499255,calcul,gagne,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,DOM_MARQUE,dom marque,0,0.812874,0.812874,calcul,gagne,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,EXT_2PLUS,ext +1.5,0,0.43195,0.431455,calcul,perdu,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,EXT_MARQUE,ext marque,0,0.769983,0.804251,calcul,gagne,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,HCP_A_+1,HC dom +1,0,0.779194,0.804146,calcul,gagne,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,HCP_H_+1,HC dom +1,0,0.842549,0.859516,calcul,gagne,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,HT_1,MT 1,0,0.3283,0.324441,calcul,gagne,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,HT_2,MT 2,0,0.273316,0.277988,calcul,perdu,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,HT_N,MT N,0,0.398384,0.38596,calcul,perdu,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,HT_OV_0.5,MT +0.5,0,0.743822,0.743822,calcul,gagne,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,HT_OV_1.5,MT +1.5,0,0.412018,0.409745,calcul,gagne,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,HT_UN_0.5,MT +0.5,1,0.256178,0.256178,calcul,perdu,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,HT_UN_1.5,MT +1.5,1,0.587982,0.590255,calcul,perdu,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,MRG_A_2,HC dom -1,0,0.157451,0.140484,calcul,perdu,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,MRG_A_3,HC dom -2,0,0.05892,0.053429,calcul,perdu,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,MRG_H_2,HC dom -1,0,0.220806,0.195854,calcul,perdu,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,MRG_H_3,HC dom -2,0,0.092661,0.08268,calcul,perdu,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,OV_0.5,+0.5,0,0.950597,0.960667,calcul,gagne,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,OV_1.5,+1.5,0,0.827926,0.827926,calcul,gagne,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,OV_2.5,+2.5,0,0.604534,0.604534,marche,gagne,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,OV_3.5,+3.5,0,0.385345,0.385345,calcul,perdu,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,OV_4.5,+4.5,0,0.209762,0.200161,calcul,perdu,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,UN_0.5,+0.5,1,0.049403,0.039333,calcul,perdu,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,UN_1.5,+1.5,1,0.172074,0.172074,calcul,perdu,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,UN_2.5,+2.5,1,0.395466,0.395466,marche,perdu,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,UN_3.5,+3.5,1,0.614655,0.614655,calcul,gagne,4.0.1
+FAC:2026-12-05:wigan-athletic:barnsley,2026-12-05T15:00:00+00:00,FAC,UN_4.5,+4.5,1,0.790238,0.799839,calcul,gagne,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,1X2_1,1,0,0.532046,0.532046,marche,gagne,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,1X2_2,2,0,0.249016,0.249016,marche,perdu,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,1X2_N,N,0,0.218938,0.218938,marche,perdu,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,BTTS_N,BTTS oui,1,0.346944,0.346944,calcul,perdu,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,BTTS_O,BTTS oui,0,0.653056,0.653056,calcul,gagne,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,DC_12,12,0,0.781062,0.781062,marche,gagne,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,DC_1X,1X,0,0.750984,0.750984,marche,gagne,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,DC_X2,X2,0,0.467954,0.467954,marche,perdu,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,DOM_2PLUS,dom +1.5,0,0.608654,0.608654,calcul,gagne,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,DOM_MARQUE,dom marque,0,0.871896,0.871896,calcul,gagne,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,EXT_2PLUS,ext +1.5,0,0.393383,0.404431,calcul,gagne,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,EXT_MARQUE,ext marque,0,0.742679,0.779747,calcul,gagne,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,HCP_A_+1,HC dom +1,0,0.682074,0.713275,calcul,perdu,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,HCP_H_+1,HC dom +1,0,0.892569,0.904367,calcul,gagne,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,HT_1,MT 1,0,0.40283,0.414338,calcul,gagne,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,HT_2,MT 2,0,0.223349,0.219314,calcul,perdu,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,HT_N,MT N,0,0.37382,0.349357,calcul,perdu,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,HT_OV_0.5,MT +0.5,0,0.771469,0.771469,calcul,gagne,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,HT_OV_1.5,MT +1.5,0,0.45217,0.453632,calcul,gagne,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,HT_UN_0.5,MT +0.5,1,0.228531,0.228531,calcul,perdu,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,HT_UN_1.5,MT +1.5,1,0.54783,0.546368,calcul,perdu,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,MRG_A_2,HC dom -1,0,0.107431,0.095223,calcul,perdu,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,MRG_H_2,HC dom -1,0,0.317926,0.286725,calcul,gagne,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,MRG_H_3,HC dom -2,0,0.156328,0.139769,calcul,gagne,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,OV_0.5,+0.5,0,0.961519,0.952674,calcul,gagne,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,OV_1.5,+1.5,0,0.860069,0.860069,calcul,gagne,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,OV_2.5,+2.5,0,0.662635,0.675437,calcul,gagne,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,OV_3.5,+3.5,0,0.443005,0.443005,marche,gagne,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,OV_4.5,+4.5,0,0.258115,0.257362,calcul,gagne,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,UN_0.5,+0.5,1,0.038481,0.047326,calcul,perdu,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,UN_1.5,+1.5,1,0.139931,0.139931,calcul,perdu,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,UN_2.5,+2.5,1,0.337365,0.324563,calcul,perdu,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,UN_3.5,+3.5,1,0.556995,0.556995,marche,perdu,4.0.1
+FAC:2026-12-05:york-city:carlisle-united,2026-12-05T15:00:00+00:00,FAC,UN_4.5,+4.5,1,0.741885,0.742638,calcul,perdu,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,1X2_1,1,0,0.575653,0.575653,marche,perdu,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,1X2_2,2,0,0.191879,0.191879,marche,perdu,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,1X2_N,N,0,0.232468,0.232468,marche,gagne,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,BTTS_N,BTTS oui,1,0.42257,0.42257,calcul,perdu,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,BTTS_O,BTTS oui,0,0.57743,0.57743,calcul,gagne,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,DC_12,12,0,0.767532,0.767532,marche,perdu,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,DC_1X,1X,0,0.808121,0.808121,marche,gagne,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,DC_X2,X2,0,0.424347,0.424347,marche,gagne,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,DOM_2PLUS,dom +1.5,0,0.591014,0.591014,calcul,gagne,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,DOM_MARQUE,dom marque,0,0.863171,0.863171,calcul,gagne,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,EXT_2PLUS,ext +1.5,0,0.295399,0.311578,calcul,gagne,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,EXT_MARQUE,ext marque,0,0.662028,0.680694,calcul,gagne,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,HCP_A_+1,HC dom +1,0,0.650734,0.682138,calcul,gagne,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,HCP_H_+1,HC dom +1,0,0.925633,0.934204,calcul,gagne,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,HT_1,MT 1,0,0.425245,0.440664,calcul,perdu,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,HT_2,MT 2,0,0.184435,0.187758,calcul,gagne,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,HT_N,MT N,0,0.39032,0.373944,calcul,perdu,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,HT_OV_0.5,MT +0.5,0,0.736486,0.736486,calcul,gagne,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,HT_OV_1.5,MT +1.5,0,0.400301,0.396941,calcul,gagne,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,HT_UN_0.5,MT +0.5,1,0.263514,0.263514,calcul,perdu,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,HT_UN_1.5,MT +1.5,1,0.599699,0.603059,calcul,perdu,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,MRG_A_2,HC dom -1,0,0.074367,0.065096,calcul,perdu,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,MRG_H_2,HC dom -1,0,0.349266,0.317862,calcul,perdu,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,MRG_H_3,HC dom -2,0,0.171456,0.155436,calcul,perdu,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,OV_0.5,+0.5,0,0.947769,0.965643,calcul,gagne,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,OV_1.5,+1.5,0,0.817596,0.817596,calcul,gagne,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,OV_2.5,+2.5,0,0.594937,0.594937,marche,gagne,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,OV_3.5,+3.5,0,0.369301,0.369301,calcul,gagne,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,OV_4.5,+4.5,0,0.197289,0.188419,calcul,gagne,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,UN_0.5,+0.5,1,0.052231,0.034357,calcul,perdu,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,UN_1.5,+1.5,1,0.182404,0.182404,calcul,perdu,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,UN_2.5,+2.5,1,0.405063,0.405063,marche,perdu,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,UN_3.5,+3.5,1,0.630699,0.630699,calcul,perdu,4.0.1
+PL:2026-12-05:aston-villa:crystal-palace,2026-12-05T15:00:00+00:00,PL,UN_4.5,+4.5,1,0.802711,0.811581,calcul,perdu,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,1X2_1,1,0,0.718189,0.718189,marche,perdu,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,1X2_2,2,0,0.102071,0.102071,marche,gagne,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,1X2_N,N,0,0.17974,0.17974,marche,perdu,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,BTTS_N,BTTS oui,1,0.538774,0.538774,calcul,gagne,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,BTTS_O,BTTS oui,0,0.461226,0.461226,calcul,perdu,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,DC_12,12,0,0.82026,0.82026,marche,gagne,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,DC_1X,1X,0,0.897929,0.897929,marche,perdu,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,DC_X2,X2,0,0.281811,0.281811,marche,gagne,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,DOM_2PLUS,dom +1.5,0,0.657097,0.657097,calcul,perdu,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,DOM_MARQUE,dom marque,0,0.894443,0.894443,calcul,perdu,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,EXT_2PLUS,ext +1.5,0,0.160524,0.194603,calcul,gagne,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,EXT_MARQUE,ext marque,0,0.510092,0.533145,calcul,gagne,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,HCP_A_+1,HC dom +1,0,0.515471,0.538756,calcul,gagne,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,HCP_H_+1,HC dom +1,0,0.972734,0.975537,calcul,perdu,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,HT_1,MT 1,0,0.517619,0.520269,calcul,perdu,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,HT_2,MT 2,0,0.110688,0.120217,calcul,gagne,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,HT_N,MT N,0,0.371693,0.346187,calcul,perdu,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,HT_OV_0.5,MT +0.5,0,0.724891,0.724891,calcul,gagne,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,HT_OV_1.5,MT +1.5,0,0.381519,0.376417,calcul,perdu,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,HT_UN_0.5,MT +0.5,1,0.275109,0.275109,calcul,perdu,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,HT_UN_1.5,MT +1.5,1,0.618481,0.623583,calcul,gagne,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,MRG_H_2,HC dom -1,0,0.484529,0.461244,calcul,perdu,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,MRG_H_3,HC dom -2,0,0.268267,0.249366,calcul,perdu,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,OV_0.5,+0.5,0,0.943308,0.957719,calcul,gagne,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,OV_1.5,+1.5,0,0.800088,0.800088,calcul,gagne,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,OV_2.5,+2.5,0,0.56701,0.56701,marche,perdu,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,OV_3.5,+3.5,0,0.344263,0.344263,calcul,perdu,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,OV_4.5,+4.5,0,0.178398,0.170638,calcul,perdu,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,UN_0.5,+0.5,1,0.056692,0.042281,calcul,perdu,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,UN_1.5,+1.5,1,0.199912,0.199912,calcul,perdu,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,UN_2.5,+2.5,1,0.43299,0.43299,marche,gagne,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,UN_3.5,+3.5,1,0.655737,0.655737,calcul,gagne,4.0.1
+PL:2026-12-05:bournemouth:hull,2026-12-05T15:00:00+00:00,PL,UN_4.5,+4.5,1,0.821602,0.829362,calcul,gagne,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,1X2_1,1,0,0.686944,0.686944,marche,gagne,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,1X2_2,2,0,0.118596,0.118596,marche,perdu,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,1X2_N,N,0,0.194461,0.194461,marche,perdu,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,BTTS_N,BTTS oui,1,0.521146,0.521146,calcul,perdu,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,BTTS_O,BTTS oui,0,0.478854,0.478854,calcul,gagne,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,DC_12,12,0,0.805539,0.805539,marche,gagne,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,DC_1X,1X,0,0.881404,0.881404,marche,gagne,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,DC_X2,X2,0,0.313056,0.313056,marche,perdu,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,DOM_2PLUS,dom +1.5,0,0.633007,0.633007,calcul,gagne,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,DOM_MARQUE,dom marque,0,0.883484,0.883484,calcul,gagne,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,EXT_2PLUS,ext +1.5,0,0.179666,0.20846,calcul,perdu,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,EXT_MARQUE,ext marque,0,0.535945,0.550537,calcul,gagne,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,HCP_A_+1,HC dom +1,0,0.550766,0.561154,calcul,gagne,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,HCP_H_+1,HC dom +1,0,0.965951,0.969701,calcul,gagne,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,HT_1,MT 1,0,0.493947,0.501619,calcul,gagne,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,HT_2,MT 2,0,0.123776,0.133065,calcul,perdu,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,HT_N,MT N,0,0.382277,0.36196,calcul,perdu,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,HT_OV_0.5,MT +0.5,0,0.719271,0.719271,calcul,gagne,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,HT_OV_1.5,MT +1.5,0,0.37479,0.369064,calcul,perdu,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,HT_UN_0.5,MT +0.5,1,0.280729,0.280729,calcul,perdu,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,HT_UN_1.5,MT +1.5,1,0.62521,0.630936,calcul,gagne,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,MRG_H_2,HC dom -1,0,0.449234,0.438846,calcul,perdu,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,MRG_H_3,HC dom -2,0,0.239709,0.226117,calcul,perdu,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,OV_0.5,+0.5,0,0.940576,0.949434,calcul,gagne,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,OV_1.5,+1.5,0,0.793537,0.793537,calcul,gagne,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,OV_2.5,+2.5,0,0.556995,0.556995,marche,gagne,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,OV_3.5,+3.5,0,0.334288,0.334288,calcul,perdu,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,OV_4.5,+4.5,0,0.171067,0.163737,calcul,perdu,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,UN_0.5,+0.5,1,0.059424,0.050566,calcul,perdu,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,UN_1.5,+1.5,1,0.206463,0.206463,calcul,perdu,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,UN_2.5,+2.5,1,0.443005,0.443005,marche,perdu,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,UN_3.5,+3.5,1,0.665712,0.665712,calcul,gagne,4.0.1
+PL:2026-12-05:leeds:ipswich-town,2026-12-05T15:00:00+00:00,PL,UN_4.5,+4.5,1,0.828933,0.836263,calcul,gagne,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,1X2_1,1,0,0.541674,0.541674,marche,gagne,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,1X2_2,2,0,0.21323,0.21323,marche,perdu,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,1X2_N,N,0,0.245096,0.245096,marche,perdu,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,BTTS_N,BTTS oui,1,0.429641,0.429641,calcul,perdu,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,BTTS_O,BTTS oui,0,0.570359,0.570359,calcul,gagne,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,DC_12,12,0,0.754904,0.754904,marche,gagne,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,DC_1X,1X,0,0.78677,0.78677,marche,gagne,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,DC_X2,X2,0,0.458326,0.458326,marche,perdu,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,DOM_2PLUS,dom +1.5,0,0.554068,0.554068,calcul,gagne,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,DOM_MARQUE,dom marque,0,0.843946,0.843946,calcul,gagne,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,EXT_2PLUS,ext +1.5,0,0.30224,0.319636,calcul,perdu,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,EXT_MARQUE,ext marque,0,0.668281,0.688373,calcul,gagne,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,HCP_A_+1,HC dom +1,0,0.684803,0.715882,calcul,gagne,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,HCP_H_+1,HC dom +1,0,0.915766,0.9253,calcul,gagne,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,HT_1,MT 1,0,0.400715,0.411854,calcul,gagne,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,HT_2,MT 2,0,0.196645,0.197659,calcul,perdu,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,HT_N,MT N,0,0.40264,0.392302,calcul,perdu,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,HT_OV_0.5,MT +0.5,0,0.723357,0.723357,calcul,gagne,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,HT_OV_1.5,MT +1.5,0,0.382772,0.377786,calcul,perdu,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,HT_UN_0.5,MT +0.5,1,0.276643,0.276643,calcul,perdu,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,HT_UN_1.5,MT +1.5,1,0.617228,0.622214,calcul,gagne,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,MRG_A_2,HC dom -1,0,0.084234,0.074053,calcul,perdu,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,MRG_H_2,HC dom -1,0,0.315197,0.284118,calcul,perdu,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,MRG_H_3,HC dom -2,0,0.146902,0.130009,calcul,perdu,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,OV_0.5,+0.5,0,0.941867,0.95335,calcul,gagne,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,OV_1.5,+1.5,0,0.80132,0.80132,calcul,gagne,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,OV_2.5,+2.5,0,0.569948,0.569948,marche,gagne,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,OV_3.5,+3.5,0,0.344036,0.344036,calcul,perdu,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,OV_4.5,+4.5,0,0.17823,0.170479,calcul,perdu,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,UN_0.5,+0.5,1,0.058133,0.04665,calcul,perdu,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,UN_1.5,+1.5,1,0.19868,0.19868,calcul,perdu,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,UN_2.5,+2.5,1,0.430052,0.430052,marche,perdu,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,UN_3.5,+3.5,1,0.655964,0.655964,calcul,gagne,4.0.1
+LIGA:2026-12-05:rayo-vallecano:levante,2026-12-05T15:15:00+00:00,LIGA,UN_4.5,+4.5,1,0.82177,0.829521,calcul,gagne,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,1X2_1,1,0,0.059739,0.059739,marche,perdu,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,1X2_2,2,0,0.838426,0.838426,marche,gagne,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,1X2_N,N,0,0.101835,0.101835,marche,perdu,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,BTTS_N,BTTS oui,1,0.538584,0.538584,calcul,gagne,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,BTTS_O,BTTS oui,0,0.461416,0.461416,calcul,perdu,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,DC_12,12,0,0.898165,0.898165,marche,gagne,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,DC_1X,1X,0,0.161574,0.161574,marche,perdu,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,DC_X2,X2,0,0.940261,0.940261,marche,gagne,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,DOM_2PLUS,dom +1.5,0,0.141187,0.141187,calcul,perdu,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,DOM_MARQUE,dom marque,0,0.481873,0.481873,calcul,perdu,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,EXT_2PLUS,ext +1.5,0,0.804134,0.801559,calcul,gagne,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,EXT_MARQUE,ext marque,0,0.951303,0.969832,calcul,gagne,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,HCP_A_+1,HC dom +1,0,0.987656,0.988378,calcul,gagne,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,HCP_H_+1,HC dom +1,0,0.340101,0.361657,calcul,perdu,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,HT_1,MT 1,0,0.074786,0.07026,calcul,perdu,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,HT_2,MT 2,0,0.635349,0.651301,calcul,gagne,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,HT_N,MT N,0,0.289864,0.297839,calcul,perdu,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,HT_OV_0.5,MT +0.5,0,0.798789,0.798789,calcul,gagne,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,HT_OV_1.5,MT +1.5,0,0.488143,0.492968,calcul,gagne,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,HT_UN_0.5,MT +0.5,1,0.201211,0.201211,calcul,perdu,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,HT_UN_1.5,MT +1.5,1,0.511857,0.507032,calcul,perdu,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,MRG_A_2,HC dom -1,0,0.659899,0.638343,calcul,gagne,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,MRG_A_3,HC dom -2,0,0.446662,0.404285,calcul,gagne,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,OV_0.5,+0.5,0,0.971761,0.960092,calcul,gagne,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,OV_1.5,+1.5,0,0.884935,0.884935,calcul,gagne,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,OV_2.5,+2.5,0,0.71111,0.714826,calcul,gagne,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,OV_3.5,+3.5,0,0.5,0.5,marche,gagne,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,OV_4.5,+4.5,0,0.308852,0.333204,calcul,perdu,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,UN_0.5,+0.5,1,0.028239,0.039908,calcul,perdu,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,UN_1.5,+1.5,1,0.115065,0.115065,calcul,perdu,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,UN_2.5,+2.5,1,0.28889,0.285174,calcul,perdu,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,UN_3.5,+3.5,1,0.5,0.5,marche,perdu,4.0.1
+LP:2026-12-05:c-d-nacional:benfica,2026-12-05T15:30:00+00:00,LP,UN_4.5,+4.5,1,0.691148,0.666796,calcul,gagne,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,1X2_1,1,0,0.692561,0.692561,marche,perdu,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,1X2_2,2,0,0.111726,0.111726,marche,perdu,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,1X2_N,N,0,0.195712,0.195712,marche,gagne,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,BTTS_N,BTTS oui,1,0.554045,0.554045,calcul,perdu,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,BTTS_O,BTTS oui,0,0.445955,0.445955,calcul,gagne,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,DC_12,12,0,0.804288,0.804288,marche,perdu,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,DC_1X,1X,0,0.888274,0.888274,marche,gagne,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,DC_X2,X2,0,0.307439,0.307439,marche,gagne,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,DOM_2PLUS,dom +1.5,0,0.617692,0.617692,calcul,perdu,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,DOM_MARQUE,dom marque,0,0.876258,0.876258,calcul,gagne,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,EXT_2PLUS,ext +1.5,0,0.155361,0.191022,calcul,perdu,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,EXT_MARQUE,ext marque,0,0.50278,0.528227,calcul,gagne,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,HCP_A_+1,HC dom +1,0,0.550951,0.561271,calcul,gagne,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,HCP_H_+1,HC dom +1,0,0.970287,0.973432,calcul,gagne,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,HT_1,MT 1,0,0.493673,0.501403,calcul,perdu,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,HT_2,MT 2,0,0.115467,0.124909,calcul,gagne,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,HT_N,MT N,0,0.39086,0.374748,calcul,perdu,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,HT_OV_0.5,MT +0.5,0,0.703424,0.703424,calcul,gagne,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,HT_OV_1.5,MT +1.5,0,0.354047,0.346397,calcul,perdu,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,HT_UN_0.5,MT +0.5,1,0.296576,0.296576,calcul,perdu,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,HT_UN_1.5,MT +1.5,1,0.645953,0.653603,calcul,gagne,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,MRG_H_2,HC dom -1,0,0.449049,0.438729,calcul,perdu,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,MRG_H_3,HC dom -2,0,0.236192,0.222475,calcul,perdu,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,OV_0.5,+0.5,0,0.933083,0.940829,calcul,gagne,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,OV_1.5,+1.5,0,0.772308,0.772308,calcul,gagne,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,OV_2.5,+2.5,0,0.526316,0.526316,marche,perdu,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,OV_3.5,+3.5,0,0.305456,0.305456,calcul,perdu,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,OV_4.5,+4.5,0,0.150503,0.14438,calcul,perdu,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,UN_0.5,+0.5,1,0.066917,0.059171,calcul,perdu,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,UN_1.5,+1.5,1,0.227692,0.227692,calcul,perdu,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,UN_2.5,+2.5,1,0.473684,0.473684,marche,gagne,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,UN_3.5,+3.5,1,0.694544,0.694544,calcul,gagne,4.0.1
+L1:2026-12-05:lille:auxerre,2026-12-05T16:15:00+00:00,L1,UN_4.5,+4.5,1,0.849497,0.85562,calcul,gagne,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,1X2_1,1,0,0.622621,0.622621,marche,gagne,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,1X2_2,2,0,0.17563,0.17563,marche,perdu,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,1X2_N,N,0,0.201748,0.201748,marche,perdu,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,BTTS_N,BTTS oui,1,0.388298,0.388298,calcul,perdu,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,BTTS_O,BTTS oui,0,0.611702,0.611702,calcul,gagne,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,DC_12,12,0,0.798252,0.798252,marche,gagne,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,DC_1X,1X,0,0.82437,0.82437,marche,gagne,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,DC_X2,X2,0,0.377379,0.377379,marche,perdu,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,DOM_2PLUS,dom +1.5,0,0.659154,0.659154,calcul,gagne,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,DOM_MARQUE,dom marque,0,0.895356,0.895356,calcul,gagne,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,EXT_2PLUS,ext +1.5,0,0.312448,0.331661,calcul,perdu,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,EXT_MARQUE,ext marque,0,0.677417,0.699594,calcul,gagne,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,HCP_A_+1,HC dom +1,0,0.597655,0.617487,calcul,perdu,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,HCP_H_+1,HC dom +1,0,0.933414,0.941225,calcul,gagne,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,HT_1,MT 1,0,0.462341,0.476718,calcul,gagne,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,HT_2,MT 2,0,0.174352,0.179582,calcul,perdu,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,HT_N,MT N,0,0.363306,0.336664,calcul,perdu,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,HT_OV_0.5,MT +0.5,0,0.769674,0.769674,calcul,gagne,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,HT_OV_1.5,MT +1.5,0,0.448117,0.4492,calcul,gagne,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,HT_UN_0.5,MT +0.5,1,0.230326,0.230326,calcul,perdu,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,HT_UN_1.5,MT +1.5,1,0.551883,0.5508,calcul,perdu,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,MRG_A_2,HC dom -1,0,0.066586,0.05839,calcul,perdu,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,MRG_H_2,HC dom -1,0,0.402345,0.382513,calcul,gagne,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,MRG_H_3,HC dom -2,0,0.215348,0.20089,calcul,perdu,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,OV_0.5,+0.5,0,0.961071,0.952349,calcul,gagne,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,OV_1.5,+1.5,0,0.857029,0.857029,calcul,gagne,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,OV_2.5,+2.5,0,0.658053,0.671713,calcul,gagne,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,OV_3.5,+3.5,0,0.438642,0.438642,marche,gagne,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,OV_4.5,+4.5,0,0.253699,0.250761,calcul,perdu,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,UN_0.5,+0.5,1,0.038929,0.047651,calcul,perdu,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,UN_1.5,+1.5,1,0.142971,0.142971,calcul,perdu,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,UN_2.5,+2.5,1,0.341947,0.328287,calcul,perdu,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,UN_3.5,+3.5,1,0.561358,0.561358,marche,perdu,4.0.1
+PL:2026-12-05:manchester-united:coventry-city,2026-12-05T16:35:00+00:00,PL,UN_4.5,+4.5,1,0.746301,0.749239,calcul,gagne,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,1X2_1,1,0,0.161651,0.161651,marche,perdu,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,1X2_2,2,0,0.667795,0.667795,marche,perdu,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,1X2_N,N,0,0.170555,0.170555,marche,gagne,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,BTTS_N,BTTS oui,1,0.314843,0.314843,calcul,perdu,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,BTTS_O,BTTS oui,0,0.685157,0.685157,calcul,gagne,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,DC_12,12,0,0.829445,0.829445,marche,perdu,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,DC_1X,1X,0,0.332205,0.332205,marche,gagne,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,DC_X2,X2,0,0.838349,0.838349,marche,gagne,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,DOM_2PLUS,dom +1.5,0,0.376187,0.376187,calcul,gagne,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,DOM_MARQUE,dom marque,0,0.729776,0.729776,calcul,gagne,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,EXT_2PLUS,ext +1.5,0,0.753587,0.750605,calcul,gagne,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,EXT_MARQUE,ext marque,0,0.933625,0.959244,calcul,gagne,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,HCP_A_+1,HC dom +1,0,0.935424,0.943039,calcul,gagne,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,HCP_H_+1,HC dom +1,0,0.533344,0.550098,calcul,gagne,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,HT_1,MT 1,0,0.171722,0.172397,calcul,gagne,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,HT_2,MT 2,0,0.505891,0.521067,calcul,perdu,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,HT_N,MT N,0,0.322387,0.315032,calcul,perdu,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,HT_OV_0.5,MT +0.5,0,0.823864,0.823864,calcul,gagne,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,HT_OV_1.5,MT +1.5,0,0.537398,0.545579,calcul,gagne,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,HT_UN_0.5,MT +0.5,1,0.176136,0.176136,calcul,perdu,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,HT_UN_1.5,MT +1.5,1,0.462602,0.454421,calcul,perdu,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,MRG_A_2,HC dom -1,0,0.466656,0.449902,calcul,perdu,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,MRG_A_3,HC dom -2,0,0.278443,0.257127,calcul,perdu,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,MRG_H_2,HC dom -1,0,0.064576,0.056657,calcul,perdu,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,OV_0.5,+0.5,0,0.978244,0.9607,calcul,gagne,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,OV_1.5,+1.5,0,0.913763,0.913763,calcul,gagne,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,OV_2.5,+2.5,0,0.764948,0.76465,calcul,gagne,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,OV_3.5,+3.5,0,0.569948,0.569948,marche,gagne,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,OV_4.5,+4.5,0,0.375251,0.404256,calcul,gagne,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,UN_0.5,+0.5,1,0.021756,0.0393,calcul,perdu,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,UN_1.5,+1.5,1,0.086237,0.086237,calcul,perdu,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,UN_2.5,+2.5,1,0.235052,0.23535,calcul,perdu,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,UN_3.5,+3.5,1,0.430052,0.430052,marche,perdu,4.0.1
+SA:2026-12-05:frosinone:inter,2026-12-05T17:00:00+00:00,SA,UN_4.5,+4.5,1,0.624749,0.595744,calcul,perdu,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,1X2_1,1,0,0.065464,0.065464,marche,perdu,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,1X2_2,2,0,0.832395,0.832395,marche,gagne,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,1X2_N,N,0,0.102141,0.102141,marche,perdu,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,BTTS_N,BTTS oui,1,0.504075,0.504075,calcul,gagne,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,BTTS_O,BTTS oui,0,0.495925,0.495925,calcul,perdu,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,DC_12,12,0,0.897859,0.897859,marche,gagne,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,DC_1X,1X,0,0.167605,0.167605,marche,perdu,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,DC_X2,X2,0,0.934536,0.934536,marche,gagne,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,DOM_2PLUS,dom +1.5,0,0.165268,0.165268,calcul,perdu,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,DOM_MARQUE,dom marque,0,0.516678,0.516678,calcul,perdu,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,EXT_2PLUS,ext +1.5,0,0.812541,0.810033,calcul,gagne,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,EXT_MARQUE,ext marque,0,0.954059,0.971483,calcul,gagne,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,HCP_A_+1,HC dom +1,0,0.985441,0.986472,calcul,gagne,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,HCP_H_+1,HC dom +1,0,0.344283,0.365328,calcul,perdu,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,HT_1,MT 1,0,0.081211,0.07621,calcul,perdu,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,HT_2,MT 2,0,0.632548,0.648629,calcul,gagne,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,HT_N,MT N,0,0.286241,0.295923,calcul,perdu,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,HT_OV_0.5,MT +0.5,0,0.809288,0.809288,calcul,gagne,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,HT_OV_1.5,MT +1.5,0,0.506306,0.512828,calcul,gagne,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,HT_UN_0.5,MT +0.5,1,0.190712,0.190712,calcul,perdu,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,HT_UN_1.5,MT +1.5,1,0.493694,0.487172,calcul,perdu,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,MRG_A_2,HC dom -1,0,0.655717,0.634672,calcul,gagne,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,MRG_A_3,HC dom -2,0,0.446086,0.403735,calcul,gagne,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,OV_0.5,+0.5,0,0.974812,0.9607,calcul,gagne,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,OV_1.5,+1.5,0,0.896236,0.896236,calcul,gagne,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,OV_2.5,+2.5,0,0.732304,0.732103,calcul,gagne,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,OV_3.5,+3.5,0,0.526316,0.526316,marche,gagne,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,OV_4.5,+4.5,0,0.333597,0.364603,calcul,gagne,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,UN_0.5,+0.5,1,0.025188,0.0393,calcul,perdu,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,UN_1.5,+1.5,1,0.103764,0.103764,calcul,perdu,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,UN_2.5,+2.5,1,0.267696,0.267897,calcul,perdu,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,UN_3.5,+3.5,1,0.473684,0.473684,marche,perdu,4.0.1
+FAC:2026-12-05:dover-athletic:leicester-city,2026-12-05T17:15:00+00:00,FAC,UN_4.5,+4.5,1,0.666403,0.635397,calcul,perdu,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,1X2_1,1,0,0.461602,0.461602,marche,gagne,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,1X2_2,2,0,0.30092,0.30092,marche,perdu,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,1X2_N,N,0,0.237478,0.237478,marche,perdu,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,BTTS_N,BTTS oui,1,0.326429,0.326429,calcul,perdu,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,BTTS_O,BTTS oui,0,0.673571,0.673571,calcul,gagne,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,DC_12,12,0,0.762522,0.762522,marche,gagne,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,DC_1X,1X,0,0.69908,0.69908,marche,gagne,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,DC_X2,X2,0,0.538398,0.538398,marche,perdu,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,DOM_2PLUS,dom +1.5,0,0.571104,0.571104,calcul,gagne,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,DOM_MARQUE,dom marque,0,0.852974,0.852974,calcul,gagne,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,EXT_2PLUS,ext +1.5,0,0.451609,0.449141,calcul,perdu,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,EXT_MARQUE,ext marque,0,0.783101,0.815163,calcul,gagne,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,HCP_A_+1,HC dom +1,0,0.737287,0.766015,calcul,gagne,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,HCP_H_+1,HC dom +1,0,0.855117,0.870571,calcul,gagne,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,MRG_A_2,HC dom -1,0,0.144883,0.129403,calcul,perdu,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,MRG_A_3,HC dom -2,0,0.054994,0.049934,calcul,perdu,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,MRG_H_2,HC dom -1,0,0.262713,0.233985,calcul,perdu,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,MRG_H_3,HC dom -2,0,0.121268,0.107083,calcul,perdu,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,OV_0.5,+0.5,0,0.962504,0.953387,calcul,gagne,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,OV_1.5,+1.5,0,0.863841,0.863841,calcul,gagne,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,OV_2.5,+2.5,0,0.668949,0.680567,calcul,gagne,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,OV_3.5,+3.5,0,0.453125,0.453125,marche,perdu,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,OV_4.5,+4.5,0,0.264301,0.266609,calcul,perdu,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,UN_0.5,+0.5,1,0.037496,0.046613,calcul,perdu,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,UN_1.5,+1.5,1,0.136159,0.136159,calcul,perdu,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,UN_2.5,+2.5,1,0.331051,0.319433,calcul,perdu,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,UN_3.5,+3.5,1,0.546875,0.546875,marche,gagne,4.0.1
+BL:2026-12-05:eintracht-frankfurt:werder-bremen,2026-12-05T17:30:00+00:00,BL,UN_4.5,+4.5,1,0.735699,0.733391,calcul,gagne,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,1X2_1,1,0,0.472643,0.472643,marche,gagne,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,1X2_2,2,0,0.292146,0.292146,marche,perdu,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,1X2_N,N,0,0.235211,0.235211,marche,perdu,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,BTTS_N,BTTS oui,1,0.314945,0.314945,calcul,perdu,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,BTTS_O,BTTS oui,0,0.685055,0.685055,calcul,gagne,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,DC_12,12,0,0.764789,0.764789,marche,gagne,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,DC_1X,1X,0,0.707854,0.707854,marche,gagne,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,DC_X2,X2,0,0.527357,0.527357,marche,perdu,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,DOM_2PLUS,dom +1.5,0,0.591201,0.591201,calcul,gagne,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,DOM_MARQUE,dom marque,0,0.863265,0.863265,calcul,gagne,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,EXT_2PLUS,ext +1.5,0,0.458126,0.458252,calcul,perdu,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,EXT_MARQUE,ext marque,0,0.787338,0.818687,calcul,gagne,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,HCP_A_+1,HC dom +1,0,0.725114,0.754388,calcul,perdu,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,HCP_H_+1,HC dom +1,0,0.858346,0.873485,calcul,gagne,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,HT_1,MT 1,0,0.370869,0.376801,calcul,perdu,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,HT_2,MT 2,0,0.258397,0.256009,calcul,perdu,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,HT_N,MT N,0,0.370734,0.344758,calcul,gagne,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,HT_OV_0.5,MT +0.5,0,0.783079,0.783079,calcul,perdu,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,HT_OV_1.5,MT +1.5,0,0.470819,0.474024,calcul,perdu,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,HT_UN_0.5,MT +0.5,1,0.216921,0.216921,calcul,gagne,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,HT_UN_1.5,MT +1.5,1,0.529181,0.525976,calcul,gagne,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,MRG_A_2,HC dom -1,0,0.141654,0.126456,calcul,perdu,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,MRG_A_3,HC dom -2,0,0.054039,0.049084,calcul,perdu,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,MRG_H_2,HC dom -1,0,0.274886,0.245612,calcul,gagne,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,MRG_H_3,HC dom -2,0,0.130146,0.114656,calcul,perdu,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,OV_0.5,+0.5,0,0.965548,0.955592,calcul,gagne,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,OV_1.5,+1.5,0,0.873423,0.873423,calcul,gagne,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,OV_2.5,+2.5,0,0.68608,0.694487,calcul,gagne,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,OV_3.5,+3.5,0,0.473684,0.473684,marche,gagne,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,OV_4.5,+4.5,0,0.281703,0.292621,calcul,perdu,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,UN_0.5,+0.5,1,0.034452,0.044408,calcul,perdu,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,UN_1.5,+1.5,1,0.126577,0.126577,calcul,perdu,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,UN_2.5,+2.5,1,0.31392,0.305513,calcul,perdu,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,UN_3.5,+3.5,1,0.526316,0.526316,marche,perdu,4.0.1
+LIGA:2026-12-05:villarreal:real-sociedad,2026-12-05T17:30:00+00:00,LIGA,UN_4.5,+4.5,1,0.718297,0.707379,calcul,gagne,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,1X2_1,1,0,0.297212,0.297212,marche,perdu,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,1X2_2,2,0,0.419444,0.419444,marche,perdu,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,1X2_N,N,0,0.283344,0.283344,marche,gagne,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,BTTS_N,BTTS oui,1,0.468005,0.468005,calcul,gagne,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,BTTS_O,BTTS oui,0,0.531995,0.531995,calcul,perdu,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,DC_12,12,0,0.716656,0.716656,marche,perdu,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,DC_1X,1X,0,0.580556,0.580556,marche,gagne,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,DC_X2,X2,0,0.702788,0.702788,marche,gagne,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,DOM_2PLUS,dom +1.5,0,0.326528,0.326528,calcul,perdu,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,DOM_MARQUE,dom marque,0,0.689653,0.689653,calcul,perdu,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,EXT_2PLUS,ext +1.5,0,0.418324,0.421907,calcul,perdu,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,EXT_MARQUE,ext marque,0,0.760582,0.796431,calcul,perdu,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,HCP_A_+1,HC dom +1,0,0.874263,0.887848,calcul,gagne,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,HCP_H_+1,HC dom +1,0,0.793601,0.816737,calcul,gagne,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,MRG_A_2,HC dom -1,0,0.206399,0.183263,calcul,perdu,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,MRG_A_3,HC dom -2,0,0.078236,0.070375,calcul,perdu,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,MRG_H_2,HC dom -1,0,0.125737,0.11193,calcul,perdu,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,OV_0.5,+0.5,0,0.918241,0.917472,calcul,perdu,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,OV_1.5,+1.5,0,0.739997,0.739997,calcul,perdu,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,OV_2.5,+2.5,0,0.484127,0.484127,marche,perdu,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,OV_3.5,+3.5,0,0.263914,0.263914,calcul,perdu,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,OV_4.5,+4.5,0,0.122521,0.117291,calcul,perdu,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,UN_0.5,+0.5,1,0.081759,0.082528,calcul,gagne,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,UN_1.5,+1.5,1,0.260003,0.260003,calcul,gagne,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,UN_2.5,+2.5,1,0.515873,0.515873,marche,gagne,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,UN_3.5,+3.5,1,0.736086,0.736086,calcul,gagne,4.0.1
+PL:2026-12-05:nottingham-forest:brighton,2026-12-05T17:30:00+00:00,PL,UN_4.5,+4.5,1,0.877479,0.882709,calcul,gagne,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,1X2_1,1,0,0.124895,0.124895,marche,perdu,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,1X2_2,2,0,0.66483,0.66483,marche,perdu,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,1X2_N,N,0,0.210275,0.210275,marche,gagne,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,BTTS_N,BTTS oui,1,0.555721,0.555721,calcul,perdu,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,BTTS_O,BTTS oui,0,0.444279,0.444279,calcul,gagne,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,DC_12,12,0,0.789725,0.789725,marche,perdu,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,DC_1X,1X,0,0.33517,0.33517,marche,gagne,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,DC_X2,X2,0,0.875105,0.875105,marche,gagne,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,DOM_2PLUS,dom +1.5,0,0.160286,0.160286,calcul,gagne,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,DOM_MARQUE,dom marque,0,0.509758,0.509758,calcul,gagne,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,EXT_2PLUS,ext +1.5,0,0.585207,0.62141,calcul,gagne,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,EXT_MARQUE,ext marque,0,0.860235,0.883456,calcul,gagne,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,HCP_A_+1,HC dom +1,0,0.965955,0.969704,calcul,gagne,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,HCP_H_+1,HC dom +1,0,0.584523,0.601492,calcul,gagne,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,HT_1,MT 1,0,0.123603,0.123616,calcul,perdu,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,HT_2,MT 2,0,0.470827,0.480998,calcul,perdu,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,HT_N,MT N,0,0.40557,0.396669,calcul,gagne,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,HT_OV_0.5,MT +0.5,0,0.689179,0.689179,calcul,perdu,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,HT_OV_1.5,MT +1.5,0,0.336918,0.325661,calcul,perdu,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,HT_UN_0.5,MT +0.5,1,0.310821,0.310821,calcul,gagne,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,HT_UN_1.5,MT +1.5,1,0.663082,0.674339,calcul,gagne,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,MRG_A_2,HC dom -1,0,0.415477,0.398508,calcul,perdu,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,MRG_A_3,HC dom -2,0,0.208833,0.194142,calcul,perdu,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,OV_0.5,+0.5,0,0.925715,0.936369,calcul,gagne,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,OV_1.5,+1.5,0,0.753574,0.753574,calcul,gagne,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,OV_2.5,+2.5,0,0.5,0.5,marche,gagne,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,OV_3.5,+3.5,0,0.281647,0.281647,calcul,gagne,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,OV_4.5,+4.5,0,0.134226,0.128699,calcul,perdu,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,UN_0.5,+0.5,1,0.074285,0.063631,calcul,perdu,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,UN_1.5,+1.5,1,0.246426,0.246426,calcul,perdu,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,UN_2.5,+2.5,1,0.5,0.5,marche,perdu,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,UN_3.5,+3.5,1,0.718353,0.718353,calcul,perdu,4.0.1
+LP:2026-12-05:santa-clara:porto,2026-12-05T18:00:00+00:00,LP,UN_4.5,+4.5,1,0.865774,0.871301,calcul,gagne,4.0.1
