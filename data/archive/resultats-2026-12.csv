@@ -50,4 +50,11 @@ CDR:2026-12-03:real-jaen:valencia,2026-12-03T20:00:00+00:00,CDR,real-jaen,valenc
 CDR:2026-12-03:real-zaragoza:burgos,2026-12-03T20:00:00+00:00,CDR,real-zaragoza,burgos,5,0,3,0
 CI:2026-12-03:juventus:sassuolo,2026-12-03T20:00:00+00:00,CI,juventus,sassuolo,2,1,,
 PL:2026-12-03:tottenham:fulham,2026-12-03T20:00:00+00:00,PL,tottenham,fulham,1,1,0,1
+BL:2026-12-04:bayern-munich:paderborn,2026-12-04T19:30:00+00:00,BL,bayern-munich,paderborn,1,0,1,0
+FAC:2026-12-04:wimborne-town:bradford-city,2026-12-04T19:30:00+00:00,FAC,wimborne-town,bradford-city,0,2,0,1
+FAC:2026-12-04:wycombe-wanderers:milton-keynes-dons,2026-12-04T19:45:00+00:00,FAC,wycombe-wanderers,milton-keynes-dons,0,2,0,1
+L1:2026-12-04:toulouse:paris-saint-germain,2026-12-04T19:45:00+00:00,L1,toulouse,paris-saint-germain,0,2,,
+SA:2026-12-04:bologna:rome,2026-12-04T19:45:00+00:00,SA,bologna,rome,1,0,1,0
+LIGA:2026-12-04:alaves:espanyol,2026-12-04T20:00:00+00:00,LIGA,alaves,espanyol,2,2,1,1
+LP:2026-12-04:sporting-cp:maritimo,2026-12-04T20:15:00+00:00,LP,sporting-cp,maritimo,3,2,2,1
 LIGA:2026-12-09:rayo-vallecano:athletic-bilbao,2026-12-09T19:00:00+00:00,LIGA,rayo-vallecano,athletic-bilbao,0,0,,
