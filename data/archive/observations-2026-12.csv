@@ -3837,3 +3837,70 @@ SA:2026-12-06:milan:parma,2026-12-06T19:45:00+00:00,SA,UN_1.5,+1.5,1,0.18679,0.1
 SA:2026-12-06:milan:parma,2026-12-06T19:45:00+00:00,SA,UN_2.5,+2.5,1,0.413265,0.413265,marche,gagne,4.0.1
 SA:2026-12-06:milan:parma,2026-12-06T19:45:00+00:00,SA,UN_3.5,+3.5,1,0.634883,0.634883,calcul,gagne,4.0.1
 SA:2026-12-06:milan:parma,2026-12-06T19:45:00+00:00,SA,UN_4.5,+4.5,1,0.805917,0.814598,calcul,gagne,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,1X2_1,1,0,0.657233,0.657233,marche,perdu,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,1X2_2,2,0,0.138518,0.138518,marche,gagne,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,1X2_N,N,0,0.20425,0.20425,marche,perdu,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,BTTS_N,BTTS oui,1,0.470528,0.470528,calcul,perdu,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,BTTS_O,BTTS oui,0,0.529472,0.529472,calcul,gagne,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,DC_12,12,0,0.79575,0.79575,marche,gagne,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,DC_1X,1X,0,0.861482,0.861482,marche,perdu,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,DC_X2,X2,0,0.342767,0.342767,marche,gagne,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,DOM_2PLUS,dom +1.5,0,0.635752,0.635752,calcul,gagne,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,DOM_MARQUE,dom marque,0,0.884758,0.884758,calcul,gagne,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,EXT_2PLUS,ext +1.5,0,0.226466,0.242338,calcul,gagne,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,EXT_MARQUE,ext marque,0,0.59226,0.603186,calcul,gagne,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,HCP_A_+1,HC dom +1,0,0.574626,0.589437,calcul,gagne,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,HCP_H_+1,HC dom +1,0,0.954299,0.959674,calcul,gagne,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,HT_1,MT 1,0,0.47794,0.489007,calcul,gagne,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,HT_2,MT 2,0,0.143763,0.152686,calcul,perdu,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,HT_N,MT N,0,0.378297,0.356029,calcul,perdu,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,HT_OV_0.5,MT +0.5,0,0.735285,0.735285,calcul,gagne,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,HT_OV_1.5,MT +1.5,0,0.397216,0.393569,calcul,gagne,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,HT_UN_0.5,MT +0.5,1,0.264715,0.264715,calcul,perdu,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,HT_UN_1.5,MT +1.5,1,0.602784,0.606431,calcul,perdu,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,MRG_H_2,HC dom -1,0,0.425374,0.410563,calcul,perdu,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,MRG_H_3,HC dom -2,0,0.225228,0.211121,calcul,perdu,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,OV_0.5,+0.5,0,0.947546,0.966035,calcul,gagne,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,OV_1.5,+1.5,0,0.814792,0.814792,calcul,gagne,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,OV_2.5,+2.5,0,0.589744,0.589744,marche,gagne,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,OV_3.5,+3.5,0,0.365726,0.365726,calcul,gagne,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,OV_4.5,+4.5,0,0.194548,0.18584,calcul,gagne,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,UN_0.5,+0.5,1,0.052454,0.033965,calcul,perdu,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,UN_1.5,+1.5,1,0.185208,0.185208,calcul,perdu,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,UN_2.5,+2.5,1,0.410256,0.410256,marche,perdu,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,UN_3.5,+3.5,1,0.634274,0.634274,calcul,perdu,4.0.1
+LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,UN_4.5,+4.5,1,0.805452,0.81416,calcul,perdu,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,1X2_1,1,0,0.44746,0.44746,marche,gagne,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,1X2_2,2,0,0.252971,0.252971,marche,perdu,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,1X2_N,N,0,0.299568,0.299568,marche,perdu,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,BTTS_N,BTTS oui,1,0.509712,0.509712,calcul,perdu,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,BTTS_O,BTTS oui,0,0.490288,0.490288,calcul,gagne,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,DC_12,12,0,0.700432,0.700432,marche,gagne,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,DC_1X,1X,0,0.747029,0.747029,marche,gagne,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,DC_X2,X2,0,0.55254,0.55254,marche,perdu,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,DOM_2PLUS,dom +1.5,0,0.412906,0.412906,calcul,gagne,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,DOM_MARQUE,dom marque,0,0.756772,0.756772,calcul,gagne,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,EXT_2PLUS,ext +1.5,0,0.270005,0.281666,calcul,perdu,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,EXT_MARQUE,ext marque,0,0.63784,0.652935,calcul,gagne,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,HCP_A_+1,HC dom +1,0,0.77667,0.80194,calcul,perdu,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,HCP_H_+1,HC dom +1,0,0.900388,0.911424,calcul,gagne,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,HT_1,MT 1,0,0.329842,0.326471,calcul,gagne,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,HT_2,MT 2,0,0.214157,0.21186,calcul,perdu,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,HT_N,MT N,0,0.456001,0.471887,calcul,perdu,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,HT_OV_0.5,MT +0.5,0,0.652543,0.652543,calcul,gagne,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,HT_OV_1.5,MT +1.5,0,0.29712,0.275632,calcul,perdu,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,HT_UN_0.5,MT +0.5,1,0.347457,0.347457,calcul,perdu,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,HT_UN_1.5,MT +1.5,1,0.70288,0.724368,calcul,gagne,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,MRG_A_2,HC dom -1,0,0.099612,0.088087,calcul,perdu,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,MRG_H_2,HC dom -1,0,0.22333,0.19806,calcul,gagne,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,MRG_H_3,HC dom -2,0,0.084833,0.076003,calcul,perdu,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,OV_0.5,+0.5,0,0.904323,0.936786,calcul,gagne,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,OV_1.5,+1.5,0,0.705499,0.705499,calcul,gagne,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,OV_2.5,+2.5,0,0.444444,0.444444,marche,gagne,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,OV_3.5,+3.5,0,0.227449,0.227449,calcul,gagne,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,OV_4.5,+4.5,0,0.099594,0.094944,calcul,perdu,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,UN_0.5,+0.5,1,0.095677,0.063214,calcul,perdu,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,UN_1.5,+1.5,1,0.294501,0.294501,calcul,perdu,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,UN_2.5,+2.5,1,0.555556,0.555556,marche,perdu,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,UN_3.5,+3.5,1,0.772551,0.772551,calcul,perdu,4.0.1
+LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,UN_4.5,+4.5,1,0.900406,0.905056,calcul,gagne,4.0.1
