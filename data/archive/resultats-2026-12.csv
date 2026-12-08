@@ -122,4 +122,9 @@ L1:2026-12-06:marseille:nice,2026-12-06T19:45:00+00:00,L1,marseille,nice,1,0,0,0
 SA:2026-12-06:milan:parma,2026-12-06T19:45:00+00:00,SA,milan,parma,1,0,0,0
 LIGA:2026-12-06:atletico-madrid:real-betis,2026-12-06T20:00:00+00:00,LIGA,atletico-madrid,real-betis,5,6,2,1
 LP:2026-12-06:famalicao:academico-de-viseu,2026-12-06T20:30:00+00:00,LP,famalicao,academico-de-viseu,3,1,1,0
+SA:2026-12-07:venezia:sassuolo,2026-12-07T17:30:00+00:00,SA,venezia,sassuolo,2,1,0,1
+FAC:2026-12-07:guiseley:notts-county,2026-12-07T19:30:00+00:00,FAC,guiseley,notts-county,2,4,0,3
+SA:2026-12-07:fiorentina:cagliari,2026-12-07T19:45:00+00:00,SA,fiorentina,cagliari,3,1,2,1
+LIGA:2026-12-07:seville:malaga,2026-12-07T20:00:00+00:00,LIGA,seville,malaga,6,1,3,0
+LP:2026-12-07:alverca:moreirense,2026-12-07T20:15:00+00:00,LP,alverca,moreirense,4,2,2,0
 LIGA:2026-12-09:rayo-vallecano:athletic-bilbao,2026-12-09T19:00:00+00:00,LIGA,rayo-vallecano,athletic-bilbao,0,0,,
