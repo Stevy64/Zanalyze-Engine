@@ -4374,3 +4374,65 @@ UCL:2026-12-08:rome:sporting-cp,2026-12-08T20:00:00+00:00,UCL,UN_1.5,+1.5,1,0.12
 UCL:2026-12-08:rome:sporting-cp,2026-12-08T20:00:00+00:00,UCL,UN_2.5,+2.5,1,0.312498,0.304358,calcul,gagne,4.0.1
 UCL:2026-12-08:rome:sporting-cp,2026-12-08T20:00:00+00:00,UCL,UN_3.5,+3.5,1,0.526316,0.526316,marche,gagne,4.0.1
 UCL:2026-12-08:rome:sporting-cp,2026-12-08T20:00:00+00:00,UCL,UN_4.5,+4.5,1,0.716811,0.705157,calcul,gagne,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,1X2_1,1,0,0.382387,0.382387,marche,perdu,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,1X2_2,2,0,0.374524,0.374524,marche,perdu,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,1X2_N,N,0,0.243089,0.243089,marche,gagne,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,BTTS_N,BTTS oui,1,0.345558,0.345558,calcul,gagne,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,BTTS_O,BTTS oui,0,0.654442,0.654442,calcul,perdu,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,DC_12,12,0,0.756911,0.756911,marche,perdu,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,DC_1X,1X,0,0.625476,0.625476,marche,gagne,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,DC_X2,X2,0,0.617613,0.617613,marche,gagne,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,DOM_2PLUS,dom +1.5,0,0.489528,0.489528,calcul,perdu,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,DOM_MARQUE,dom marque,0,0.807015,0.807015,calcul,perdu,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,EXT_2PLUS,ext +1.5,0,0.483602,0.493867,calcul,perdu,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,EXT_MARQUE,ext marque,0,0.803393,0.832041,calcul,perdu,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,HCP_A_+1,HC dom +1,0,0.804449,0.826218,calcul,gagne,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,HCP_H_+1,HC dom +1,0,0.810137,0.831189,calcul,gagne,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,MRG_A_2,HC dom -1,0,0.189863,0.168811,calcul,perdu,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,MRG_A_3,HC dom -2,0,0.076935,0.069266,calcul,perdu,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,MRG_H_2,HC dom -1,0,0.195551,0.173782,calcul,perdu,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,MRG_H_3,HC dom -2,0,0.080026,0.071902,calcul,perdu,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,OV_0.5,+0.5,0,0.955966,0.951219,calcul,perdu,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,OV_1.5,+1.5,0,0.844015,0.844015,calcul,perdu,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,OV_2.5,+2.5,0,0.634857,0.654758,calcul,perdu,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,OV_3.5,+3.5,0,0.413265,0.413265,marche,perdu,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,OV_4.5,+4.5,0,0.232266,0.221344,calcul,perdu,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,UN_0.5,+0.5,1,0.044034,0.048781,calcul,gagne,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,UN_1.5,+1.5,1,0.155985,0.155985,calcul,gagne,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,UN_2.5,+2.5,1,0.365143,0.345242,calcul,gagne,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,UN_3.5,+3.5,1,0.586735,0.586735,marche,gagne,4.0.1
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,UN_4.5,+4.5,1,0.767734,0.778656,calcul,gagne,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,1X2_1,1,0,0.188321,0.188321,marche,perdu,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,1X2_2,2,0,0.584575,0.584575,marche,gagne,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,1X2_N,N,0,0.227104,0.227104,marche,perdu,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,BTTS_N,BTTS oui,1,0.445018,0.445018,calcul,gagne,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,BTTS_O,BTTS oui,0,0.554982,0.554982,calcul,perdu,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,DC_12,12,0,0.772896,0.772896,marche,gagne,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,DC_1X,1X,0,0.415425,0.415425,marche,perdu,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,DC_X2,X2,0,0.811679,0.811679,marche,gagne,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,DOM_2PLUS,dom +1.5,0,0.271999,0.271999,calcul,perdu,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,DOM_MARQUE,dom marque,0,0.639797,0.639797,calcul,perdu,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,EXT_2PLUS,ext +1.5,0,0.580572,0.616601,calcul,gagne,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,EXT_MARQUE,ext marque,0,0.85787,0.880834,calcul,gagne,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,HCP_A_+1,HC dom +1,0,0.93173,0.939706,calcul,gagne,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,HCP_H_+1,HC dom +1,0,0.648299,0.679173,calcul,perdu,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,HT_1,MT 1,0,0.176439,0.175585,calcul,perdu,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,HT_2,MT 2,0,0.426913,0.437864,calcul,gagne,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,HT_N,MT N,0,0.396647,0.383373,calcul,perdu,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,HT_OV_0.5,MT +0.5,0,0.72489,0.72489,calcul,gagne,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,HT_OV_1.5,MT +1.5,0,0.384289,0.379444,calcul,perdu,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,HT_UN_0.5,MT +0.5,1,0.27511,0.27511,calcul,perdu,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,HT_UN_1.5,MT +1.5,1,0.615711,0.620556,calcul,gagne,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,MRG_A_2,HC dom -1,0,0.351701,0.320827,calcul,gagne,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,MRG_A_3,HC dom -2,0,0.171121,0.155089,calcul,gagne,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,MRG_H_2,HC dom -1,0,0.06827,0.059841,calcul,perdu,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,OV_0.5,+0.5,0,0.942685,0.955828,calcul,gagne,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,OV_1.5,+1.5,0,0.802765,0.802765,calcul,gagne,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,OV_2.5,+2.5,0,0.569948,0.569948,marche,gagne,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,OV_3.5,+3.5,0,0.346517,0.346517,calcul,perdu,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,OV_4.5,+4.5,0,0.18007,0.172212,calcul,perdu,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,UN_0.5,+0.5,1,0.057315,0.044172,calcul,perdu,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,UN_1.5,+1.5,1,0.197235,0.197235,calcul,perdu,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,UN_2.5,+2.5,1,0.430052,0.430052,marche,perdu,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,UN_3.5,+3.5,1,0.653483,0.653483,calcul,gagne,4.0.1
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,UN_4.5,+4.5,1,0.81993,0.827788,calcul,gagne,4.0.1

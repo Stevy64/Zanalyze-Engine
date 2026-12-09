@@ -136,4 +136,6 @@ UCL:2026-12-08:bayern-munich:slavia-prague,2026-12-08T20:00:00+00:00,UCL,bayern-
 UCL:2026-12-08:manchester-united:rb-leipzig,2026-12-08T20:00:00+00:00,UCL,manchester-united,rb-leipzig,1,1,1,0
 UCL:2026-12-08:naples:bruges,2026-12-08T20:00:00+00:00,UCL,naples,bruges,2,1,1,1
 UCL:2026-12-08:rome:sporting-cp,2026-12-08T20:00:00+00:00,UCL,rome,sporting-cp,0,0,,
-LIGA:2026-12-09:rayo-vallecano:athletic-bilbao,2026-12-09T19:00:00+00:00,LIGA,rayo-vallecano,athletic-bilbao,0,0,,
+UCL:2026-12-09:real-betis:como,2026-12-09T17:45:00+00:00,UCL,real-betis,como,0,0,,
+UCL:2026-12-09:slovan-bratislava:shakhtar-donetsk,2026-12-09T17:45:00+00:00,UCL,slovan-bratislava,shakhtar-donetsk,0,3,0,1
+LIGA:2026-12-09:rayo-vallecano:athletic-bilbao,2026-12-09T19:00:00+00:00,LIGA,rayo-vallecano,athletic-bilbao,0,5,0,2
