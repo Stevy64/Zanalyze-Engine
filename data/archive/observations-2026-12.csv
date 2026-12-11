@@ -5287,3 +5287,168 @@ UEL:2026-12-10:real-sociedad:torreense,2026-12-10T20:00:00+00:00,UEL,UN_1.5,+1.5
 UEL:2026-12-10:real-sociedad:torreense,2026-12-10T20:00:00+00:00,UEL,UN_2.5,+2.5,1,0.268382,0.268511,calcul,perdu,4.0.1
 UEL:2026-12-10:real-sociedad:torreense,2026-12-10T20:00:00+00:00,UEL,UN_3.5,+3.5,1,0.473684,0.473684,marche,perdu,4.0.1
 UEL:2026-12-10:real-sociedad:torreense,2026-12-10T20:00:00+00:00,UEL,UN_4.5,+4.5,1,0.667235,0.636189,calcul,perdu,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,1X2_1,1,0,0.418519,0.418519,marche,perdu,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,1X2_2,2,0,0.312865,0.312865,marche,gagne,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,1X2_N,N,0,0.268615,0.268615,marche,perdu,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,BTTS_N,BTTS oui,1,0.424123,0.424123,calcul,perdu,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,BTTS_O,BTTS oui,0,0.575877,0.575877,calcul,gagne,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,DC_12,12,0,0.731385,0.731385,marche,gagne,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,DC_1X,1X,0,0.687135,0.687135,marche,perdu,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,DC_X2,X2,0,0.581481,0.581481,marche,gagne,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,DOM_2PLUS,dom +1.5,0,0.451759,0.451759,calcul,perdu,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,DOM_MARQUE,dom marque,0,0.783199,0.783199,calcul,gagne,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,EXT_2PLUS,ext +1.5,0,0.371639,0.389195,calcul,gagne,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,EXT_MARQUE,ext marque,0,0.726283,0.75961,calcul,gagne,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,HCP_A_+1,HC dom +1,0,0.787911,0.811764,calcul,gagne,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,HCP_H_+1,HC dom +1,0,0.860119,0.875085,calcul,perdu,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,HT_1,MT 1,0,0.32098,0.314802,calcul,perdu,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,HT_2,MT 2,0,0.256468,0.253168,calcul,gagne,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,HT_N,MT N,0,0.422552,0.421974,calcul,perdu,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,HT_OV_0.5,MT +0.5,0,0.706374,0.706374,calcul,gagne,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,HT_OV_1.5,MT +1.5,0,0.361454,0.354491,calcul,gagne,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,HT_UN_0.5,MT +0.5,1,0.293626,0.293626,calcul,perdu,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,HT_UN_1.5,MT +1.5,1,0.638546,0.645509,calcul,perdu,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,MRG_A_2,HC dom -1,0,0.139881,0.124838,calcul,gagne,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,MRG_H_2,HC dom -1,0,0.212089,0.188236,calcul,perdu,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,MRG_H_3,HC dom -2,0,0.083992,0.075286,calcul,perdu,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,OV_0.5,+0.5,0,0.933605,0.940665,calcul,gagne,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,OV_1.5,+1.5,0,0.780102,0.780102,calcul,gagne,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,OV_2.5,+2.5,0,0.538058,0.538058,marche,gagne,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,OV_3.5,+3.5,0,0.313504,0.313504,calcul,gagne,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,OV_4.5,+4.5,0,0.156149,0.149695,calcul,perdu,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,UN_0.5,+0.5,1,0.066395,0.059335,calcul,perdu,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,UN_1.5,+1.5,1,0.219898,0.219898,calcul,perdu,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,UN_2.5,+2.5,1,0.461942,0.461942,marche,perdu,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,UN_3.5,+3.5,1,0.686496,0.686496,calcul,perdu,4.0.1
+BL:2026-12-11:hamburg:schalke,2026-12-11T19:30:00+00:00,BL,UN_4.5,+4.5,1,0.843851,0.850305,calcul,gagne,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,1X2_1,1,0,0.236091,0.236091,marche,perdu,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,1X2_2,2,0,0.518014,0.518014,marche,perdu,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,1X2_N,N,0,0.245894,0.245894,marche,gagne,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,BTTS_N,BTTS oui,1,0.44147,0.44147,calcul,perdu,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,BTTS_O,BTTS oui,0,0.55853,0.55853,calcul,gagne,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,DC_12,12,0,0.754106,0.754106,marche,perdu,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,DC_1X,1X,0,0.481986,0.481986,marche,gagne,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,DC_X2,X2,0,0.763909,0.763909,marche,gagne,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,DOM_2PLUS,dom +1.5,0,0.302718,0.302718,calcul,perdu,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,DOM_MARQUE,dom marque,0,0.668714,0.668714,calcul,gagne,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,EXT_2PLUS,ext +1.5,0,0.520362,0.545257,calcul,perdu,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,EXT_MARQUE,ext marque,0,0.825219,0.850197,calcul,gagne,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,HCP_A_+1,HC dom +1,0,0.908575,0.918811,calcul,gagne,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,HCP_H_+1,HC dom +1,0,0.711652,0.741529,calcul,gagne,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,HT_1,MT 1,0,0.205126,0.194976,calcul,perdu,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,HT_2,MT 2,0,0.380833,0.406311,calcul,perdu,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,HT_N,MT N,0,0.414041,0.409292,calcul,gagne,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,HT_OV_0.5,MT +0.5,0,0.709723,0.709723,calcul,perdu,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,HT_OV_1.5,MT +1.5,0,0.365088,0.358461,calcul,perdu,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,HT_UN_0.5,MT +0.5,1,0.290277,0.290277,calcul,gagne,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,HT_UN_1.5,MT +1.5,1,0.634912,0.641539,calcul,gagne,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,MRG_A_2,HC dom -1,0,0.288348,0.258471,calcul,perdu,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,MRG_A_3,HC dom -2,0,0.128168,0.112968,calcul,perdu,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,MRG_H_2,HC dom -1,0,0.091425,0.080616,calcul,perdu,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,OV_0.5,+0.5,0,0.935403,0.940098,calcul,gagne,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,OV_1.5,+1.5,0,0.783828,0.783828,calcul,gagne,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,OV_2.5,+2.5,0,0.540897,0.540897,marche,perdu,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,OV_3.5,+3.5,0,0.31898,0.31898,calcul,perdu,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,OV_4.5,+4.5,0,0.160033,0.153351,calcul,perdu,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,UN_0.5,+0.5,1,0.064597,0.059902,calcul,perdu,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,UN_1.5,+1.5,1,0.216172,0.216172,calcul,perdu,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,UN_2.5,+2.5,1,0.459103,0.459103,marche,gagne,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,UN_3.5,+3.5,1,0.68102,0.68102,calcul,gagne,4.0.1
+L1:2026-12-11:auxerre:toulouse,2026-12-11T19:45:00+00:00,L1,UN_4.5,+4.5,1,0.839967,0.846649,calcul,gagne,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,1X2_1,1,0,0.311188,0.311188,marche,perdu,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,1X2_2,2,0,0.437795,0.437795,marche,gagne,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,1X2_N,N,0,0.251017,0.251017,marche,perdu,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,BTTS_N,BTTS oui,1,0.36062,0.36062,calcul,perdu,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,BTTS_O,BTTS oui,0,0.63938,0.63938,calcul,gagne,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,DC_12,12,0,0.748983,0.748983,marche,gagne,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,DC_1X,1X,0,0.562205,0.562205,marche,perdu,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,DC_X2,X2,0,0.688812,0.688812,marche,gagne,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,DOM_2PLUS,dom +1.5,0,0.426751,0.426751,calcul,gagne,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,DOM_MARQUE,dom marque,0,0.766427,0.766427,calcul,gagne,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,EXT_2PLUS,ext +1.5,0,0.521982,0.547522,calcul,gagne,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,EXT_MARQUE,ext marque,0,0.826146,0.850968,calcul,gagne,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,HCP_A_+1,HC dom +1,0,0.852316,0.868052,calcul,gagne,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,HCP_H_+1,HC dom +1,0,0.76191,0.78904,calcul,gagne,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,HT_1,MT 1,0,0.264145,0.239962,calcul,perdu,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,HT_2,MT 2,0,0.342256,0.379546,calcul,gagne,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,HT_N,MT N,0,0.393599,0.37883,calcul,perdu,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,HT_OV_0.5,MT +0.5,0,0.7501,0.7501,calcul,gagne,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,HT_OV_1.5,MT +1.5,0,0.420943,0.419498,calcul,gagne,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,HT_UN_0.5,MT +0.5,1,0.2499,0.2499,calcul,perdu,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,HT_UN_1.5,MT +1.5,1,0.579057,0.580502,calcul,perdu,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,MRG_A_2,HC dom -1,0,0.23809,0.21096,calcul,perdu,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,MRG_A_3,HC dom -2,0,0.103305,0.09176,calcul,perdu,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,MRG_H_2,HC dom -1,0,0.147684,0.131948,calcul,perdu,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,MRG_H_3,HC dom -2,0,0.054556,0.049545,calcul,perdu,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,OV_0.5,+0.5,0,0.953193,0.956098,calcul,gagne,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,OV_1.5,+1.5,0,0.835493,0.835493,calcul,gagne,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,OV_2.5,+2.5,0,0.620889,0.64887,calcul,gagne,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,OV_3.5,+3.5,0,0.40051,0.40051,marche,gagne,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,OV_4.5,+4.5,0,0.220065,0.209859,calcul,gagne,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,UN_0.5,+0.5,1,0.046807,0.043902,calcul,perdu,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,UN_1.5,+1.5,1,0.164507,0.164507,calcul,perdu,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,UN_2.5,+2.5,1,0.379111,0.35113,calcul,perdu,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,UN_3.5,+3.5,1,0.59949,0.59949,marche,perdu,4.0.1
+SA:2026-12-11:udinese:frosinone,2026-12-11T19:45:00+00:00,SA,UN_4.5,+4.5,1,0.779935,0.790141,calcul,perdu,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,1X2_1,1,0,0.24225,0.24225,marche,perdu,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,1X2_2,2,0,0.49819,0.49819,marche,perdu,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,1X2_N,N,0,0.259559,0.259559,marche,gagne,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,BTTS_N,BTTS oui,1,0.473395,0.473395,calcul,gagne,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,BTTS_O,BTTS oui,0,0.526605,0.526605,calcul,perdu,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,DC_12,12,0,0.740441,0.740441,marche,perdu,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,DC_1X,1X,0,0.50181,0.50181,marche,gagne,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,DC_X2,X2,0,0.75775,0.75775,marche,gagne,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,DOM_2PLUS,dom +1.5,0,0.281966,0.281966,calcul,perdu,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,DOM_MARQUE,dom marque,0,0.649431,0.649431,calcul,perdu,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,EXT_2PLUS,ext +1.5,0,0.47802,0.486063,calcul,perdu,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,EXT_MARQUE,ext marque,0,0.799943,0.829171,calcul,perdu,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,HCP_A_+1,HC dom +1,0,0.908434,0.918684,calcul,gagne,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,HCP_H_+1,HC dom +1,0,0.734778,0.763619,calcul,gagne,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,MRG_A_2,HC dom -1,0,0.265222,0.236381,calcul,perdu,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,MRG_A_3,HC dom -2,0,0.111306,0.098585,calcul,perdu,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,MRG_H_2,HC dom -1,0,0.091566,0.080744,calcul,perdu,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,OV_0.5,+0.5,0,0.922768,0.92892,calcul,perdu,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,OV_1.5,+1.5,0,0.750594,0.750594,calcul,perdu,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,OV_2.5,+2.5,0,0.494681,0.494681,marche,perdu,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,OV_3.5,+3.5,0,0.276528,0.276528,calcul,perdu,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,OV_4.5,+4.5,0,0.130811,0.12537,calcul,perdu,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,UN_0.5,+0.5,1,0.077232,0.07108,calcul,gagne,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,UN_1.5,+1.5,1,0.249406,0.249406,calcul,gagne,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,UN_2.5,+2.5,1,0.505319,0.505319,marche,gagne,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,UN_3.5,+3.5,1,0.723472,0.723472,calcul,gagne,4.0.1
+LIGA:2026-12-11:elche:seville,2026-12-11T20:00:00+00:00,LIGA,UN_4.5,+4.5,1,0.869189,0.87463,calcul,gagne,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,1X2_1,1,0,0.350184,0.350184,marche,perdu,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,1X2_2,2,0,0.357168,0.357168,marche,perdu,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,1X2_N,N,0,0.292649,0.292649,marche,gagne,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,BTTS_N,BTTS oui,1,0.4681,0.4681,calcul,perdu,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,BTTS_O,BTTS oui,0,0.5319,0.5319,calcul,gagne,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,DC_12,12,0,0.707351,0.707351,marche,perdu,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,DC_1X,1X,0,0.642832,0.642832,marche,gagne,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,DC_X2,X2,0,0.649816,0.649816,marche,gagne,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,DOM_2PLUS,dom +1.5,0,0.366234,0.366234,calcul,perdu,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,DOM_MARQUE,dom marque,0,0.722087,0.722087,calcul,gagne,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,EXT_2PLUS,ext +1.5,0,0.371436,0.389053,calcul,perdu,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,EXT_MARQUE,ext marque,0,0.726126,0.759418,calcul,gagne,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,HCP_A_+1,HC dom +1,0,0.840085,0.857362,calcul,gagne,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,HCP_H_+1,HC dom +1,0,0.835528,0.85338,calcul,gagne,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,HT_1,MT 1,0,0.275268,0.254608,calcul,perdu,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,HT_2,MT 2,0,0.27945,0.287024,calcul,gagne,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,HT_N,MT N,0,0.445282,0.455875,calcul,perdu,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,HT_OV_0.5,MT +0.5,0,0.673438,0.673438,calcul,gagne,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,HT_OV_1.5,MT +1.5,0,0.321226,0.305935,calcul,perdu,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,HT_UN_0.5,MT +0.5,1,0.326562,0.326562,calcul,perdu,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,HT_UN_1.5,MT +1.5,1,0.678774,0.694065,calcul,gagne,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,MRG_A_2,HC dom -1,0,0.164472,0.14662,calcul,perdu,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,MRG_A_3,HC dom -2,0,0.057177,0.051877,calcul,perdu,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,MRG_H_2,HC dom -1,0,0.159915,0.142638,calcul,perdu,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,MRG_H_3,HC dom -2,0,0.055033,0.049969,calcul,perdu,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,OV_0.5,+0.5,0,0.916314,0.917845,calcul,gagne,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,OV_1.5,+1.5,0,0.735428,0.735428,calcul,gagne,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,OV_2.5,+2.5,0,0.48,0.48,marche,perdu,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,OV_3.5,+3.5,0,0.258686,0.258686,calcul,perdu,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,OV_4.5,+4.5,0,0.11914,0.113994,calcul,perdu,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,UN_0.5,+0.5,1,0.083686,0.082155,calcul,perdu,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,UN_1.5,+1.5,1,0.264572,0.264572,calcul,perdu,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,UN_2.5,+2.5,1,0.52,0.52,marche,gagne,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,UN_3.5,+3.5,1,0.741314,0.741314,calcul,gagne,4.0.1
+LP:2026-12-11:academico-de-viseu:arouca,2026-12-11T20:15:00+00:00,LP,UN_4.5,+4.5,1,0.88086,0.886006,calcul,gagne,4.0.1
