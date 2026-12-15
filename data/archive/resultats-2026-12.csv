@@ -216,3 +216,8 @@ L1:2026-12-13:lyon:marseille,2026-12-13T19:45:00+00:00,L1,lyon,marseille,1,2,1,2
 SA:2026-12-13:naples:milan,2026-12-13T19:45:00+00:00,SA,naples,milan,1,1,0,0
 LIGA:2026-12-13:real-madrid:osasuna,2026-12-13T20:00:00+00:00,LIGA,real-madrid,osasuna,5,0,1,0
 LP:2026-12-13:porto:estrela,2026-12-13T20:30:00+00:00,LP,porto,estrela,3,2,1,1
+SA:2026-12-14:atalanta:genoa,2026-12-14T17:30:00+00:00,SA,atalanta,genoa,3,0,1,0
+SA:2026-12-14:juventus:monza,2026-12-14T19:45:00+00:00,SA,juventus,monza,1,2,1,0
+LIGA:2026-12-14:espanyol:celta-vigo,2026-12-14T20:00:00+00:00,LIGA,espanyol,celta-vigo,1,1,1,0
+PL:2026-12-14:hull:tottenham,2026-12-14T20:00:00+00:00,PL,hull,tottenham,2,0,,
+LP:2026-12-14:benfica:braga,2026-12-14T20:15:00+00:00,LP,benfica,braga,3,2,1,0
