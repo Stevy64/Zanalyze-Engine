@@ -7420,3 +7420,31 @@ EFL:2026-12-15:manchester-city:bradford-city,2026-12-15T20:00:00+00:00,EFL,UN_1.
 EFL:2026-12-15:manchester-city:bradford-city,2026-12-15T20:00:00+00:00,EFL,UN_2.5,+2.5,1,0.248895,0.249153,calcul,perdu,4.0.1
 EFL:2026-12-15:manchester-city:bradford-city,2026-12-15T20:00:00+00:00,EFL,UN_3.5,+3.5,1,0.448819,0.448819,marche,perdu,4.0.1
 EFL:2026-12-15:manchester-city:bradford-city,2026-12-15T20:00:00+00:00,EFL,UN_4.5,+4.5,1,0.642982,0.613102,calcul,perdu,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,1X2_1,1,0,0.344764,0.344764,marche,perdu,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,1X2_2,2,0,0.359564,0.359564,marche,perdu,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,1X2_N,N,0,0.295671,0.295671,marche,gagne,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,BTTS_N,BTTS oui,1,0.475091,0.475091,calcul,gagne,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,BTTS_O,BTTS oui,0,0.524909,0.524909,calcul,perdu,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,DC_12,12,0,0.704329,0.704329,marche,perdu,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,DC_1X,1X,0,0.640436,0.640436,marche,gagne,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,DC_X2,X2,0,0.655236,0.655236,marche,gagne,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,DOM_2PLUS,dom +1.5,0,0.357135,0.357135,calcul,perdu,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,DOM_MARQUE,dom marque,0,0.714909,0.714909,calcul,perdu,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,EXT_2PLUS,ext +1.5,0,0.368123,0.386732,calcul,perdu,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,EXT_MARQUE,ext marque,0,0.723559,0.756265,calcul,perdu,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,HCP_A_+1,HC dom +1,0,0.844308,0.861053,calcul,gagne,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,HCP_H_+1,HC dom +1,0,0.834716,0.85267,calcul,gagne,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,MRG_A_2,HC dom -1,0,0.165284,0.14733,calcul,perdu,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,MRG_A_3,HC dom -2,0,0.057221,0.051916,calcul,perdu,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,MRG_H_2,HC dom -1,0,0.155692,0.138947,calcul,perdu,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,MRG_H_3,HC dom -2,0,0.052747,0.047935,calcul,perdu,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,OV_0.5,+0.5,0,0.913559,0.923059,calcul,perdu,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,OV_1.5,+1.5,0,0.728584,0.728584,calcul,perdu,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,OV_2.5,+2.5,0,0.471545,0.471545,marche,perdu,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,OV_3.5,+3.5,0,0.25116,0.25116,calcul,perdu,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,OV_4.5,+4.5,0,0.114326,0.109303,calcul,perdu,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,UN_0.5,+0.5,1,0.086441,0.076941,calcul,gagne,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,UN_1.5,+1.5,1,0.271416,0.271416,calcul,gagne,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,UN_2.5,+2.5,1,0.528455,0.528455,marche,gagne,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,UN_3.5,+3.5,1,0.74884,0.74884,calcul,gagne,4.0.1
+TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,UN_4.5,+4.5,1,0.885674,0.890697,calcul,gagne,4.0.1
