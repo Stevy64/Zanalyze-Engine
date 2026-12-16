@@ -221,3 +221,10 @@ SA:2026-12-14:juventus:monza,2026-12-14T19:45:00+00:00,SA,juventus,monza,1,2,1,0
 LIGA:2026-12-14:espanyol:celta-vigo,2026-12-14T20:00:00+00:00,LIGA,espanyol,celta-vigo,1,1,1,0
 PL:2026-12-14:hull:tottenham,2026-12-14T20:00:00+00:00,PL,hull,tottenham,2,0,,
 LP:2026-12-14:benfica:braga,2026-12-14T20:15:00+00:00,LP,benfica,braga,3,2,1,0
+CDR:2026-12-15:ce-europa:malaga,2026-12-15T18:00:00+00:00,CDR,ce-europa,malaga,1,0,0,0
+CDR:2026-12-15:zamora:real-betis,2026-12-15T18:00:00+00:00,CDR,zamora,real-betis,0,3,0,1
+CDR:2026-12-15:antequera:villarreal,2026-12-15T20:00:00+00:00,CDR,antequera,villarreal,1,1,0,1
+CDR:2026-12-15:cartagena:seville,2026-12-15T20:00:00+00:00,CDR,cartagena,seville,1,1,0,1
+CDR:2026-12-15:real-zaragoza:barcelona,2026-12-15T20:00:00+00:00,CDR,real-zaragoza,barcelona,0,3,0,3
+CI:2026-12-15:bologna:palermo,2026-12-15T20:00:00+00:00,CI,bologna,palermo,1,1,1,0
+EFL:2026-12-15:manchester-city:bradford-city,2026-12-15T20:00:00+00:00,EFL,manchester-city,bradford-city,5,0,2,0
