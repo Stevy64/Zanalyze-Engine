@@ -7821,3 +7821,136 @@ EFL:2026-12-16:liverpool:bournemouth,2026-12-16T20:00:00+00:00,EFL,UN_1.5,+1.5,1
 EFL:2026-12-16:liverpool:bournemouth,2026-12-16T20:00:00+00:00,EFL,UN_2.5,+2.5,1,0.402036,0.402036,marche,perdu,4.0.1
 EFL:2026-12-16:liverpool:bournemouth,2026-12-16T20:00:00+00:00,EFL,UN_3.5,+3.5,1,0.625295,0.625295,calcul,perdu,4.0.1
 EFL:2026-12-16:liverpool:bournemouth,2026-12-16T20:00:00+00:00,EFL,UN_4.5,+4.5,1,0.798542,0.807656,calcul,perdu,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,1X2_1,1,0,0.085757,0.085757,marche,perdu,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,1X2_2,2,0,0.765526,0.765526,marche,gagne,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,1X2_N,N,0,0.148717,0.148717,marche,perdu,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,BTTS_N,BTTS oui,1,0.513798,0.513798,calcul,gagne,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,BTTS_O,BTTS oui,0,0.486202,0.486202,calcul,perdu,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,DC_12,12,0,0.851283,0.851283,marche,gagne,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,DC_1X,1X,0,0.234474,0.234474,marche,perdu,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,DC_X2,X2,0,0.914243,0.914243,marche,gagne,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,DOM_2PLUS,dom +1.5,0,0.169037,0.169037,calcul,perdu,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,DOM_MARQUE,dom marque,0,0.521824,0.521824,calcul,perdu,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,EXT_2PLUS,ext +1.5,0,0.727569,0.729424,calcul,gagne,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,EXT_MARQUE,ext marque,0,0.923776,0.953345,calcul,gagne,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,HCP_A_+1,HC dom +1,0,0.97751,0.979647,calcul,gagne,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,HCP_H_+1,HC dom +1,0,0.446781,0.489623,calcul,perdu,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,HT_1,MT 1,0,0.100664,0.097665,calcul,perdu,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,HT_2,MT 2,0,0.56356,0.582849,calcul,perdu,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,HT_N,MT N,0,0.335776,0.32211,calcul,gagne,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,HT_OV_0.5,MT +0.5,0,0.763504,0.763504,calcul,perdu,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,HT_OV_1.5,MT +1.5,0,0.435151,0.435023,calcul,perdu,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,HT_UN_0.5,MT +0.5,1,0.236496,0.236496,calcul,gagne,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,HT_UN_1.5,MT +1.5,1,0.564849,0.564977,calcul,gagne,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,MRG_A_2,HC dom -1,0,0.553219,0.510377,calcul,gagne,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,MRG_A_3,HC dom -2,0,0.335391,0.300554,calcul,perdu,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,OV_0.5,+0.5,0,0.959398,0.951137,calcul,gagne,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,OV_1.5,+1.5,0,0.846993,0.846993,calcul,gagne,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,OV_2.5,+2.5,0,0.642949,0.65944,calcul,perdu,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,OV_3.5,+3.5,0,0.421053,0.421053,marche,perdu,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,OV_4.5,+4.5,0,0.239571,0.229644,calcul,perdu,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,UN_0.5,+0.5,1,0.040602,0.048863,calcul,perdu,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,UN_1.5,+1.5,1,0.153007,0.153007,calcul,perdu,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,UN_2.5,+2.5,1,0.357051,0.34056,calcul,gagne,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,UN_3.5,+3.5,1,0.578947,0.578947,marche,gagne,4.0.1
+TDP:2026-12-17:uniao-leiria:porto,2026-12-17T19:00:00+00:00,TDP,UN_4.5,+4.5,1,0.760429,0.770356,calcul,gagne,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,1X2_1,1,0,0.17428,0.17428,marche,perdu,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,1X2_2,2,0,0.59958,0.59958,marche,gagne,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,1X2_N,N,0,0.22614,0.22614,marche,perdu,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,BTTS_N,BTTS oui,1,0.488601,0.488601,calcul,gagne,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,BTTS_O,BTTS oui,0,0.511399,0.511399,calcul,perdu,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,DC_12,12,0,0.77386,0.77386,marche,gagne,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,DC_1X,1X,0,0.40042,0.40042,marche,perdu,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,DC_X2,X2,0,0.82572,0.82572,marche,gagne,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,DOM_2PLUS,dom +1.5,0,0.229301,0.229301,calcul,perdu,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,DOM_MARQUE,dom marque,0,0.595406,0.595406,calcul,perdu,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,EXT_2PLUS,ext +1.5,0,0.562322,0.59767,calcul,gagne,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,EXT_MARQUE,ext marque,0,0.848356,0.870288,calcul,gagne,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,HCP_A_+1,HC dom +1,0,0.942886,0.949773,calcul,gagne,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,HCP_H_+1,HC dom +1,0,0.642716,0.672372,calcul,perdu,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,HT_1,MT 1,0,0.160903,0.165083,calcul,perdu,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,HT_2,MT 2,0,0.430712,0.440465,calcul,gagne,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,HT_N,MT N,0,0.408385,0.400864,calcul,perdu,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,HT_OV_0.5,MT +0.5,0,0.70295,0.70295,calcul,gagne,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,HT_OV_1.5,MT +1.5,0,0.35533,0.347799,calcul,gagne,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,HT_UN_0.5,MT +0.5,1,0.29705,0.29705,calcul,perdu,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,HT_UN_1.5,MT +1.5,1,0.64467,0.652201,calcul,perdu,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,MRG_A_2,HC dom -1,0,0.357284,0.327628,calcul,gagne,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,MRG_A_3,HC dom -2,0,0.171178,0.155148,calcul,gagne,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,MRG_H_2,HC dom -1,0,0.057114,0.050226,calcul,perdu,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,OV_0.5,+0.5,0,0.932363,0.941056,calcul,gagne,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,OV_1.5,+1.5,0,0.773684,0.773684,calcul,gagne,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,OV_2.5,+2.5,0,0.526316,0.526316,marche,gagne,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,OV_3.5,+3.5,0,0.306081,0.306081,calcul,gagne,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,OV_4.5,+4.5,0,0.150939,0.144791,calcul,gagne,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,UN_0.5,+0.5,1,0.067637,0.058944,calcul,perdu,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,UN_1.5,+1.5,1,0.226316,0.226316,calcul,perdu,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,UN_2.5,+2.5,1,0.473684,0.473684,marche,perdu,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,UN_3.5,+3.5,1,0.693919,0.693919,calcul,perdu,4.0.1
+CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,UN_4.5,+4.5,1,0.849061,0.855209,calcul,perdu,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,1X2_1,1,0,0.014215,0.014215,marche,perdu,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,1X2_2,2,0,0.96521,0.96521,marche,gagne,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,1X2_N,N,0,0.020574,0.020574,marche,perdu,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,BTTS_N,BTTS oui,1,0.703688,0.703688,calcul,perdu,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,BTTS_O,BTTS oui,0,0.296312,0.296312,calcul,gagne,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,DC_12,12,0,0.979426,0.979426,marche,gagne,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,DC_1X,1X,0,0.03479,0.03479,marche,perdu,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,DC_X2,X2,0,0.985785,0.985785,marche,gagne,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,DOM_2PLUS,dom +1.5,0,0.049905,0.049905,calcul,perdu,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,DOM_MARQUE,dom marque,0,0.298813,0.298813,calcul,gagne,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,EXT_2PLUS,ext +1.5,0,0.940222,0.938741,calcul,gagne,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,EXT_MARQUE,ext marque,0,0.989186,0.992523,calcul,gagne,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,HCP_A_+1,HC dom +1,0,0.999118,0.995,calcul,gagne,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,HCP_H_+1,HC dom +1,0,0.102425,0.11566,calcul,perdu,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,HT_1,MT 1,0,0.020611,0.020088,calcul,perdu,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,HT_2,MT 2,0,0.820271,0.827626,calcul,gagne,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,HT_N,MT N,0,0.159119,0.169062,calcul,perdu,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,HT_OV_0.5,MT +0.5,0,0.882286,0.882286,calcul,gagne,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,HT_OV_1.5,MT +1.5,0,0.637291,0.64349,calcul,perdu,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,HT_UN_0.5,MT +0.5,1,0.117714,0.117714,calcul,perdu,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,HT_UN_1.5,MT +1.5,1,0.362709,0.35651,calcul,gagne,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,MRG_A_2,HC dom -1,0,0.897575,0.88434,calcul,gagne,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,MRG_A_3,HC dom -2,0,0.768882,0.74473,calcul,perdu,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,OV_0.5,+0.5,0,0.991686,0.9607,calcul,gagne,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,OV_1.5,+1.5,0,0.956124,0.956124,calcul,gagne,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,OV_2.5,+2.5,0,0.865001,0.864404,calcul,gagne,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,OV_3.5,+3.5,0,0.717884,0.717884,calcul,gagne,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,OV_4.5,+4.5,0,0.538058,0.538058,marche,perdu,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,UN_0.5,+0.5,1,0.008314,0.0393,calcul,perdu,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,UN_1.5,+1.5,1,0.043876,0.043876,calcul,perdu,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,UN_2.5,+2.5,1,0.134999,0.135596,calcul,perdu,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,UN_3.5,+3.5,1,0.282116,0.282116,calcul,perdu,4.0.1
+CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,UN_4.5,+4.5,1,0.461942,0.461942,marche,gagne,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,1X2_1,1,0,0.079882,0.079882,marche,perdu,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,1X2_2,2,0,0.764671,0.764671,marche,gagne,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,1X2_N,N,0,0.155447,0.155447,marche,perdu,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,BTTS_N,BTTS oui,1,0.58409,0.58409,calcul,gagne,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,BTTS_O,BTTS oui,0,0.41591,0.41591,calcul,perdu,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,DC_12,12,0,0.844553,0.844553,marche,gagne,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,DC_1X,1X,0,0.235329,0.235329,marche,perdu,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,DC_X2,X2,0,0.920118,0.920118,marche,gagne,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,DOM_2PLUS,dom +1.5,0,0.123483,0.123483,calcul,perdu,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,DOM_MARQUE,dom marque,0,0.453814,0.453814,calcul,perdu,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,EXT_2PLUS,ext +1.5,0,0.685681,0.705854,calcul,gagne,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,EXT_MARQUE,ext marque,0,0.906819,0.935095,calcul,gagne,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,HCP_A_+1,HC dom +1,0,0.98228,0.983752,calcul,gagne,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,HCP_H_+1,HC dom +1,0,0.462152,0.504921,calcul,perdu,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,HT_1,MT 1,0,0.089182,0.084676,calcul,perdu,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,HT_2,MT 2,0,0.553041,0.572818,calcul,gagne,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,HT_N,MT N,0,0.357777,0.333741,calcul,perdu,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,HT_OV_0.5,MT +0.5,0,0.727358,0.727358,calcul,gagne,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,HT_OV_1.5,MT +1.5,0,0.383445,0.378521,calcul,perdu,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,HT_UN_0.5,MT +0.5,1,0.272642,0.272642,calcul,perdu,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,HT_UN_1.5,MT +1.5,1,0.616555,0.621479,calcul,gagne,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,MRG_A_2,HC dom -1,0,0.537848,0.495079,calcul,gagne,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,MRG_A_3,HC dom -2,0,0.312403,0.283024,calcul,gagne,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,OV_0.5,+0.5,0,0.944723,0.962008,calcul,gagne,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,OV_1.5,+1.5,0,0.801925,0.801925,calcul,gagne,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,OV_2.5,+2.5,0,0.569948,0.569948,marche,gagne,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,OV_3.5,+3.5,0,0.34784,0.34784,calcul,gagne,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,OV_4.5,+4.5,0,0.181054,0.173138,calcul,perdu,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,UN_0.5,+0.5,1,0.055277,0.037992,calcul,perdu,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,UN_1.5,+1.5,1,0.198075,0.198075,calcul,perdu,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,UN_2.5,+2.5,1,0.430052,0.430052,marche,perdu,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,UN_3.5,+3.5,1,0.65216,0.65216,calcul,perdu,4.0.1
+EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,UN_4.5,+4.5,1,0.818946,0.826862,calcul,gagne,4.0.1
