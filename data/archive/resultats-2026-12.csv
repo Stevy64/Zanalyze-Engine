@@ -229,3 +229,15 @@ CDR:2026-12-15:real-zaragoza:barcelona,2026-12-15T20:00:00+00:00,CDR,real-zarago
 CI:2026-12-15:bologna:palermo,2026-12-15T20:00:00+00:00,CI,bologna,palermo,1,1,1,0
 EFL:2026-12-15:manchester-city:bradford-city,2026-12-15T20:00:00+00:00,EFL,manchester-city,bradford-city,5,0,2,0
 TDP:2026-12-16:vianense:mafra,2026-12-16T14:00:00+00:00,TDP,vianense,mafra,0,0,,
+CDR:2026-12-16:castellon:albacete,2026-12-16T18:00:00+00:00,CDR,castellon,albacete,3,1,2,0
+CDR:2026-12-16:girona:alaves,2026-12-16T18:00:00+00:00,CDR,girona,alaves,0,3,0,2
+CDR:2026-12-16:reus-reddis:real-sociedad,2026-12-16T18:00:00+00:00,CDR,reus-reddis,real-sociedad,1,2,1,0
+TDP:2026-12-16:maritimo:lusitania,2026-12-16T18:00:00+00:00,TDP,maritimo,lusitania,4,1,2,1
+EFL:2026-12-16:crystal-palace:sunderland,2026-12-16T19:30:00+00:00,EFL,crystal-palace,sunderland,1,0,1,0
+CDR:2026-12-16:arosa:atletico-madrid,2026-12-16T20:00:00+00:00,CDR,arosa,atletico-madrid,0,5,0,1
+CDR:2026-12-16:mirandes:deportivo,2026-12-16T20:00:00+00:00,CDR,mirandes,deportivo,1,2,0,0
+CDR:2026-12-16:rayo-majadahonda:osasuna,2026-12-16T20:00:00+00:00,CDR,rayo-majadahonda,osasuna,2,1,0,0
+CDR:2026-12-16:sant-andreu:valencia,2026-12-16T20:00:00+00:00,CDR,sant-andreu,valencia,1,2,1,0
+CI:2026-12-16:naples:fiorentina,2026-12-16T20:00:00+00:00,CI,naples,fiorentina,1,1,0,1
+EFL:2026-12-16:liverpool:bournemouth,2026-12-16T20:00:00+00:00,EFL,liverpool,bournemouth,4,2,2,0
+TDP:2026-12-16:sporting-cp:atletico-cp,2026-12-16T20:45:00+00:00,TDP,sporting-cp,atletico-cp,7,1,2,1
