@@ -248,3 +248,15 @@ CDR:2026-12-17:granada:athletic-bilbao,2026-12-17T20:00:00+00:00,CDR,granada,ath
 CDR:2026-12-17:real-avila:real-madrid,2026-12-17T20:00:00+00:00,CDR,real-avila,real-madrid,1,3,0,1
 EFL:2026-12-17:fleetwood-town:everton,2026-12-17T20:00:00+00:00,EFL,fleetwood-town,everton,0,4,0,1
 TDP:2026-12-17:benfica:tondela,2026-12-17T20:45:00+00:00,TDP,benfica,tondela,3,1,0,1
+CDF:2026-12-18:nice:toulouse,2026-12-18T17:00:00+00:00,CDF,nice,toulouse,3,1,1,0
+CDF:2026-12-18:nimes:cannes,2026-12-18T17:00:00+00:00,CDF,nimes,cannes,1,1,1,0
+CDF:2026-12-18:stade-de-reims:rouen,2026-12-18T17:00:00+00:00,CDF,stade-de-reims,rouen,2,2,0,1
+SA:2026-12-18:frosinone:lazio,2026-12-18T17:30:00+00:00,SA,frosinone,lazio,2,6,0,2
+BL:2026-12-18:bayern-munich:werder-bremen,2026-12-18T19:30:00+00:00,BL,bayern-munich,werder-bremen,2,0,1,0
+CDF:2026-12-18:bayonne:angers,2026-12-18T19:45:00+00:00,CDF,bayonne,angers,3,0,0,0
+CDF:2026-12-18:clermont-foot:red-star,2026-12-18T19:45:00+00:00,CDF,clermont-foot,red-star,6,1,2,0
+CDF:2026-12-18:oberlauterbach:strasbourg,2026-12-18T19:45:00+00:00,CDF,oberlauterbach,strasbourg,0,8,0,4
+CDF:2026-12-18:stade-bordelais:lorient,2026-12-18T19:45:00+00:00,CDF,stade-bordelais,lorient,1,5,0,3
+CDF:2026-12-18:versailles:nantes,2026-12-18T19:45:00+00:00,CDF,versailles,nantes,3,0,2,0
+SA:2026-12-18:lecce:inter,2026-12-18T19:45:00+00:00,SA,lecce,inter,1,5,0,3
+CDF:2026-12-18:pontarlier:saint-etienne,2026-12-18T20:00:00+00:00,CDF,pontarlier,saint-etienne,1,2,0,1
