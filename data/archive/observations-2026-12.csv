@@ -9811,3 +9811,137 @@ LP:2026-12-20:santa-clara:vitoria-de-guimaraes,2026-12-20T20:30:00+00:00,LP,UN_1
 LP:2026-12-20:santa-clara:vitoria-de-guimaraes,2026-12-20T20:30:00+00:00,LP,UN_2.5,+2.5,1,0.564304,0.564304,marche,gagne,4.0.1
 LP:2026-12-20:santa-clara:vitoria-de-guimaraes,2026-12-20T20:30:00+00:00,LP,UN_3.5,+3.5,1,0.777121,0.777121,calcul,gagne,4.0.1
 LP:2026-12-20:santa-clara:vitoria-de-guimaraes,2026-12-20T20:30:00+00:00,LP,UN_4.5,+4.5,1,0.903169,0.907749,calcul,gagne,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,1X2_1,1,0,0.03189,0.03189,marche,perdu,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,1X2_2,2,0,0.904684,0.904684,marche,gagne,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,1X2_N,N,0,0.063426,0.063426,marche,perdu,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,BTTS_N,BTTS oui,1,0.595955,0.595955,calcul,perdu,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,BTTS_O,BTTS oui,0,0.404045,0.404045,calcul,gagne,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,DC_12,12,0,0.936574,0.936574,marche,gagne,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,DC_1X,1X,0,0.095316,0.095316,marche,perdu,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,DC_X2,X2,0,0.96811,0.96811,marche,gagne,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,DOM_2PLUS,dom +1.5,0,0.100762,0.100762,calcul,gagne,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,DOM_MARQUE,dom marque,0,0.41389,0.41389,calcul,gagne,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,EXT_2PLUS,ext +1.5,0,0.870545,0.868504,calcul,gagne,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,EXT_MARQUE,ext marque,0,0.971625,0.982005,calcul,gagne,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,HCP_A_+1,HC dom +1,0,0.994957,0.99466,calcul,gagne,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,HCP_H_+1,HC dom +1,0,0.229095,0.257462,calcul,perdu,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,HT_1,MT 1,0,0.048177,0.045617,calcul,perdu,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,HT_2,MT 2,0,0.714289,0.72657,calcul,gagne,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,HT_N,MT N,0,0.237535,0.251886,calcul,perdu,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,HT_OV_0.5,MT +0.5,0,0.832811,0.832811,calcul,gagne,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,HT_OV_1.5,MT +1.5,0,0.543986,0.552037,calcul,gagne,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,HT_UN_0.5,MT +0.5,1,0.167189,0.167189,calcul,perdu,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,HT_UN_1.5,MT +1.5,1,0.456014,0.447963,calcul,perdu,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,MRG_A_2,HC dom -1,0,0.770905,0.742538,calcul,gagne,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,MRG_A_3,HC dom -2,0,0.580321,0.537279,calcul,gagne,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,OV_0.5,+0.5,0,0.98147,0.9607,calcul,gagne,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,OV_1.5,+1.5,0,0.917139,0.917139,calcul,gagne,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,OV_2.5,+2.5,0,0.775691,0.775361,calcul,gagne,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,OV_3.5,+3.5,0,0.584416,0.584416,marche,gagne,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,OV_4.5,+4.5,0,0.389973,0.41827,calcul,gagne,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,UN_0.5,+0.5,1,0.01853,0.0393,calcul,perdu,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,UN_1.5,+1.5,1,0.082861,0.082861,calcul,perdu,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,UN_2.5,+2.5,1,0.224309,0.224639,calcul,perdu,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,UN_3.5,+3.5,1,0.415584,0.415584,marche,perdu,4.0.1
+LP:2026-12-21:rio-ave:benfica,2026-12-21T18:45:00+00:00,LP,UN_4.5,+4.5,1,0.610027,0.58173,calcul,perdu,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,1X2_1,1,0,0.506127,0.506127,marche,gagne,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,1X2_2,2,0,0.252103,0.252103,marche,perdu,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,1X2_N,N,0,0.24177,0.24177,marche,perdu,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,BTTS_N,BTTS oui,1,0.413729,0.413729,calcul,perdu,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,BTTS_O,BTTS oui,0,0.586271,0.586271,calcul,gagne,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,DC_12,12,0,0.75823,0.75823,marche,gagne,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,DC_1X,1X,0,0.747897,0.747897,marche,gagne,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,DC_X2,X2,0,0.493873,0.493873,marche,perdu,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,DOM_2PLUS,dom +1.5,0,0.531414,0.531414,calcul,gagne,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,DOM_MARQUE,dom marque,0,0.83149,0.83149,calcul,gagne,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,EXT_2PLUS,ext +1.5,0,0.335511,0.358827,calcul,perdu,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,EXT_MARQUE,ext marque,0,0.697251,0.723954,calcul,gagne,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,HCP_A_+1,HC dom +1,0,0.717417,0.747035,calcul,gagne,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,HCP_H_+1,HC dom +1,0,0.897413,0.908739,calcul,gagne,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,HT_1,MT 1,0,0.376584,0.383512,calcul,perdu,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,HT_2,MT 2,0,0.217891,0.214888,calcul,gagne,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,HT_N,MT N,0,0.405525,0.396602,calcul,perdu,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,HT_OV_0.5,MT +0.5,0,0.72489,0.72489,calcul,gagne,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,HT_OV_1.5,MT +1.5,0,0.385255,0.380499,calcul,perdu,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,HT_UN_0.5,MT +0.5,1,0.27511,0.27511,calcul,perdu,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,HT_UN_1.5,MT +1.5,1,0.614745,0.619501,calcul,gagne,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,MRG_A_2,HC dom -1,0,0.102587,0.090802,calcul,perdu,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,MRG_H_2,HC dom -1,0,0.282583,0.252965,calcul,perdu,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,MRG_H_3,HC dom -2,0,0.126697,0.111714,calcul,perdu,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,OV_0.5,+0.5,0,0.942471,0.95518,calcul,gagne,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,OV_1.5,+1.5,0,0.803693,0.803693,calcul,gagne,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,OV_2.5,+2.5,0,0.569948,0.569948,marche,gagne,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,OV_3.5,+3.5,0,0.347305,0.347305,calcul,perdu,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,OV_4.5,+4.5,0,0.180656,0.172763,calcul,perdu,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,UN_0.5,+0.5,1,0.057529,0.04482,calcul,perdu,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,UN_1.5,+1.5,1,0.196307,0.196307,calcul,perdu,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,UN_2.5,+2.5,1,0.430052,0.430052,marche,perdu,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,UN_3.5,+3.5,1,0.652695,0.652695,calcul,gagne,4.0.1
+LIGA:2026-12-21:athletic-bilbao:real-betis,2026-12-21T20:00:00+00:00,LIGA,UN_4.5,+4.5,1,0.819344,0.827237,calcul,gagne,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,1X2_1,1,0,0.471654,0.471654,marche,perdu,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,1X2_2,2,0,0.27771,0.27771,marche,gagne,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,1X2_N,N,0,0.250636,0.250636,marche,perdu,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,BTTS_N,BTTS oui,1,0.381,0.381,calcul,gagne,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,BTTS_O,BTTS oui,0,0.619,0.619,calcul,perdu,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,DC_12,12,0,0.749364,0.749364,marche,gagne,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,DC_1X,1X,0,0.72229,0.72229,marche,perdu,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,DC_X2,X2,0,0.528346,0.528346,marche,gagne,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,DOM_2PLUS,dom +1.5,0,0.532029,0.532029,calcul,perdu,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,DOM_MARQUE,dom marque,0,0.831835,0.831835,calcul,perdu,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,EXT_2PLUS,ext +1.5,0,0.385122,0.398643,calcul,gagne,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,EXT_MARQUE,ext marque,0,0.736539,0.772207,calcul,gagne,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,HCP_A_+1,HC dom +1,0,0.737914,0.766615,calcul,gagne,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,HCP_H_+1,HC dom +1,0,0.875534,0.888995,calcul,perdu,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,HT_1,MT 1,0,0.361029,0.365244,calcul,perdu,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,HT_2,MT 2,0,0.241226,0.23381,calcul,gagne,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,HT_N,MT N,0,0.397745,0.385009,calcul,perdu,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,HT_OV_0.5,MT +0.5,0,0.740778,0.740778,calcul,gagne,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,HT_OV_1.5,MT +1.5,0,0.407427,0.404728,calcul,gagne,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,HT_UN_0.5,MT +0.5,1,0.259222,0.259222,calcul,perdu,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,HT_UN_1.5,MT +1.5,1,0.592573,0.595272,calcul,perdu,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,MRG_A_2,HC dom -1,0,0.124466,0.11077,calcul,gagne,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,MRG_H_2,HC dom -1,0,0.262086,0.233385,calcul,perdu,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,MRG_H_3,HC dom -2,0,0.116366,0.102901,calcul,perdu,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,OV_0.5,+0.5,0,0.949374,0.962819,calcul,gagne,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,OV_1.5,+1.5,0,0.823933,0.823933,calcul,gagne,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,OV_2.5,+2.5,0,0.604534,0.604534,marche,perdu,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,OV_3.5,+3.5,0,0.378885,0.378885,calcul,perdu,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,OV_4.5,+4.5,0,0.204705,0.195401,calcul,perdu,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,UN_0.5,+0.5,1,0.050626,0.037181,calcul,perdu,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,UN_1.5,+1.5,1,0.176067,0.176067,calcul,perdu,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,UN_2.5,+2.5,1,0.395466,0.395466,marche,gagne,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,UN_3.5,+3.5,1,0.621115,0.621115,calcul,gagne,4.0.1
+PL:2026-12-21:chelsea:aston-villa,2026-12-21T20:00:00+00:00,PL,UN_4.5,+4.5,1,0.795295,0.804599,calcul,gagne,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,1X2_1,1,0,0.098823,0.098823,marche,perdu,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,1X2_2,2,0,0.725755,0.725755,marche,gagne,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,1X2_N,N,0,0.175421,0.175421,marche,perdu,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,BTTS_N,BTTS oui,1,0.575107,0.575107,calcul,perdu,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,BTTS_O,BTTS oui,0,0.424893,0.424893,calcul,gagne,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,DC_12,12,0,0.824579,0.824579,marche,gagne,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,DC_1X,1X,0,0.274245,0.274245,marche,perdu,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,DC_X2,X2,0,0.901177,0.901177,marche,gagne,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,DOM_2PLUS,dom +1.5,0,0.135371,0.135371,calcul,gagne,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,DOM_MARQUE,dom marque,0,0.472911,0.472911,calcul,gagne,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,EXT_2PLUS,ext +1.5,0,0.642715,0.681067,calcul,gagne,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,EXT_MARQUE,ext marque,0,0.88796,0.91419,calcul,gagne,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,HCP_A_+1,HC dom +1,0,0.976897,0.979119,calcul,gagne,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,HCP_H_+1,HC dom +1,0,0.513861,0.537734,calcul,gagne,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,HT_1,MT 1,0,0.101761,0.098906,calcul,perdu,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,HT_2,MT 2,0,0.518529,0.535508,calcul,gagne,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,HT_N,MT N,0,0.37971,0.358134,calcul,perdu,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,HT_OV_0.5,MT +0.5,0,0.708946,0.708946,calcul,gagne,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,HT_OV_1.5,MT +1.5,0,0.360264,0.35319,calcul,gagne,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,HT_UN_0.5,MT +0.5,1,0.291054,0.291054,calcul,perdu,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,HT_UN_1.5,MT +1.5,1,0.639736,0.64681,calcul,perdu,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,MRG_A_2,HC dom -1,0,0.486139,0.462266,calcul,perdu,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,MRG_A_3,HC dom -2,0,0.26583,0.247508,calcul,perdu,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,OV_0.5,+0.5,0,0.935978,0.939917,calcul,gagne,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,OV_1.5,+1.5,0,0.778828,0.778828,calcul,gagne,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,OV_2.5,+2.5,0,0.534759,0.534759,marche,gagne,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,OV_3.5,+3.5,0,0.314584,0.314584,calcul,gagne,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,OV_4.5,+4.5,0,0.156913,0.150413,calcul,gagne,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,UN_0.5,+0.5,1,0.064022,0.060083,calcul,perdu,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,UN_1.5,+1.5,1,0.221172,0.221172,calcul,perdu,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,UN_2.5,+2.5,1,0.465241,0.465241,marche,perdu,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,UN_3.5,+3.5,1,0.685416,0.685416,calcul,perdu,4.0.1
+LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,UN_4.5,+4.5,1,0.843087,0.849587,calcul,perdu,4.0.1
