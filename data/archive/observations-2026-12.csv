@@ -9945,3 +9945,36 @@ LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,UN_1.5,+1.5,1,0.22117
 LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,UN_2.5,+2.5,1,0.465241,0.465241,marche,perdu,4.0.1
 LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,UN_3.5,+3.5,1,0.685416,0.685416,calcul,perdu,4.0.1
 LP:2026-12-21:famalicao:porto,2026-12-21T20:45:00+00:00,LP,UN_4.5,+4.5,1,0.843087,0.849587,calcul,perdu,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,1X2_1,1,0,0.674684,0.674684,marche,gagne,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,1X2_2,2,0,0.134696,0.134696,marche,perdu,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,1X2_N,N,0,0.190621,0.190621,marche,perdu,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,BTTS_N,BTTS oui,1,0.467604,0.467604,calcul,perdu,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,BTTS_O,BTTS oui,0,0.532396,0.532396,calcul,gagne,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,DC_12,12,0,0.809379,0.809379,marche,gagne,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,DC_1X,1X,0,0.865304,0.865304,marche,gagne,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,DC_X2,X2,0,0.325316,0.325316,marche,perdu,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,DOM_2PLUS,dom +1.5,0,0.654956,0.654956,calcul,gagne,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,DOM_MARQUE,dom marque,0,0.893489,0.893489,calcul,gagne,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,EXT_2PLUS,ext +1.5,0,0.22445,0.240878,calcul,gagne,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,EXT_MARQUE,ext marque,0,0.590006,0.600726,calcul,gagne,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,HCP_A_+1,HC dom +1,0,0.554946,0.565467,calcul,gagne,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,HCP_H_+1,HC dom +1,0,0.957455,0.96239,calcul,gagne,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,HT_1,MT 1,0,0.491303,0.499536,calcul,gagne,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,HT_2,MT 2,0,0.138671,0.147688,calcul,perdu,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,HT_N,MT N,0,0.370026,0.343703,calcul,perdu,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,HT_OV_0.5,MT +0.5,0,0.743549,0.743549,calcul,gagne,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,HT_OV_1.5,MT +1.5,0,0.40848,0.405879,calcul,perdu,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,HT_UN_0.5,MT +0.5,1,0.256451,0.256451,calcul,perdu,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,HT_UN_1.5,MT +1.5,1,0.59152,0.594121,calcul,gagne,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,MRG_H_2,HC dom -1,0,0.445054,0.434533,calcul,perdu,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,MRG_H_3,HC dom -2,0,0.24183,0.228314,calcul,perdu,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,OV_0.5,+0.5,0,0.951099,0.959783,calcul,gagne,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,OV_1.5,+1.5,0,0.82483,0.82483,calcul,gagne,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,OV_2.5,+2.5,0,0.604113,0.604113,marche,gagne,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,OV_3.5,+3.5,0,0.382116,0.382116,calcul,gagne,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,OV_4.5,+4.5,0,0.207228,0.197776,calcul,gagne,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,UN_0.5,+0.5,1,0.048901,0.040217,calcul,perdu,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,UN_1.5,+1.5,1,0.17517,0.17517,calcul,perdu,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,UN_2.5,+2.5,1,0.395887,0.395887,marche,perdu,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,UN_3.5,+3.5,1,0.617884,0.617884,calcul,perdu,4.0.1
+LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,UN_4.5,+4.5,1,0.792772,0.802224,calcul,perdu,4.0.1
