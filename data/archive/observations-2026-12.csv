@@ -9978,3 +9978,36 @@ LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,UN_1.5,+1.5,
 LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,UN_2.5,+2.5,1,0.395887,0.395887,marche,perdu,4.0.1
 LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,UN_3.5,+3.5,1,0.617884,0.617884,calcul,perdu,4.0.1
 LP:2026-12-22:braga:academico-de-viseu,2026-12-22T18:45:00+00:00,LP,UN_4.5,+4.5,1,0.792772,0.802224,calcul,perdu,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,1X2_1,1,0,0.836423,0.836423,marche,gagne,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,1X2_2,2,0,0.057497,0.057497,marche,perdu,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,1X2_N,N,0,0.10608,0.10608,marche,perdu,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,BTTS_N,BTTS oui,1,0.535665,0.535665,calcul,perdu,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,BTTS_O,BTTS oui,0,0.464335,0.464335,calcul,gagne,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,DC_12,12,0,0.89392,0.89392,marche,gagne,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,DC_1X,1X,0,0.942503,0.942503,marche,gagne,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,DC_X2,X2,0,0.163577,0.163577,marche,perdu,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,DOM_2PLUS,dom +1.5,0,0.802882,0.802882,calcul,gagne,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,DOM_MARQUE,dom marque,0,0.950888,0.950888,calcul,gagne,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,EXT_2PLUS,ext +1.5,0,0.143335,0.182831,calcul,perdu,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,EXT_MARQUE,ext marque,0,0.485125,0.51635,calcul,gagne,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,HCP_A_+1,HC dom +1,0,0.34299,0.364193,calcul,perdu,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,HCP_H_+1,HC dom +1,0,0.987318,0.988087,calcul,gagne,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,HT_1,MT 1,0,0.633377,0.625683,calcul,perdu,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,HT_2,MT 2,0,0.075794,0.085961,calcul,gagne,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,HT_N,MT N,0,0.290829,0.298349,calcul,perdu,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,HT_OV_0.5,MT +0.5,0,0.798563,0.798563,calcul,gagne,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,HT_OV_1.5,MT +1.5,0,0.487869,0.492667,calcul,perdu,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,HT_UN_0.5,MT +0.5,1,0.201437,0.201437,calcul,perdu,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,HT_UN_1.5,MT +1.5,1,0.512131,0.507333,calcul,gagne,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,MRG_H_2,HC dom -1,0,0.65701,0.635807,calcul,gagne,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,MRG_H_3,HC dom -2,0,0.443679,0.401435,calcul,perdu,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,OV_0.5,+0.5,0,0.971678,0.960032,calcul,gagne,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,OV_1.5,+1.5,0,0.884758,0.884758,calcul,gagne,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,OV_2.5,+2.5,0,0.710735,0.714521,calcul,gagne,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,OV_3.5,+3.5,0,0.5,0.5,marche,gagne,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,OV_4.5,+4.5,0,0.30843,0.332572,calcul,perdu,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,UN_0.5,+0.5,1,0.028322,0.039968,calcul,perdu,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,UN_1.5,+1.5,1,0.115242,0.115242,calcul,perdu,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,UN_2.5,+2.5,1,0.289265,0.285479,calcul,perdu,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,UN_3.5,+3.5,1,0.5,0.5,marche,perdu,4.0.1
+LP:2026-12-22:sporting-cp:estoril,2026-12-22T20:45:00+00:00,LP,UN_4.5,+4.5,1,0.69157,0.667428,calcul,gagne,4.0.1
