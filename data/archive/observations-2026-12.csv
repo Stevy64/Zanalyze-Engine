@@ -10234,3 +10234,105 @@ PL:2026-12-26:newcastle:manchester-city,2026-12-26T20:00:00+00:00,PL,UN_1.5,+1.5
 PL:2026-12-26:newcastle:manchester-city,2026-12-26T20:00:00+00:00,PL,UN_2.5,+2.5,1,0.368305,0.346575,calcul,perdu,4.0.1
 PL:2026-12-26:newcastle:manchester-city,2026-12-26T20:00:00+00:00,PL,UN_3.5,+3.5,1,0.586735,0.586735,marche,gagne,4.0.1
 PL:2026-12-26:newcastle:manchester-city,2026-12-26T20:00:00+00:00,PL,UN_4.5,+4.5,1,0.770541,0.781299,calcul,gagne,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,1X2_1,1,0,0.173696,0.173696,marche,perdu,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,1X2_2,2,0,0.606474,0.606474,marche,gagne,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,1X2_N,N,0,0.219831,0.219831,marche,perdu,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,BTTS_N,BTTS oui,1,0.448954,0.448954,calcul,perdu,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,BTTS_O,BTTS oui,0,0.551046,0.551046,calcul,gagne,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,DC_12,12,0,0.780169,0.780169,marche,gagne,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,DC_1X,1X,0,0.393526,0.393526,marche,perdu,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,DC_X2,X2,0,0.826304,0.826304,marche,gagne,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,DOM_2PLUS,dom +1.5,0,0.260742,0.260742,calcul,perdu,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,DOM_MARQUE,dom marque,0,0.628605,0.628605,calcul,gagne,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,EXT_2PLUS,ext +1.5,0,0.599096,0.635818,calcul,gagne,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,EXT_MARQUE,ext marque,0,0.867204,0.891181,calcul,gagne,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,HCP_A_+1,HC dom +1,0,0.938633,0.945935,calcul,gagne,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,HCP_H_+1,HC dom +1,0,0.626477,0.652593,calcul,perdu,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,HT_1,MT 1,0,0.167063,0.169248,calcul,perdu,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,HT_2,MT 2,0,0.44226,0.448373,calcul,gagne,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,HT_N,MT N,0,0.390677,0.374476,calcul,perdu,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,HT_OV_0.5,MT +0.5,0,0.729368,0.729368,calcul,gagne,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,HT_OV_1.5,MT +1.5,0,0.390025,0.385712,calcul,perdu,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,HT_UN_0.5,MT +0.5,1,0.270632,0.270632,calcul,perdu,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,HT_UN_1.5,MT +1.5,1,0.609975,0.614288,calcul,gagne,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,MRG_A_2,HC dom -1,0,0.373523,0.347407,calcul,gagne,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,MRG_A_3,HC dom -2,0,0.186825,0.171352,calcul,perdu,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,MRG_H_2,HC dom -1,0,0.061367,0.053891,calcul,perdu,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,OV_0.5,+0.5,0,0.944762,0.962128,calcul,gagne,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,OV_1.5,+1.5,0,0.808173,0.808173,calcul,gagne,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,OV_2.5,+2.5,0,0.578406,0.578406,marche,gagne,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,OV_3.5,+3.5,0,0.35488,0.35488,calcul,gagne,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,OV_4.5,+4.5,0,0.186323,0.178098,calcul,perdu,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,UN_0.5,+0.5,1,0.055238,0.037872,calcul,perdu,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,UN_1.5,+1.5,1,0.191827,0.191827,calcul,perdu,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,UN_2.5,+2.5,1,0.421594,0.421594,marche,perdu,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,UN_3.5,+3.5,1,0.64512,0.64512,calcul,perdu,4.0.1
+PL:2026-12-27:coventry-city:chelsea,2026-12-27T14:00:00+00:00,PL,UN_4.5,+4.5,1,0.813677,0.821902,calcul,gagne,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,1X2_1,1,0,0.493654,0.493654,marche,gagne,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,1X2_2,2,0,0.231513,0.231513,marche,perdu,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,1X2_N,N,0,0.274833,0.274833,marche,perdu,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,BTTS_N,BTTS oui,1,0.507681,0.507681,calcul,gagne,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,BTTS_O,BTTS oui,0,0.492319,0.492319,calcul,perdu,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,DC_12,12,0,0.725167,0.725167,marche,gagne,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,DC_1X,1X,0,0.768487,0.768487,marche,gagne,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,DC_X2,X2,0,0.506346,0.506346,marche,perdu,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,DOM_2PLUS,dom +1.5,0,0.449928,0.449928,calcul,gagne,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,DOM_MARQUE,dom marque,0,0.781999,0.781999,calcul,gagne,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,EXT_2PLUS,ext +1.5,0,0.252509,0.261189,calcul,perdu,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,EXT_MARQUE,ext marque,0,0.620197,0.633679,calcul,perdu,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,HCP_A_+1,HC dom +1,0,0.743268,0.771729,calcul,perdu,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,HCP_H_+1,HC dom +1,0,0.915445,0.92501,calcul,gagne,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,HT_1,MT 1,0,0.356426,0.359838,calcul,gagne,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,HT_2,MT 2,0,0.196691,0.197696,calcul,perdu,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,HT_N,MT N,0,0.446883,0.458265,calcul,perdu,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,HT_OV_0.5,MT +0.5,0,0.661774,0.661774,calcul,gagne,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,HT_OV_1.5,MT +1.5,0,0.30715,0.28824,calcul,perdu,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,HT_UN_0.5,MT +0.5,1,0.338226,0.338226,calcul,perdu,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,HT_UN_1.5,MT +1.5,1,0.69285,0.71176,calcul,gagne,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,MRG_A_2,HC dom -1,0,0.084555,0.074347,calcul,perdu,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,MRG_H_2,HC dom -1,0,0.256732,0.228271,calcul,gagne,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,MRG_H_3,HC dom -2,0,0.103842,0.092218,calcul,gagne,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,OV_0.5,+0.5,0,0.909877,0.93003,calcul,gagne,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,OV_1.5,+1.5,0,0.71825,0.71825,calcul,gagne,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,OV_2.5,+2.5,0,0.454787,0.454787,marche,gagne,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,OV_3.5,+3.5,0,0.240578,0.240578,calcul,gagne,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,OV_4.5,+4.5,0,0.10767,0.102815,calcul,perdu,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,UN_0.5,+0.5,1,0.090123,0.06997,calcul,perdu,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,UN_1.5,+1.5,1,0.28175,0.28175,calcul,perdu,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,UN_2.5,+2.5,1,0.545213,0.545213,marche,perdu,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,UN_3.5,+3.5,1,0.759422,0.759422,calcul,perdu,4.0.1
+LP:2026-12-27:santa-clara:estrela,2026-12-27T15:30:00+00:00,LP,UN_4.5,+4.5,1,0.89233,0.897185,calcul,gagne,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,1X2_1,1,0,0.470655,0.470655,marche,gagne,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,1X2_2,2,0,0.2725,0.2725,marche,perdu,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,1X2_N,N,0,0.256846,0.256846,marche,perdu,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,BTTS_N,BTTS oui,1,0.399701,0.399701,calcul,gagne,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,BTTS_O,BTTS oui,0,0.600299,0.600299,calcul,perdu,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,DC_12,12,0,0.743154,0.743154,marche,gagne,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,DC_1X,1X,0,0.7275,0.7275,marche,gagne,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,DC_X2,X2,0,0.529345,0.529345,marche,perdu,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,DOM_2PLUS,dom +1.5,0,0.516012,0.516012,calcul,gagne,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,DOM_MARQUE,dom marque,0,0.822715,0.822715,calcul,gagne,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,EXT_2PLUS,ext +1.5,0,0.365732,0.385056,calcul,perdu,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,EXT_MARQUE,ext marque,0,0.721695,0.753975,calcul,perdu,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,HCP_A_+1,HC dom +1,0,0.74155,0.770088,calcul,perdu,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,HCP_H_+1,HC dom +1,0,0.880249,0.89325,calcul,gagne,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,HT_1,MT 1,0,0.358179,0.361896,calcul,perdu,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,HT_2,MT 2,0,0.236325,0.229835,calcul,perdu,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,HT_N,MT N,0,0.405496,0.396558,calcul,gagne,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,HT_OV_0.5,MT +0.5,0,0.728661,0.728661,calcul,perdu,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,HT_OV_1.5,MT +1.5,0,0.390625,0.386368,calcul,perdu,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,HT_UN_0.5,MT +0.5,1,0.271339,0.271339,calcul,gagne,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,HT_UN_1.5,MT +1.5,1,0.609375,0.613632,calcul,gagne,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,MRG_A_2,HC dom -1,0,0.119751,0.106467,calcul,perdu,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,MRG_H_2,HC dom -1,0,0.25845,0.229912,calcul,gagne,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,MRG_H_3,HC dom -2,0,0.112656,0.099736,calcul,perdu,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,OV_0.5,+0.5,0,0.94411,0.96015,calcul,gagne,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,OV_1.5,+1.5,0,0.808747,0.808747,calcul,gagne,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,OV_2.5,+2.5,0,0.581395,0.581395,marche,perdu,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,OV_3.5,+3.5,0,0.354792,0.354792,calcul,perdu,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,OV_4.5,+4.5,0,0.186257,0.178035,calcul,perdu,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,UN_0.5,+0.5,1,0.05589,0.03985,calcul,perdu,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,UN_1.5,+1.5,1,0.191253,0.191253,calcul,perdu,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,UN_2.5,+2.5,1,0.418605,0.418605,marche,gagne,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,UN_3.5,+3.5,1,0.645208,0.645208,calcul,gagne,4.0.1
+PL:2026-12-27:manchester-united:nottingham-forest,2026-12-27T16:30:00+00:00,PL,UN_4.5,+4.5,1,0.813743,0.821965,calcul,gagne,4.0.1
