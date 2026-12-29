@@ -10369,3 +10369,104 @@ PL:2026-12-27:crystal-palace:arsenal,2026-12-27T19:00:00+00:00,PL,UN_1.5,+1.5,1,
 PL:2026-12-27:crystal-palace:arsenal,2026-12-27T19:00:00+00:00,PL,UN_2.5,+2.5,1,0.421594,0.421594,marche,gagne,4.0.1
 PL:2026-12-27:crystal-palace:arsenal,2026-12-27T19:00:00+00:00,PL,UN_3.5,+3.5,1,0.646249,0.646249,calcul,gagne,4.0.1
 PL:2026-12-27:crystal-palace:arsenal,2026-12-27T19:00:00+00:00,PL,UN_4.5,+4.5,1,0.814526,0.822701,calcul,gagne,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,1X2_1,1,0,0.186016,0.186016,marche,perdu,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,1X2_2,2,0,0.573882,0.573882,marche,gagne,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,1X2_N,N,0,0.240101,0.240101,marche,perdu,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,BTTS_N,BTTS oui,1,0.48316,0.48316,calcul,gagne,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,BTTS_O,BTTS oui,0,0.51684,0.51684,calcul,perdu,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,DC_12,12,0,0.759899,0.759899,marche,gagne,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,DC_1X,1X,0,0.426118,0.426118,marche,perdu,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,DC_X2,X2,0,0.813984,0.813984,marche,gagne,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,DOM_2PLUS,dom +1.5,0,0.242138,0.242138,calcul,perdu,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,DOM_MARQUE,dom marque,0,0.609325,0.609325,calcul,perdu,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,EXT_2PLUS,ext +1.5,0,0.542299,0.575925,calcul,gagne,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,EXT_MARQUE,ext marque,0,0.837541,0.860446,calcul,gagne,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,HCP_A_+1,HC dom +1,0,0.935464,0.943075,calcul,gagne,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,HCP_H_+1,HC dom +1,0,0.666097,0.698013,calcul,perdu,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,HT_1,MT 1,0,0.171282,0.172099,calcul,perdu,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,HT_2,MT 2,0,0.414075,0.429073,calcul,perdu,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,HT_N,MT N,0,0.414643,0.410189,calcul,gagne,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,HT_OV_0.5,MT +0.5,0,0.698463,0.698463,calcul,perdu,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,HT_OV_1.5,MT +1.5,0,0.350035,0.342012,calcul,perdu,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,HT_UN_0.5,MT +0.5,1,0.301537,0.301537,calcul,gagne,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,HT_UN_1.5,MT +1.5,1,0.649965,0.657988,calcul,gagne,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,MRG_A_2,HC dom -1,0,0.333903,0.301987,calcul,gagne,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,MRG_A_3,HC dom -2,0,0.155121,0.13852,calcul,perdu,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,MRG_H_2,HC dom -1,0,0.064536,0.056623,calcul,perdu,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,OV_0.5,+0.5,0,0.930027,0.941793,calcul,gagne,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,OV_1.5,+1.5,0,0.76804,0.76804,calcul,gagne,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,OV_2.5,+2.5,0,0.52,0.52,marche,perdu,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,OV_3.5,+3.5,0,0.298558,0.298558,calcul,perdu,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,OV_4.5,+4.5,0,0.145722,0.139879,calcul,perdu,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,UN_0.5,+0.5,1,0.069973,0.058207,calcul,perdu,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,UN_1.5,+1.5,1,0.23196,0.23196,calcul,perdu,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,UN_2.5,+2.5,1,0.48,0.48,marche,gagne,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,UN_3.5,+3.5,1,0.701442,0.701442,calcul,gagne,4.0.1
+LP:2026-12-28:maritimo:braga,2026-12-28T18:00:00+00:00,LP,UN_4.5,+4.5,1,0.854278,0.860121,calcul,gagne,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,1X2_1,1,0,0.456925,0.456925,marche,perdu,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,1X2_2,2,0,0.254922,0.254922,marche,perdu,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,1X2_N,N,0,0.288153,0.288153,marche,gagne,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,BTTS_N,BTTS oui,1,0.507898,0.507898,calcul,perdu,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,BTTS_O,BTTS oui,0,0.492102,0.492102,calcul,gagne,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,DC_12,12,0,0.711847,0.711847,marche,perdu,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,DC_1X,1X,0,0.745078,0.745078,marche,gagne,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,DC_X2,X2,0,0.543075,0.543075,marche,gagne,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,DOM_2PLUS,dom +1.5,0,0.419121,0.419121,calcul,perdu,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,DOM_MARQUE,dom marque,0,0.76114,0.76114,calcul,gagne,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,EXT_2PLUS,ext +1.5,0,0.268764,0.280205,calcul,perdu,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,EXT_MARQUE,ext marque,0,0.636616,0.6516,calcul,gagne,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,HCP_A_+1,HC dom +1,0,0.771877,0.797751,calcul,gagne,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,HCP_H_+1,HC dom +1,0,0.902246,0.9131,calcul,gagne,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,HT_1,MT 1,0,0.333744,0.33161,calcul,perdu,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,HT_2,MT 2,0,0.212076,0.210172,calcul,perdu,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,HT_N,MT N,0,0.45418,0.469166,calcul,gagne,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,HT_OV_0.5,MT +0.5,0,0.654746,0.654746,calcul,gagne,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,HT_OV_1.5,MT +1.5,0,0.299528,0.278659,calcul,gagne,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,HT_UN_0.5,MT +0.5,1,0.345254,0.345254,calcul,perdu,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,HT_UN_1.5,MT +1.5,1,0.700472,0.721341,calcul,perdu,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,MRG_A_2,HC dom -1,0,0.097754,0.086392,calcul,perdu,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,MRG_H_2,HC dom -1,0,0.228123,0.202249,calcul,perdu,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,MRG_H_3,HC dom -2,0,0.087562,0.078331,calcul,perdu,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,OV_0.5,+0.5,0,0.905653,0.936796,calcul,gagne,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,OV_1.5,+1.5,0,0.708601,0.708601,calcul,gagne,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,OV_2.5,+2.5,0,0.444444,0.444444,marche,perdu,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,OV_3.5,+3.5,0,0.230559,0.230559,calcul,perdu,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,OV_4.5,+4.5,0,0.101489,0.096791,calcul,perdu,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,UN_0.5,+0.5,1,0.094347,0.063204,calcul,perdu,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,UN_1.5,+1.5,1,0.291399,0.291399,calcul,perdu,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,UN_2.5,+2.5,1,0.555556,0.555556,marche,gagne,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,UN_3.5,+3.5,1,0.769441,0.769441,calcul,gagne,4.0.1
+LP:2026-12-28:gil-vicente:arouca,2026-12-28T18:45:00+00:00,LP,UN_4.5,+4.5,1,0.898511,0.903209,calcul,gagne,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,1X2_1,1,0,0.887281,0.887281,marche,gagne,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,1X2_2,2,0,0.035247,0.035247,marche,perdu,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,1X2_N,N,0,0.077472,0.077472,marche,perdu,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,BTTS_N,BTTS oui,1,0.670119,0.670119,calcul,perdu,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,BTTS_O,BTTS oui,0,0.329881,0.329881,calcul,gagne,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,DC_12,12,0,0.922528,0.922528,marche,gagne,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,DC_1X,1X,0,0.964753,0.964753,marche,gagne,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,DC_X2,X2,0,0.112719,0.112719,marche,perdu,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,DOM_2PLUS,dom +1.5,0,0.816322,0.816322,calcul,gagne,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,DOM_MARQUE,dom marque,0,0.955281,0.955281,calcul,gagne,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,EXT_2PLUS,ext +1.5,0,0.066978,0.118833,calcul,perdu,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,EXT_MARQUE,ext marque,0,0.342915,0.432848,calcul,gagne,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,HCP_A_+1,HC dom +1,0,0.274366,0.303946,calcul,perdu,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,HCP_H_+1,HC dom +1,0,0.99553,0.995,calcul,gagne,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,HT_1,MT 1,0,0.680892,0.683877,calcul,gagne,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,HT_2,MT 2,0,0.045207,0.051827,calcul,perdu,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,HT_N,MT N,0,0.273901,0.289399,calcul,perdu,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,HT_OV_0.5,MT +0.5,0,0.786452,0.786452,calcul,gagne,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,HT_OV_1.5,MT +1.5,0,0.464966,0.467624,calcul,gagne,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,HT_UN_0.5,MT +0.5,1,0.213548,0.213548,calcul,perdu,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,HT_UN_1.5,MT +1.5,1,0.535034,0.532376,calcul,perdu,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,MRG_H_2,HC dom -1,0,0.725634,0.696054,calcul,gagne,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,MRG_H_3,HC dom -2,0,0.511072,0.465829,calcul,perdu,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,OV_0.5,+0.5,0,0.968315,0.957596,calcul,gagne,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,OV_1.5,+1.5,0,0.869269,0.869269,calcul,gagne,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,OV_2.5,+2.5,0,0.684169,0.692934,calcul,gagne,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,OV_3.5,+3.5,0,0.468085,0.468085,marche,gagne,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,OV_4.5,+4.5,0,0.279707,0.289638,calcul,perdu,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,UN_0.5,+0.5,1,0.031685,0.042404,calcul,perdu,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,UN_1.5,+1.5,1,0.130731,0.130731,calcul,perdu,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,UN_2.5,+2.5,1,0.315831,0.307066,calcul,perdu,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,UN_3.5,+3.5,1,0.531915,0.531915,marche,perdu,4.0.1
+LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,UN_4.5,+4.5,1,0.720293,0.710362,calcul,gagne,4.0.1
