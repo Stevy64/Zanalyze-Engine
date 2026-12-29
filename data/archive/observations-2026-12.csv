@@ -10470,3 +10470,37 @@ LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,UN_1.5,+1.5,1,0.13
 LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,UN_2.5,+2.5,1,0.315831,0.307066,calcul,perdu,4.0.1
 LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,UN_3.5,+3.5,1,0.531915,0.531915,marche,perdu,4.0.1
 LP:2026-12-28:porto:c-d-nacional,2026-12-28T20:45:00+00:00,LP,UN_4.5,+4.5,1,0.720293,0.710362,calcul,gagne,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,1X2_1,1,0,0.332292,0.332292,marche,perdu,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,1X2_2,2,0,0.373537,0.373537,marche,perdu,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,1X2_N,N,0,0.294171,0.294171,marche,gagne,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,BTTS_N,BTTS oui,1,0.494798,0.494798,calcul,perdu,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,BTTS_O,BTTS oui,0,0.505202,0.505202,calcul,gagne,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,DC_12,12,0,0.705829,0.705829,marche,perdu,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,DC_1X,1X,0,0.626463,0.626463,marche,gagne,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,DC_X2,X2,0,0.667708,0.667708,marche,gagne,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,DOM_2PLUS,dom +1.5,0,0.330295,0.330295,calcul,gagne,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,DOM_MARQUE,dom marque,0,0.692859,0.692859,calcul,gagne,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,EXT_2PLUS,ext +1.5,0,0.360964,0.381716,calcul,gagne,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,EXT_MARQUE,ext marque,0,0.717948,0.749373,calcul,gagne,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,HCP_A_+1,HC dom +1,0,0.857336,0.872574,calcul,gagne,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,HCP_H_+1,HC dom +1,0,0.830804,0.849251,calcul,gagne,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,HT_1,MT 1,0,0.258851,0.232991,calcul,perdu,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,HT_2,MT 2,0,0.283605,0.293145,calcul,perdu,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,HT_N,MT N,0,0.457544,0.474191,calcul,gagne,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,HT_OV_0.5,MT +0.5,0,0.654865,0.654865,calcul,gagne,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,HT_OV_1.5,MT +1.5,0,0.300015,0.279271,calcul,gagne,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,HT_UN_0.5,MT +0.5,1,0.345135,0.345135,calcul,perdu,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,HT_UN_1.5,MT +1.5,1,0.699985,0.720729,calcul,perdu,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,MRG_A_2,HC dom -1,0,0.169196,0.150749,calcul,perdu,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,MRG_A_3,HC dom -2,0,0.058117,0.052713,calcul,perdu,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,MRG_H_2,HC dom -1,0,0.142664,0.127377,calcul,perdu,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,OV_0.5,+0.5,0,0.905604,0.936795,calcul,gagne,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,OV_1.5,+1.5,0,0.70923,0.70923,calcul,gagne,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,OV_2.5,+2.5,0,0.444444,0.444444,marche,gagne,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,OV_3.5,+3.5,0,0.230969,0.230969,calcul,gagne,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,OV_4.5,+4.5,0,0.10174,0.097035,calcul,perdu,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,UN_0.5,+0.5,1,0.094396,0.063205,calcul,perdu,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,UN_1.5,+1.5,1,0.29077,0.29077,calcul,perdu,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,UN_2.5,+2.5,1,0.555556,0.555556,marche,perdu,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,UN_3.5,+3.5,1,0.769031,0.769031,calcul,perdu,4.0.1
+LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,UN_4.5,+4.5,1,0.89826,0.902965,calcul,gagne,4.0.1
