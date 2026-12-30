@@ -10504,3 +10504,132 @@ LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,UN_1.5,+1.5,1,0.29
 LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,UN_2.5,+2.5,1,0.555556,0.555556,marche,perdu,4.0.1
 LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,UN_3.5,+3.5,1,0.769031,0.769031,calcul,perdu,4.0.1
 LP:2026-12-29:casa-pia:famalicao,2026-12-29T18:45:00+00:00,LP,UN_4.5,+4.5,1,0.89826,0.902965,calcul,gagne,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,1X2_1,1,0,0.197902,0.197902,marche,perdu,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,1X2_2,2,0,0.540482,0.540482,marche,gagne,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,1X2_N,N,0,0.261616,0.261616,marche,perdu,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,BTTS_N,BTTS oui,1,0.518549,0.518549,calcul,gagne,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,BTTS_O,BTTS oui,0,0.481451,0.481451,calcul,perdu,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,DC_12,12,0,0.738384,0.738384,marche,gagne,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,DC_1X,1X,0,0.459518,0.459518,marche,perdu,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,DC_X2,X2,0,0.802098,0.802098,marche,gagne,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,DOM_2PLUS,dom +1.5,0,0.224509,0.224509,calcul,perdu,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,DOM_MARQUE,dom marque,0,0.590072,0.590072,calcul,perdu,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,EXT_2PLUS,ext +1.5,0,0.484666,0.495355,calcul,gagne,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,EXT_MARQUE,ext marque,0,0.804047,0.832585,calcul,gagne,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,HCP_A_+1,HC dom +1,0,0.932625,0.940514,calcul,gagne,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,HCP_H_+1,HC dom +1,0,0.704463,0.734662,calcul,perdu,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,HT_1,MT 1,0,0.174923,0.17456,calcul,perdu,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,HT_2,MT 2,0,0.385863,0.409755,calcul,gagne,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,HT_N,MT N,0,0.439214,0.44681,calcul,perdu,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,HT_OV_0.5,MT +0.5,0,0.666355,0.666355,calcul,gagne,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,HT_OV_1.5,MT +1.5,0,0.311891,0.294201,calcul,gagne,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,HT_UN_0.5,MT +0.5,1,0.333645,0.333645,calcul,perdu,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,HT_UN_1.5,MT +1.5,1,0.688109,0.705799,calcul,perdu,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,MRG_A_2,HC dom -1,0,0.295537,0.265338,calcul,gagne,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,MRG_A_3,HC dom -2,0,0.126791,0.111794,calcul,gagne,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,MRG_H_2,HC dom -1,0,0.067375,0.059069,calcul,perdu,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,OV_0.5,+0.5,0,0.912668,0.924746,calcul,gagne,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,OV_1.5,+1.5,0,0.724122,0.724122,calcul,gagne,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,OV_2.5,+2.5,0,0.461942,0.461942,marche,gagne,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,OV_3.5,+3.5,0,0.247062,0.247062,calcul,gagne,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,OV_4.5,+4.5,0,0.111734,0.106776,calcul,gagne,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,UN_0.5,+0.5,1,0.087332,0.075254,calcul,perdu,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,UN_1.5,+1.5,1,0.275878,0.275878,calcul,perdu,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,UN_2.5,+2.5,1,0.538058,0.538058,marche,perdu,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,UN_3.5,+3.5,1,0.752938,0.752938,calcul,perdu,4.0.1
+PL:2026-12-29:hull:leeds,2026-12-29T19:30:00+00:00,PL,UN_4.5,+4.5,1,0.888266,0.893224,calcul,perdu,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,1X2_1,1,0,0.300096,0.300096,marche,perdu,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,1X2_2,2,0,0.427122,0.427122,marche,perdu,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,1X2_N,N,0,0.272782,0.272782,marche,gagne,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,BTTS_N,BTTS oui,1,0.42684,0.42684,calcul,perdu,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,BTTS_O,BTTS oui,0,0.57316,0.57316,calcul,gagne,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,DC_12,12,0,0.727218,0.727218,marche,perdu,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,DC_1X,1X,0,0.572878,0.572878,marche,gagne,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,DC_X2,X2,0,0.699904,0.699904,marche,gagne,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,DOM_2PLUS,dom +1.5,0,0.362294,0.362294,calcul,perdu,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,DOM_MARQUE,dom marque,0,0.718996,0.718996,calcul,gagne,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,EXT_2PLUS,ext +1.5,0,0.458173,0.458318,calcul,perdu,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,EXT_MARQUE,ext marque,0,0.787368,0.818712,calcul,gagne,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,HCP_A_+1,HC dom +1,0,0.866627,0.880957,calcul,gagne,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,HCP_H_+1,HC dom +1,0,0.780283,0.805097,calcul,gagne,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,HT_1,MT 1,0,0.250061,0.22535,calcul,perdu,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,HT_2,MT 2,0,0.327261,0.357457,calcul,perdu,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,HT_N,MT N,0,0.422678,0.422162,calcul,gagne,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,HT_OV_0.5,MT +0.5,0,0.705535,0.705535,calcul,gagne,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,HT_OV_1.5,MT +1.5,0,0.360336,0.353269,calcul,gagne,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,HT_UN_0.5,MT +0.5,1,0.294465,0.294465,calcul,perdu,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,HT_UN_1.5,MT +1.5,1,0.639664,0.646731,calcul,perdu,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,MRG_A_2,HC dom -1,0,0.219717,0.194903,calcul,perdu,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,MRG_A_3,HC dom -2,0,0.088036,0.078735,calcul,perdu,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,MRG_H_2,HC dom -1,0,0.133373,0.118899,calcul,perdu,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,OV_0.5,+0.5,0,0.933204,0.940791,calcul,gagne,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,OV_1.5,+1.5,0,0.778944,0.778944,calcul,gagne,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,OV_2.5,+2.5,0,0.538058,0.538058,marche,perdu,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,OV_3.5,+3.5,0,0.311976,0.311976,calcul,perdu,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,OV_4.5,+4.5,0,0.155072,0.148681,calcul,perdu,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,UN_0.5,+0.5,1,0.066796,0.059209,calcul,perdu,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,UN_1.5,+1.5,1,0.221056,0.221056,calcul,perdu,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,UN_2.5,+2.5,1,0.461942,0.461942,marche,gagne,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,UN_3.5,+3.5,1,0.688024,0.688024,calcul,gagne,4.0.1
+PL:2026-12-29:tottenham:brighton,2026-12-29T19:30:00+00:00,PL,UN_4.5,+4.5,1,0.844928,0.851319,calcul,gagne,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,1X2_1,1,0,0.175447,0.175447,marche,perdu,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,1X2_2,2,0,0.608214,0.608214,marche,perdu,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,1X2_N,N,0,0.216338,0.216338,marche,gagne,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,BTTS_N,BTTS oui,1,0.427743,0.427743,calcul,gagne,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,BTTS_O,BTTS oui,0,0.572257,0.572257,calcul,perdu,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,DC_12,12,0,0.783662,0.783662,marche,perdu,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,DC_1X,1X,0,0.391786,0.391786,marche,gagne,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,DC_X2,X2,0,0.824553,0.824553,marche,gagne,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,DOM_2PLUS,dom +1.5,0,0.279322,0.279322,calcul,perdu,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,DOM_MARQUE,dom marque,0,0.6469,0.6469,calcul,perdu,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,EXT_2PLUS,ext +1.5,0,0.616697,0.654077,calcul,perdu,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,EXT_MARQUE,ext marque,0,0.875782,0.90069,calcul,perdu,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,HCP_A_+1,HC dom +1,0,0.935778,0.943359,calcul,gagne,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,HCP_H_+1,HC dom +1,0,0.620123,0.644853,calcul,gagne,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,MRG_A_2,HC dom -1,0,0.379877,0.355147,calcul,perdu,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,MRG_A_3,HC dom -2,0,0.193713,0.178485,calcul,perdu,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,MRG_H_2,HC dom -1,0,0.064222,0.056352,calcul,perdu,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,OV_0.5,+0.5,0,0.950424,0.96097,calcul,perdu,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,OV_1.5,+1.5,0,0.82471,0.82471,calcul,perdu,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,OV_2.5,+2.5,0,0.604534,0.604534,marche,perdu,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,OV_3.5,+3.5,0,0.381133,0.381133,calcul,perdu,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,OV_4.5,+4.5,0,0.20646,0.197052,calcul,perdu,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,UN_0.5,+0.5,1,0.049576,0.03903,calcul,gagne,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,UN_1.5,+1.5,1,0.17529,0.17529,calcul,gagne,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,UN_2.5,+2.5,1,0.395466,0.395466,marche,gagne,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,UN_3.5,+3.5,1,0.618867,0.618867,calcul,gagne,4.0.1
+PL:2026-12-29:everton:manchester-city,2026-12-29T20:15:00+00:00,PL,UN_4.5,+4.5,1,0.79354,0.802948,calcul,gagne,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,1X2_1,1,0,0.581299,0.581299,marche,gagne,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,1X2_2,2,0,0.189154,0.189154,marche,perdu,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,1X2_N,N,0,0.229547,0.229547,marche,perdu,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,BTTS_N,BTTS oui,1,0.425017,0.425017,calcul,perdu,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,BTTS_O,BTTS oui,0,0.574983,0.574983,calcul,gagne,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,DC_12,12,0,0.770453,0.770453,marche,gagne,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,DC_1X,1X,0,0.810846,0.810846,marche,gagne,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,DC_X2,X2,0,0.418701,0.418701,marche,perdu,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,DOM_2PLUS,dom +1.5,0,0.594042,0.594042,calcul,gagne,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,DOM_MARQUE,dom marque,0,0.864689,0.864689,calcul,gagne,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,EXT_2PLUS,ext +1.5,0,0.291126,0.306545,calcul,perdu,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,EXT_MARQUE,ext marque,0,0.658068,0.67583,calcul,gagne,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,HCP_A_+1,HC dom +1,0,0.64604,0.676421,calcul,perdu,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,HCP_H_+1,HC dom +1,0,0.927692,0.936062,calcul,gagne,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,HT_1,MT 1,0,0.428566,0.444565,calcul,gagne,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,HT_2,MT 2,0,0.181785,0.185609,calcul,perdu,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,HT_N,MT N,0,0.389648,0.372944,calcul,perdu,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,HT_OV_0.5,MT +0.5,0,0.736462,0.736462,calcul,gagne,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,HT_OV_1.5,MT +1.5,0,0.400193,0.396823,calcul,gagne,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,HT_UN_0.5,MT +0.5,1,0.263538,0.263538,calcul,perdu,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,HT_UN_1.5,MT +1.5,1,0.599807,0.603177,calcul,perdu,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,MRG_A_2,HC dom -1,0,0.072308,0.063321,calcul,perdu,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,MRG_H_2,HC dom -1,0,0.35396,0.323579,calcul,gagne,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,MRG_H_3,HC dom -2,0,0.174638,0.158731,calcul,perdu,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,OV_0.5,+0.5,0,0.947774,0.965634,calcul,gagne,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,OV_1.5,+1.5,0,0.817498,0.817498,calcul,gagne,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,OV_2.5,+2.5,0,0.594315,0.594315,marche,gagne,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,OV_3.5,+3.5,0,0.369191,0.369191,calcul,gagne,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,OV_4.5,+4.5,0,0.197204,0.18834,calcul,perdu,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,UN_0.5,+0.5,1,0.052226,0.034366,calcul,perdu,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,UN_1.5,+1.5,1,0.182502,0.182502,calcul,perdu,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,UN_2.5,+2.5,1,0.405685,0.405685,marche,perdu,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,UN_3.5,+3.5,1,0.630809,0.630809,calcul,perdu,4.0.1
+LP:2026-12-29:benfica:sporting-cp,2026-12-29T20:45:00+00:00,LP,UN_4.5,+4.5,1,0.802796,0.81166,calcul,gagne,4.0.1
