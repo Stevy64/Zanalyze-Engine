@@ -10906,3 +10906,37 @@ PL:2026-12-30:ipswich-town:chelsea,2026-12-30T20:15:00+00:00,PL,UN_1.5,+1.5,1,0.
 PL:2026-12-30:ipswich-town:chelsea,2026-12-30T20:15:00+00:00,PL,UN_2.5,+2.5,1,0.473684,0.473684,marche,perdu,4.0.1
 PL:2026-12-30:ipswich-town:chelsea,2026-12-30T20:15:00+00:00,PL,UN_3.5,+3.5,1,0.694443,0.694443,calcul,perdu,4.0.1
 PL:2026-12-30:ipswich-town:chelsea,2026-12-30T20:15:00+00:00,PL,UN_4.5,+4.5,1,0.849427,0.855554,calcul,gagne,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,1X2_1,1,0,0.279407,0.279407,marche,gagne,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,1X2_2,2,0,0.415914,0.415914,marche,perdu,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,1X2_N,N,0,0.304679,0.304679,marche,perdu,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,BTTS_N,BTTS oui,1,0.527544,0.527544,calcul,gagne,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,BTTS_O,BTTS oui,0,0.472456,0.472456,calcul,perdu,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,DC_12,12,0,0.695321,0.695321,marche,gagne,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,DC_1X,1X,0,0.584086,0.584086,marche,gagne,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,DC_X2,X2,0,0.720593,0.720593,marche,perdu,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,DOM_2PLUS,dom +1.5,0,0.271923,0.271923,calcul,gagne,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,DOM_MARQUE,dom marque,0,0.639723,0.639723,calcul,gagne,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,EXT_2PLUS,ext +1.5,0,0.371658,0.389209,calcul,perdu,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,EXT_MARQUE,ext marque,0,0.726298,0.759629,calcul,perdu,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,HCP_A_+1,HC dom +1,0,0.890639,0.902626,calcul,perdu,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,HCP_H_+1,HC dom +1,0,0.805188,0.826864,calcul,gagne,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,HT_1,MT 1,0,0.224766,0.208252,calcul,perdu,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,HT_2,MT 2,0,0.305926,0.326027,calcul,perdu,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,HT_N,MT N,0,0.469308,0.491765,calcul,gagne,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,HT_OV_0.5,MT +0.5,0,0.635253,0.635253,calcul,perdu,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,HT_OV_1.5,MT +1.5,0,0.278615,0.25237,calcul,perdu,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,HT_UN_0.5,MT +0.5,1,0.364747,0.364747,calcul,gagne,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,HT_UN_1.5,MT +1.5,1,0.721385,0.74763,calcul,gagne,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,MRG_A_2,HC dom -1,0,0.194812,0.173136,calcul,perdu,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,MRG_A_3,HC dom -2,0,0.068941,0.062345,calcul,perdu,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,MRG_H_2,HC dom -1,0,0.109361,0.096985,calcul,gagne,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,OV_0.5,+0.5,0,0.893565,0.936712,calcul,gagne,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,OV_1.5,+1.5,0,0.680782,0.680782,calcul,gagne,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,OV_2.5,+2.5,0,0.412533,0.412533,marche,perdu,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,OV_3.5,+3.5,0,0.204036,0.204036,calcul,perdu,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,OV_4.5,+4.5,0,0.085703,0.081404,calcul,perdu,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,UN_0.5,+0.5,1,0.106435,0.063288,calcul,perdu,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,UN_1.5,+1.5,1,0.319218,0.319218,calcul,perdu,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,UN_2.5,+2.5,1,0.587467,0.587467,marche,gagne,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,UN_3.5,+3.5,1,0.795964,0.795964,calcul,gagne,4.0.1
+TDP:2026-12-31:felgueiras:estrela,2026-12-31T11:00:00+00:00,TDP,UN_4.5,+4.5,1,0.914297,0.918596,calcul,gagne,4.0.1
