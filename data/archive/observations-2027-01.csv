@@ -1,0 +1,35 @@
+cle,coup_denvoi,competition,code,marche,complement,p_brute,p_calibree,origine,resultat,version_moteur
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,1X2_1,1,0,0.529585,0.529585,marche,gagne,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,1X2_2,2,0,0.20172,0.20172,marche,perdu,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,1X2_N,N,0,0.268694,0.268694,marche,perdu,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,BTTS_N,BTTS oui,1,0.533884,0.533884,calcul,perdu,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,BTTS_O,BTTS oui,0,0.466116,0.466116,calcul,gagne,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,DC_12,12,0,0.731306,0.731306,marche,gagne,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,DC_1X,1X,0,0.79828,0.79828,marche,gagne,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,DC_X2,X2,0,0.470415,0.470415,marche,perdu,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,DOM_2PLUS,dom +1.5,0,0.463095,0.463095,calcul,gagne,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,DOM_MARQUE,dom marque,0,0.790532,0.790532,calcul,gagne,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,EXT_2PLUS,ext +1.5,0,0.216141,0.234863,calcul,perdu,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,EXT_MARQUE,ext marque,0,0.580566,0.590422,calcul,gagne,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,HCP_A_+1,HC dom +1,0,0.717525,0.747139,calcul,perdu,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,HCP_H_+1,HC dom +1,0,0.932442,0.940348,calcul,gagne,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,HT_1,MT 1,0,0.37599,0.382815,calcul,gagne,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,HT_2,MT 2,0,0.17508,0.180172,calcul,perdu,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,HT_N,MT N,0,0.44893,0.461324,calcul,perdu,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,HT_OV_0.5,MT +0.5,0,0.653254,0.653254,calcul,gagne,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,HT_OV_1.5,MT +1.5,0,0.297226,0.275765,calcul,gagne,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,HT_UN_0.5,MT +0.5,1,0.346746,0.346746,calcul,perdu,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,HT_UN_1.5,MT +1.5,1,0.702774,0.724235,calcul,perdu,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,MRG_A_2,HC dom -1,0,0.067558,0.059227,calcul,perdu,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,MRG_H_2,HC dom -1,0,0.282475,0.252861,calcul,gagne,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,MRG_H_3,HC dom -2,0,0.117495,0.103864,calcul,perdu,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,OV_0.5,+0.5,0,0.904982,0.936791,calcul,gagne,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,OV_1.5,+1.5,0,0.705628,0.705628,calcul,gagne,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,OV_2.5,+2.5,0,0.438642,0.438642,marche,gagne,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,OV_3.5,+3.5,0,0.227999,0.227999,calcul,gagne,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,OV_4.5,+4.5,0,0.099929,0.09527,calcul,perdu,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,UN_0.5,+0.5,1,0.095018,0.063209,calcul,perdu,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,UN_1.5,+1.5,1,0.294372,0.294372,calcul,perdu,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,UN_2.5,+2.5,1,0.561358,0.561358,marche,perdu,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,UN_3.5,+3.5,1,0.772001,0.772001,calcul,perdu,4.0.1
+PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,UN_4.5,+4.5,1,0.900071,0.90473,calcul,gagne,4.0.1
