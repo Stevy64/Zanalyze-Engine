@@ -33,3 +33,104 @@ PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,UN_1.5,+1.5,1,0.294372,
 PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,UN_2.5,+2.5,1,0.561358,0.561358,marche,perdu,4.0.1
 PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,UN_3.5,+3.5,1,0.772001,0.772001,calcul,perdu,4.0.1
 PL:2027-01-01:leeds:everton,2027-01-01T20:00:00+00:00,PL,UN_4.5,+4.5,1,0.900071,0.90473,calcul,gagne,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,1X2_1,1,0,0.350927,0.350927,marche,gagne,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,1X2_2,2,0,0.324536,0.324536,marche,perdu,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,1X2_N,N,0,0.324536,0.324536,marche,perdu,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,BTTS_N,BTTS oui,1,0.575575,0.575575,calcul,perdu,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,BTTS_O,BTTS oui,0,0.424425,0.424425,calcul,gagne,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,DC_12,12,0,0.675464,0.675464,marche,gagne,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,DC_1X,1X,0,0.675464,0.675464,marche,gagne,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,DC_X2,X2,0,0.649073,0.649073,marche,perdu,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,DOM_2PLUS,dom +1.5,0,0.287088,0.287088,calcul,gagne,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,DOM_MARQUE,dom marque,0,0.654286,0.654286,calcul,gagne,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,EXT_2PLUS,ext +1.5,0,0.268442,0.279825,calcul,perdu,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,EXT_MARQUE,ext marque,0,0.636297,0.651252,calcul,gagne,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,HCP_A_+1,HC dom +1,0,0.857119,0.872378,calcul,gagne,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,HCP_H_+1,HC dom +1,0,0.872816,0.886543,calcul,gagne,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,HT_1,MT 1,0,0.258542,0.232584,calcul,perdu,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,HT_2,MT 2,0,0.243037,0.235278,calcul,perdu,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,HT_N,MT N,0,0.498421,0.535255,calcul,gagne,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,HT_OV_0.5,MT +0.5,0,0.595054,0.595054,calcul,gagne,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,HT_OV_1.5,MT +1.5,0,0.238602,0.215125,calcul,gagne,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,HT_UN_0.5,MT +0.5,1,0.404946,0.404946,calcul,perdu,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,HT_UN_1.5,MT +1.5,1,0.761398,0.784875,calcul,perdu,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,MRG_A_2,HC dom -1,0,0.127184,0.11325,calcul,perdu,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,MRG_H_2,HC dom -1,0,0.142881,0.127576,calcul,perdu,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,OV_0.5,+0.5,0,0.866158,0.920366,calcul,gagne,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,OV_1.5,+1.5,0,0.625,0.625,marche,gagne,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,OV_2.5,+2.5,0,0.343226,0.333856,calcul,gagne,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,OV_3.5,+3.5,0,0.156389,0.156389,calcul,perdu,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,OV_4.5,+4.5,0,0.059534,0.05675,calcul,perdu,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,UN_0.5,+0.5,1,0.133842,0.079634,calcul,perdu,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,UN_1.5,+1.5,1,0.375,0.375,marche,perdu,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,UN_2.5,+2.5,1,0.656774,0.666144,calcul,perdu,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,UN_3.5,+3.5,1,0.843611,0.843611,calcul,gagne,4.0.1
+SA:2027-01-02:cagliari:genoa,2027-01-02T11:30:00+00:00,SA,UN_4.5,+4.5,1,0.940466,0.94325,calcul,gagne,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,1X2_1,1,0,0.556198,0.556198,marche,gagne,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,1X2_2,2,0,0.219072,0.219072,marche,perdu,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,1X2_N,N,0,0.22473,0.22473,marche,perdu,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,BTTS_N,BTTS oui,1,0.373182,0.373182,calcul,perdu,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,BTTS_O,BTTS oui,0,0.626818,0.626818,calcul,gagne,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,DC_12,12,0,0.77527,0.77527,marche,gagne,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,DC_1X,1X,0,0.780928,0.780928,marche,gagne,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,DC_X2,X2,0,0.443802,0.443802,marche,perdu,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,DOM_2PLUS,dom +1.5,0,0.610598,0.610598,calcul,gagne,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,DOM_MARQUE,dom marque,0,0.872841,0.872841,calcul,gagne,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,EXT_2PLUS,ext +1.5,0,0.35309,0.376198,calcul,gagne,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,EXT_MARQUE,ext marque,0,0.711671,0.741664,calcul,gagne,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,HCP_A_+1,HC dom +1,0,0.661573,0.693692,calcul,perdu,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,HCP_H_+1,HC dom +1,0,0.908944,0.919144,calcul,gagne,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,HT_1,MT 1,0,0.4176,0.431686,calcul,gagne,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,HT_2,MT 2,0,0.204886,0.204342,calcul,perdu,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,HT_N,MT N,0,0.377514,0.354861,calcul,perdu,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,HT_OV_0.5,MT +0.5,0,0.761078,0.761078,calcul,gagne,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,HT_OV_1.5,MT +1.5,0,0.436092,0.436052,calcul,perdu,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,HT_UN_0.5,MT +0.5,1,0.238922,0.238922,calcul,perdu,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,HT_UN_1.5,MT +1.5,1,0.563908,0.563948,calcul,gagne,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,MRG_A_2,HC dom -1,0,0.091056,0.080279,calcul,perdu,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,MRG_H_2,HC dom -1,0,0.338427,0.306308,calcul,gagne,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,MRG_H_3,HC dom -2,0,0.168356,0.152226,calcul,perdu,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,OV_0.5,+0.5,0,0.957694,0.949903,calcul,gagne,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,OV_1.5,+1.5,0,0.84777,0.84777,calcul,gagne,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,OV_2.5,+2.5,0,0.641771,0.658483,calcul,gagne,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,OV_3.5,+3.5,0,0.421594,0.421594,marche,gagne,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,OV_4.5,+4.5,0,0.238498,0.228039,calcul,gagne,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,UN_0.5,+0.5,1,0.042306,0.050097,calcul,perdu,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,UN_1.5,+1.5,1,0.15223,0.15223,calcul,perdu,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,UN_2.5,+2.5,1,0.358229,0.341517,calcul,perdu,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,UN_3.5,+3.5,1,0.578406,0.578406,marche,perdu,4.0.1
+PL:2027-01-02:brighton:manchester-united,2027-01-02T12:30:00+00:00,PL,UN_4.5,+4.5,1,0.761502,0.771961,calcul,perdu,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,1X2_1,1,0,0.183716,0.183716,marche,perdu,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,1X2_2,2,0,0.58392,0.58392,marche,gagne,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,1X2_N,N,0,0.232365,0.232365,marche,perdu,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,BTTS_N,BTTS oui,1,0.464899,0.464899,calcul,perdu,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,BTTS_O,BTTS oui,0,0.535101,0.535101,calcul,gagne,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,DC_12,12,0,0.767635,0.767635,marche,gagne,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,DC_1X,1X,0,0.41608,0.41608,marche,perdu,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,DC_X2,X2,0,0.816284,0.816284,marche,gagne,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,DOM_2PLUS,dom +1.5,0,0.254382,0.254382,calcul,perdu,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,DOM_MARQUE,dom marque,0,0.622127,0.622127,calcul,gagne,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,EXT_2PLUS,ext +1.5,0,0.565478,0.600943,calcul,gagne,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,EXT_MARQUE,ext marque,0,0.850024,0.872137,calcul,gagne,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,HCP_A_+1,HC dom +1,0,0.935088,0.942736,calcul,gagne,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,HCP_H_+1,HC dom +1,0,0.652556,0.684358,calcul,gagne,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,HT_1,MT 1,0,0.171868,0.172495,calcul,perdu,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,HT_2,MT 2,0,0.423826,0.43575,calcul,perdu,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,HT_N,MT N,0,0.404306,0.394785,calcul,gagne,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,HT_OV_0.5,MT +0.5,0,0.712732,0.712732,calcul,gagne,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,HT_OV_1.5,MT +1.5,0,0.368153,0.361811,calcul,gagne,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,HT_UN_0.5,MT +0.5,1,0.287268,0.287268,calcul,perdu,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,HT_UN_1.5,MT +1.5,1,0.631847,0.638189,calcul,perdu,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,MRG_A_2,HC dom -1,0,0.347444,0.315642,calcul,perdu,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,MRG_A_3,HC dom -2,0,0.166247,0.150042,calcul,perdu,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,MRG_H_2,HC dom -1,0,0.064912,0.056947,calcul,perdu,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,OV_0.5,+0.5,0,0.93705,0.939579,calcul,gagne,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,OV_1.5,+1.5,0,0.786931,0.786931,calcul,gagne,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,OV_2.5,+2.5,0,0.546875,0.546875,marche,gagne,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,OV_3.5,+3.5,0,0.323777,0.323777,calcul,perdu,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,OV_4.5,+4.5,0,0.163463,0.156579,calcul,perdu,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,UN_0.5,+0.5,1,0.06295,0.060421,calcul,perdu,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,UN_1.5,+1.5,1,0.213069,0.213069,calcul,perdu,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,UN_2.5,+2.5,1,0.453125,0.453125,marche,perdu,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,UN_3.5,+3.5,1,0.676223,0.676223,calcul,gagne,4.0.1
+LIGA:2027-01-02:rayo-vallecano:atletico-madrid,2027-01-02T13:00:00+00:00,LIGA,UN_4.5,+4.5,1,0.836537,0.843421,calcul,gagne,4.0.1
